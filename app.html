@@ -285,6 +285,7 @@ body.cko .ckstrip{display:block;background:var(--wine);color:#fff;text-align:cen
 @media(max-width:700px){.hero{grid-template-columns:1fr}.mbox{grid-template-columns:1fr}.mbox .thumb{min-height:240px}}
 @media(max-width:600px){.top{flex-wrap:wrap;gap:10px}.search{order:3;flex-basis:100%}.logo{flex:1}.grid,.row{grid-auto-columns:minmax(160px,1fr);grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.row{grid-template-columns:none}.sec-h h2{font-size:26px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.shipbox{margin:16px 0 4px;padding:14px 16px;border:1px solid rgba(0,0,0,.12);border-radius:14px;font-size:14px;line-height:1.5}.shipbox ul{margin:6px 0;padding-left:18px}.shipbox small{display:block;color:#555}.shipbox a{color:inherit}
 .seo-list{columns:3 220px;padding-left:18px;margin:8px 0 24px}.seo-list li{margin:3px 0;font-size:14px}.seo-brands{line-height:1.9;font-size:14px}.seo-brands a,.seo-list a{color:inherit}
 </style>
 </head>
@@ -521,6 +522,7 @@ const POL={
 <h3>Leis aplicáveis</h3><p>Código de Defesa do Consumidor (Lei 8.078/1990), Decreto do Comércio Eletrônico (7.962/2013), Marco Civil da Internet (Lei 12.965/2014) e LGPD (Lei 13.709/2018).</p>${CT}`]};
 function polPage(k){const [t,b]=POL[k];return `<section class="band"><div class="pol"><h2>${t}</h2>${ID}${b}
 <nav class="pnav">${Object.entries(POL).filter(([x])=>x!=k).map(([x,[n]])=>`<a href="/${x}">${n}</a>`).join('')}</nav></div></section>`}
+function shipBox(v){const g=v>=199;return `<div class="shipbox"><b>Entrega para todo o Brasil pelos Correios</b><ul><li><b>PAC:</b> ${g?'grátis':'R$ 19,90'}, 6 a 9 dias úteis</li><li><b>Sedex:</b> ${g?'grátis':'R$ 34,90'}, 2 a 4 dias úteis</li></ul><small>${g?'Este produto tem frete grátis. ':'Frete grátis em compras acima de R$ 199. '}Separação do pedido em 1 a 2 dias úteis; o prazo de entrega conta a partir da postagem. <a href="/frete">Política de frete</a></small></div>`}
 const co={guest:false,step:0,d:{},ship:'pac',pay:'pix',inst:1,order:null};
 const SHIP={pac:{n:'PAC',dias:'6 a 9 dias úteis',v:19.9},sedex:{n:'Sedex',dias:'2 a 4 dias úteis',v:34.9}};
 const F=[['nome','Nome completo','full'],['email','E-mail',''],['tel','Celular',''],['cpf','CPF','']];
@@ -808,6 +810,7 @@ function prodPage(p){pq=1;const c=CATS.find(c=>c.id==p.cat),off=p.old?Math.round
  <button class="add" data-addq="${p.id}" style="background:var(--wine);color:var(--bg)">Adicionar ao carrinho</button>
  <button class="add" data-buy="${p.id}">Comprar agora</button>
  <button class="add favbtn${favs.has(p.id)?' on':''}" data-fav="${p.id}" aria-pressed="${favs.has(p.id)}">${favs.has(p.id)?'♥ Nos favoritos':'♡ Favoritar'}</button></div>`:'<p class="empty" style="margin:18px 0">Produto indisponível no momento.</p>'}
+ ${shipBox(p.price)}
  <h3 style="font-size:22px;margin:24px 0 8px">Descrição</h3><div class="desc">${fmtDesc(p.desc,p.name)}</div>
  <div class="specs">${[['Marca',p.brand,p.brand?'#marca-'+bslug(p.brand):''],['Categoria',c.n,'#'+c.id],['EAN',p.ean],['Código',p.sku],['Disponibilidade',p.stock>0?'Em estoque':'Indisponível']].filter(x=>x[1]).map(([a,b,h])=>`<div><span>${a}</span>${h?`<a href="${h}"><b>${esc(b)}</b></a>`:`<b>${esc(b)}</b>`}</div>`).join('')}</div>
  <h3 style="font-size:22px;margin:28px 0 8px">Dúvidas frequentes</h3><div class="faq">${FAQ.map(([q,r])=>`<details><summary>${q}</summary><p>${r}</p></details>`).join('')}</div>

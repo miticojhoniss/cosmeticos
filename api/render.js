@@ -19,6 +19,7 @@ function fitTitle(main,suffix=SUF,max=60){main=String(main||'').replace(/\s+/g,'
 const brl = (v) => 'R$ ' + Number(v).toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 const plain = (t) => String(t || '').replace(/#+|\*\*+/g, ' ').replace(/\s+/g, ' ').trim();
 const CAT_TITLE = { dermocosmeticos: 'Dermocosméticos Originais para Rosto e Corpo', 'protecao-solar': 'Protetor Solar Facial e Corporal', maquiagem: 'Maquiagem Original: Base, Batom e Máscara', cabelos: 'Produtos para Cabelo: Shampoo, Máscara e Óleo', 'corpo-banho': 'Hidratante Corporal, Sabonete e Óleo', infantil: 'Produtos para Mamãe e Bebê' };
+const shipHtml = (v) => { const g = Number(v) >= 199; return `<div class="shipbox"><b>Entrega para todo o Brasil pelos Correios</b><ul><li><b>PAC:</b> ${g ? 'grátis' : 'R$ 19,90'}, 6 a 9 dias úteis</li><li><b>Sedex:</b> ${g ? 'grátis' : 'R$ 34,90'}, 2 a 4 dias úteis</li></ul><small>${g ? 'Este produto tem frete grátis. ' : 'Frete grátis em compras acima de R$ 199. '}Separação do pedido em 1 a 2 dias úteis; o prazo de entrega conta a partir da postagem. <a href="/frete">Política de frete</a></small></div>`; };
 const cut = (t, n) => (t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : t);
 let BRANDS = null, BRANDS_AT = 0;
 async function brands() {
@@ -92,7 +93,7 @@ module.exports = async (req, res) => {
       const seen = new Set(relB.map((r) => r.slug)); const rel = relB.concat(relC.filter((r) => !seen.has(r.slug))).slice(0, 8);
       const body = `<section class="band"><div class="wrap"><nav class="crumb"><a href="/">Início</a> › <a href="/${cat[0]}">${esc(cat[1])}</a>${p.marca ? ` › <a href="/marca/${bslug(p.marca)}">${esc(p.marca)}</a>` : ''}</nav>
 <div class="pdp"><div>${imgs[0] || p.imagem_url ? `<img src="${esc(imgs[0] || p.imagem_url)}" alt="${esc(p.nome)}" style="width:100%;max-width:520px;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:20px">` : ''}</div>
-<div><span class="brand">${esc(p.marca || cat[1])}</span><h1>${esc(p.nome)}</h1><div class="price"><div class="big">${brl(p.preco)}</div></div>${Math.min(6,Math.floor(p.preco/10))>1?`<p class="pix">ou ${Math.min(6,Math.floor(p.preco/10))}x de ${brl(p.preco/Math.min(6,Math.floor(p.preco/10)))} sem juros no cartão</p>`:''}
+<div><span class="brand">${esc(p.marca || cat[1])}</span><h1>${esc(p.nome)}</h1><div class="price"><div class="big">${brl(p.preco)}</div></div>${Math.min(6,Math.floor(p.preco/10))>1?`<p class="pix">ou ${Math.min(6,Math.floor(p.preco/10))}x de ${brl(p.preco/Math.min(6,Math.floor(p.preco/10)))} sem juros no cartão</p>`:''}${shipHtml(p.preco)}
 <h2 style="font-size:22px">Descrição</h2><p>${esc(cut(d, 1500))}</p></div></div></div></section>${rel.length ? `<section class="band"><div class="wrap"><h2>Você também pode gostar</h2>${cardList(rel)}${p.marca ? `<p><a href="/marca/${bslug(p.marca)}">Ver todos os produtos ${esc(p.marca)}</a> · <a href="/${cat[0]}">Ver tudo em ${esc(cat[1])}</a></p>` : ''}</div></section>` : ''}`;
       return send(200, page(base, { title: p.titulo_seo || fitTitle(p.nome), desc, canonical: url, image: imgs[0] || p.imagem_url, type: 'product', body,
         jsonld: [org(base), prod, crumbs(base, [['Início', '/'], [cat[1], '/' + cat[0]], ...(p.marca ? [[p.marca, '/marca/' + bslug(p.marca)]] : []), [p.nome, '/produto/' + p.slug]])] }));
