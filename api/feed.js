@@ -1,4 +1,4 @@
-const { SB, CATS, all } = require('./_lib');
+const { SB, CATS, q } = require('./_lib');
 const x = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c])).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '');
 const plain = (t) => String(t || '').replace(/#+|\*\*+/g, ' ').replace(/\s+/g, ' ').trim();
 const cut = (t, n) => (t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '').replace(/[\s,;:+\-–]+$/, '') : t);
@@ -17,9 +17,9 @@ const isBundle = (n) => /\bkit\b|\btrio\b|\bduo\b/i.test(n) || /(Loção Hidrata
 module.exports = async (req, res) => {
   const proto = req.headers['x-forwarded-proto'] || 'https';
   const base = 'https://maltacosmeticos.online';
-  try {
-    const rows = await all('produtos?select=id,slug,nome,marca,descricao,preco,estoque,imagem_url,imagens,sku,ean,categoria_id&ativo=eq.true&order=id');
-    const items = rows.map((p) => {
+  const F = 'produtos?select=id,slug,nome,marca,descricao,preco,estoque,imagem_url,imagens,sku,ean,categoria_id&ativo=eq.true&order=id';
+  const page = async (o) => { for (let a = 0; ; a++) { try { return await q(`${F}&offset=${o}&limit=1000`); } catch (e) { if (a >= 3) throw e; await new Promise((z) => setTimeout(z, 700 * (a + 1))); } } };
+  const item = (p) => {
       const cat = (CATS.find((c) => c[0] === p.categoria_id) || CATS[0])[1];
       const imgs = (p.imagens || []).map((f) => `${SB}/storage/v1/object/public/produtos/${f}`);
       const main = imgs[0] || p.imagem_url;
@@ -45,9 +45,21 @@ ${pack ? `<g:multipack>${pack}</g:multipack>` : ''}
 <g:shipping><g:country>BR</g:country><g:service>PAC</g:service><g:price>${ship} BRL</g:price></g:shipping>
 <g:shipping_weight>0.5 kg</g:shipping_weight>
 </item>`.replace(/\n\n+/g, '\n');
-    });
-    res.setHeader('Content-Type', 'application/xml; charset=utf-8');
-    res.setHeader('Cache-Control', 's-maxage=1800, stale-while-revalidate=86400');
-    res.end(`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">\n<channel>\n<title>Eliza Cosméticos</title>\n<link>${base}/</link>\n<description>Catálogo de produtos da Eliza Cosméticos</description>\n${items.join('\n')}\n</channel>\n</rss>`);
-  } catch (e) { res.statusCode = 500; res.end('erro'); }
+  };
+  let first;
+  try { first = await page(0); } catch (e) { res.statusCode = 500; return res.end('erro'); }
+  res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+  res.setHeader('Cache-Control', 's-maxage=3600, stale-while-revalidate=86400');
+  res.write(`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">\n<channel>\n<title>Eliza Cosméticos</title>\n<link>${base}/</link>\n<description>Catálogo de produtos da Eliza Cosméticos</description>\n`);
+  res.write(first.map(item).join('\n') + '\n');
+  let done = first.length < 1000, o = 1000;
+  try {
+    while (!done) {
+      const offs = [0, 1, 2, 3].map((k) => o + k * 1000);
+      const got = await Promise.all(offs.map(page));
+      for (const d of got) { if (d.length) res.write(d.map(item).join('\n') + '\n'); if (d.length < 1000) { done = true; break; } }
+      o += 4000;
+    }
+  } catch (e) { return res.destroy(e); }
+  res.end('</channel>\n</rss>');
 };

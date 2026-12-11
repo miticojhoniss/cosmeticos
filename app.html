@@ -671,7 +671,7 @@ const SYN={hidratante:['hidrata','creme'],protetor:['fps','solar'],shampoo:['xam
 const sNorm=x=>norm(x).replace(/['’´`]/g,'').replace(/[-/]/g,' ');
 const qTokens=q=>sNorm(q).replace(/[^a-z0-9%,. ]/g,' ').split(/\s+/).filter(t=>t.length>0);
 function searchP(q){const tk=qTokens(q);if(!tk.length)return[];const out=[];
- for(const p of P){const n=sNorm(p.name),b=sNorm(p.brand||''),c=sNorm(CATS.find(x=>x.id==p.cat)?.n||'');const hay=n+' '+b+' '+c;let sc=0,ok=true;
+ for(const p of P){if(!p._h){p._n=sNorm(p.name);p._b=sNorm(p.brand||'');p._h=p._n+' '+p._b+' '+sNorm(CATS.find(x=>x.id==p.cat)?.n||'')}const n=p._n,b=p._b,hay=p._h;let sc=0,ok=true;
   for(const t of tk){let hit=hay.includes(t);if(!hit&&SYN[t])hit=SYN[t].some(s=>hay.includes(norm(s)));if(!hit&&t.length>4)hit=hay.includes(t.slice(0,-1));if(!hit){ok=false;break}
    if(b==t||b.startsWith(t))sc+=6;if(n.startsWith(t))sc+=4;if(new RegExp('(^|\\s)'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(n))sc+=3;else if(n.includes(t))sc+=1}
   if(ok)out.push([sc+(p.stock>0?1:0),p])}
@@ -741,7 +741,7 @@ function route(){
  document.querySelectorAll('nav.cats a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='/'+h));
  const c=CATS.find(c=>c.id==h);
  if(c){current=P.filter(p=>p.cat==c.id);$('#app').innerHTML=list(c.n,current)}
- else if(/^produto-\d+$/.test(h)&&byId(h.slice(8))){const pp=byId(h.slice(8));$('#app').innerHTML=prodPage(pp);document.title=pp.ts||fitTitle(pp.name)}
+ else if(/^produto-\d+$/.test(h)&&byId(h.slice(8))){const pp=byId(h.slice(8));$('#app').innerHTML=prodPage(pp);document.title=pp.ts||fitTitle(pp.name);if(!pp.full)loadFull(pp)}
  else if(h=='marcas'){$('#app').innerHTML=brandsPage()}
  else if(/^marca-/.test(h)){const b=P.find(x=>x.brand&&bslug(x.brand)==h.slice(6))?.brand;current=b?P.filter(x=>x.brand==b):[];$('#app').innerHTML=list(b||'Marca não encontrada',current);if(b)document.querySelector('.lay').classList.add('nof')}
  else if(h=='entrar'||h=='cadastro'||h=='nova-senha'){$('#app').innerHTML=authPage(h)}
@@ -813,7 +813,7 @@ function prodPage(p){pq=1;const c=CATS.find(c=>c.id==p.cat),off=p.old?Math.round
  <button class="add" data-buy="${p.id}">Comprar agora</button>
  <button class="add favbtn${favs.has(p.id)?' on':''}" data-fav="${p.id}" aria-pressed="${favs.has(p.id)}">${favs.has(p.id)?'♥ Nos favoritos':'♡ Favoritar'}</button></div>`:'<p class="empty" style="margin:18px 0">Produto indisponível no momento.</p>'}
  ${shipBox(p.price)}
- <h3 style="font-size:22px;margin:24px 0 8px">Descrição</h3><div class="desc">${fmtDesc(p.desc,p.name)}</div>
+ <h3 style="font-size:22px;margin:24px 0 8px">Descrição</h3><div class="desc">${p.full===false?'<p>Carregando descrição…</p>':fmtDesc(p.desc,p.name)}</div>
  <div class="specs">${[['Marca',p.brand,p.brand?'#marca-'+bslug(p.brand):''],['Categoria',c.n,'#'+c.id],['EAN',p.ean],['Código',p.sku],['Disponibilidade',p.stock>0?'Em estoque':'Indisponível']].filter(x=>x[1]).map(([a,b,h])=>`<div><span>${a}</span>${h?`<a href="${h}"><b>${esc(b)}</b></a>`:`<b>${esc(b)}</b>`}</div>`).join('')}</div>
  <h3 style="font-size:22px;margin:28px 0 8px">Dúvidas frequentes</h3><div class="faq">${FAQ.map(([q,r])=>`<details><summary>${q}</summary><p>${r}</p></details>`).join('')}</div>
  </div></div>
@@ -881,8 +881,13 @@ document.addEventListener('click',e=>{if(e.target.id=='bclear'){brandSel=new Set
 document.addEventListener('click',e=>{if(e.target.id=='more')paint(false)});
 $('#sf').addEventListener('submit',e=>{e.preventDefault();$('#sugg').hidden=true;$('#q').blur();if(curKey()=='busca')route();else go('busca')});
 window.addEventListener('popstate',route);
-async function loadSB(){let all=[];for(let o=0;;o+=1000){const r=await fetch(`${SB}/rest/v1/produtos?select=id,slug,categoria_id,marca,nome,titulo_seo,descricao,preco,preco_antigo,estoque,imagem_url,imagens,sku,ean&ativo=eq.true&order=id&offset=${o}&limit=1000`,{headers:{apikey:SBK}});if(!r.ok)throw 0;const d=await r.json();all=all.concat(d);if(d.length<1000)break}
- return all.map(x=>({...prep({id:x.id,s:x.slug,c:x.categoria_id,b:x.marca,n:x.nome,p:+x.preco,o:+x.preco_antigo||0,k:x.sku,e:x.ean,q:x.estoque}),desc:x.descricao||'',ts:x.titulo_seo||'',img:x.imagem_url||'',imgs:(x.imagens||[]).map(f=>`${SB}/storage/v1/object/public/produtos/${f}`)}))}
+async function loadSB(){const PF=`${SB}/storage/v1/object/public/produtos/`;const get=k=>fetch('/api/catalog?part='+k).then(r=>{if(!r.ok)throw 0;return r.json()});
+ const parts=await Promise.all([0,1,2,3].map(get));while(parts[parts.length-1].more)parts.push(await get(parts.length));
+ const all=[];for(const d of parts)for(const x of d.rows){const b=x[3]>=0?d.brands[x[3]]:'';all.push({...prep({id:x[0],s:x[1],c:x[2],b,n:x[4],p:x[5],o:x[6],q:x[7]}),img:x[8]===1?PF+x[1]+'/1.webp':x[8]?(/^https?:/.test(x[8])?x[8]:PF+x[8]):'',full:false})}
+ if(!all.length)throw 0;return all}
+async function loadFull(p){if(p.full||p._ld)return;p._ld=1;try{const r=await fetch(`${SB}/rest/v1/produtos?id=eq.${p.id}&select=descricao,imagens,sku,ean,titulo_seo`,{headers:{apikey:SBK}});const [x]=await r.json();
+ if(x){p.desc=x.descricao||'';p.sku=x.sku;p.ean=x.ean;p.ts=x.titulo_seo||'';p.imgs=(x.imagens||[]).map(f=>`${SB}/storage/v1/object/public/produtos/${f}`);p.full=true}}catch(e){}p._ld=0;
+ if(curKey()=='produto-'+p.id){const y=scrollY;$('#app').innerHTML=prodPage(p);document.title=p.ts||fitTitle(p.name);scrollTo(0,y)}}
 if(location.hash.length>1){const k=location.hash.slice(1);history.replaceState(null,'','/'+(k=='inicio'?'':k))}
 loadSB().catch(()=>fetch("/products.json").then(r=>r.json()).then(d=>d.map(prep))).then(d=>{P=d;for(const id in cart)if(!byId(id))delete cart[id];route();renderCart();favUI()}).catch(()=>{$('#app').innerHTML='<section class="band"><div class="wrap empty">Não foi possível carregar o catálogo.</div></section>'});
 }

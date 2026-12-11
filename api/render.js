@@ -22,12 +22,13 @@ const CAT_TITLE = { dermocosmeticos: 'Dermocosméticos Originais para Rosto e Co
 const shipHtml = (v) => { const g = Number(v) >= 199; return `<div class="shipbox"><b>Entrega para todo o Brasil pelos Correios</b><ul><li><b>PAC:</b> ${g ? 'grátis' : 'R$ 19,90'}, 6 a 9 dias úteis</li><li><b>Sedex:</b> ${g ? 'grátis' : 'R$ 34,90'}, 2 a 4 dias úteis</li></ul><small>${g ? 'Este produto tem frete grátis. ' : 'Frete grátis em compras acima de R$ 199. '}Separação do pedido em 1 a 2 dias úteis; o prazo de entrega conta a partir da postagem. <a href="/frete">Política de frete</a></small></div>`; };
 const cut = (t, n) => (t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : t);
 let BRANDS = null, BRANDS_AT = 0;
+let BCAT = null;
 async function brands() {
   if (BRANDS && Date.now() - BRANDS_AT < 3600e3) return BRANDS;
-  const rows = await all('produtos?select=marca&ativo=eq.true&marca=not.is.null');
-  const m = new Map();
-  for (const r of rows) m.set(r.marca, (m.get(r.marca) || 0) + 1);
-  BRANDS = m; BRANDS_AT = Date.now();
+  const rows = await all('v_marcas?select=marca,categoria_id,n');
+  const m = new Map(), bc = {};
+  for (const r of rows) { m.set(r.marca, (m.get(r.marca) || 0) + r.n); (bc[r.categoria_id] = bc[r.categoria_id] || []).push([r.marca, r.n]); }
+  BRANDS = m; BCAT = bc; BRANDS_AT = Date.now();
   return m;
 }
 function page(base, { title, desc, canonical, image, jsonld = [], body = '', noindex = false, type = 'website' }) {
@@ -100,18 +101,22 @@ module.exports = async (req, res) => {
     }
     const cat = CATS.find((c) => c[0] === key);
     if (cat) {
-      const allRows = await all(`produtos?select=slug,nome,marca,preco,imagem_url&categoria_id=eq.${cat[0]}&ativo=eq.true&order=id`);
+      await brands();
+      const bc = BCAT[cat[0]] || [], total = bc.reduce((a, x) => a + x[1], 0);
+      const allRows = await q(`produtos?select=slug,nome,marca,preco,imagem_url&categoria_id=eq.${cat[0]}&ativo=eq.true&order=id&limit=348`);
       const rows = allRows.slice(0, 48), rest = allRows.slice(48);
-      const marcasCat = [...new Set(allRows.map((r) => r.marca).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt'));
-      const body = `<section class="band"><div class="wrap"><nav class="crumb"><a href="/">Início</a> › ${esc(cat[1])}</nav><div class="sec-h"><h1 style="font-size:34px;margin:0">${esc(cat[1])}</h1></div><p class="pix">${esc(cat[2])} São ${allRows.length} produtos originais de ${marcasCat.length} marcas, com envio para todo o Brasil.</p>${cardList(rows)}${rest.length ? `<h2>Mais produtos de ${esc(cat[1])}</h2><ul class="seo-list">${rest.map((r) => `<li><a href="/produto/${esc(r.slug)}">${esc(r.nome)}</a></li>`).join('')}</ul>` : ''}<h2>Marcas de ${esc(cat[1])}</h2><p class="seo-brands">${marcasCat.map((b) => `<a href="/marca/${bslug(b)}">${esc(b)}</a>`).join(' · ')}</p></div></section>`;
+      const marcasCat = bc.map((x) => x[0]).sort((a, b) => a.localeCompare(b, 'pt'));
+      const body = `<section class="band"><div class="wrap"><nav class="crumb"><a href="/">Início</a> › ${esc(cat[1])}</nav><div class="sec-h"><h1 style="font-size:34px;margin:0">${esc(cat[1])}</h1></div><p class="pix">${esc(cat[2])} São ${total} produtos originais de ${marcasCat.length} marcas, com envio para todo o Brasil.</p>${cardList(rows)}${rest.length ? `<h2>Mais produtos de ${esc(cat[1])}</h2><ul class="seo-list">${rest.map((r) => `<li><a href="/produto/${esc(r.slug)}">${esc(r.nome)}</a></li>`).join('')}</ul>` : ''}<h2>Marcas de ${esc(cat[1])}</h2><p class="seo-brands">${marcasCat.map((b) => `<a href="/marca/${bslug(b)}">${esc(b)}</a>`).join(' · ')}</p></div></section>`;
       return send(200, page(base, { title: fitTitle(CAT_TITLE[cat[0]] || `${cat[1]} originais`), desc: cut(cat[2] + ' Compre na Eliza Cosméticos.', 158), canonical: `${base}/${cat[0]}`, body,
         jsonld: [org(base), crumbs(base, [['Início', '/'], [cat[1], '/' + cat[0]]]), { '@context': 'https://schema.org', '@type': 'CollectionPage', name: cat[1], url: `${base}/${cat[0]}`, mainEntity: { '@type': 'ItemList', itemListElement: rows.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${base}/produto/${p.slug}` })) } }] }));
     }
     if ((m = key.match(/^marca\/([a-z0-9-]+)$/))) {
       const b = [...(await brands()).keys()].find((x) => bslug(x) === m[1]);
       if (!b) return send(404, page(base, { title: 'Marca não encontrada | Eliza Cosméticos', desc: 'Marca não encontrada.', canonical: base + '/' + key, noindex: true }), 's-maxage=300');
-      const rows = await all(`produtos?select=slug,nome,marca,preco,imagem_url&marca=eq.${encodeURIComponent(b)}&ativo=eq.true&order=id`);
-      const body = `<section class="band"><div class="wrap"><nav class="crumb"><a href="/">Início</a> › <a href="/marcas">Marcas</a> › ${esc(b)}</nav><div class="sec-h"><h1 style="font-size:34px;margin:0">${esc(b)}</h1></div><p class="pix">${rows.length} produto${rows.length > 1 ? 's' : ''} ${esc(b)} originais na Eliza Cosméticos, com envio para todo o Brasil.</p>${cardList(rows)}</div></section>`;
+      const nb = BRANDS.get(b) || 0;
+      const allB = await q(`produtos?select=slug,nome,marca,preco,imagem_url&marca=eq.${encodeURIComponent(b)}&ativo=eq.true&order=id&limit=348`);
+      const rows = allB.slice(0, 48), restB = allB.slice(48);
+      const body = `<section class="band"><div class="wrap"><nav class="crumb"><a href="/">Início</a> › <a href="/marcas">Marcas</a> › ${esc(b)}</nav><div class="sec-h"><h1 style="font-size:34px;margin:0">${esc(b)}</h1></div><p class="pix">${nb} produto${nb > 1 ? 's' : ''} ${esc(b)} originais na Eliza Cosméticos, com envio para todo o Brasil.</p>${cardList(rows)}${restB.length ? `<h2>Mais produtos ${esc(b)}</h2><ul class="seo-list">${restB.map((r) => `<li><a href="/produto/${esc(r.slug)}">${esc(r.nome)}</a></li>`).join('')}</ul>` : ''}</div></section>`;
       return send(200, page(base, { title: fitTitle(`${b}: produtos originais`), desc: cut(`Compre produtos ${b} originais na Eliza Cosméticos: ${rows.slice(0, 3).map((r) => r.nome).join(', ')}. Envio para todo o Brasil.`, 158), canonical: `${base}/marca/${m[1]}`, body,
         jsonld: [org(base), crumbs(base, [['Início', '/'], ['Marcas', '/marcas'], [b, '/marca/' + m[1]]])] }));
     }
