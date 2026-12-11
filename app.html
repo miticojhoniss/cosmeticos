@@ -317,7 +317,7 @@ body.cko .ckstrip{display:block;background:var(--wine);color:#fff;text-align:cen
         <div><h3>Institucional</h3><ul><li><a href="/aviso-legal">Aviso legal</a></li><li><a href="/pagamento">Formas de pagamento</a></li><li><a href="/frete">Política de frete</a></li><li><a href="/privacidade">Política de privacidade</a></li><li><a href="/reembolso">Política de reembolso</a></li><li><a href="/trocas-e-devolucoes">Política de trocas e devoluções</a></li><li><a href="/termos">Termos e condições de uso</a></li></ul></div>
       </div>
       <div class="ft-contact"><h3>Contato</h3>
-        <a class="ci" href="https://www.google.com/maps/search/?api=1&query=Rua+Cear%C3%A1+250+Vila+Cristovam+Limeira+SP+13480-565" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><p>Rua Ceará, 250, Vila Cristovam, Limeira/SP, CEP 13480-565</p></a>
+        <a class="ci" href="https://www.google.com/maps/search/?api=1&query=Rua+Cear%C3%A1+250+Vila+Cristovam+Limeira+SP+13480-565" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><p>Rua Ceará, 250, Vila Cristovam, Limeira/SP, CEP 13.480-565</p></a>
         <a class="ci" href="tel:+551934426723"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><p><b>Telefone</b><br>(19) 3442-6723</p></a>
         <a class="ci" href="https://wa.me/5545999658427" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12Z"/></svg><p><b>WhatsApp</b><br>(45) 99965-8427</p></a>
         <a class="ci" href="mailto:contato@elizacosmeticos.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><p>contato@elizacosmeticos.com</p></a>
@@ -460,8 +460,8 @@ let current=[],shown=0;const PAGE=48;
 function paint(reset){const g=$('#g');if(!g)return;if(reset){shown=0;g.innerHTML=current.length?'':'<div class="empty">Nenhum produto encontrado. Tente outro termo.</div>'}
  const next=current.slice(shown,shown+PAGE);g.insertAdjacentHTML('beforeend',next.map(card).join(''));shown+=next.length;$('#more').hidden=shown>=current.length;
  if(!$('#more').hidden)$('#more').textContent=`Ver mais produtos (${current.length-shown} restantes)`}
-const EMP={rs:'MARIA ELISA SALHAB ALVES',fan:'Malta Cosméticos',cnpj:'58.047.150/0001-30',
- end:'Rua Ceará, 250, Vila Cristovam, Limeira/SP, CEP 13480-565',
+const EMP={rs:'MARIA ELISA SALHAB ALVES',fan:'ELIZA COSMETICOS E PRESENTES',cnpj:'58.047.150/0001-30',
+ end:'Rua Ceará, 250, Vila Cristovam, Limeira/SP, CEP 13.480-565',
  tel:'(19) 3442-6723',wpp:'(45) 99965-8427',email:'contato@elizacosmeticos.com',hor:'segunda a sexta, das 9h às 18h; sábado, das 9h às 13h (exceto feriados)'};
 const ID=`<div class="id"><b>${EMP.rs}</b> (${EMP.fan}) · CNPJ ${EMP.cnpj}<br>${EMP.end}<br>Telefone ${EMP.tel} · WhatsApp ${EMP.wpp} · ${EMP.email}</div>`;
 const CT=`<h3>Contato</h3><p>Telefone <a href="tel:+551934426723"><b>(19) 3442-6723</b></a> · WhatsApp <a href="https://wa.me/5545999658427"><b>${EMP.wpp}</b></a> · ${EMP.email}<br>Atendimento: ${EMP.hor}.</p>`;
