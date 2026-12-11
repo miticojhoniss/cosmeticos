@@ -35,6 +35,6 @@ ${bundle ? '<g:is_bundle>yes</g:is_bundle>' : ''}
     });
     res.setHeader('Content-Type', 'application/xml; charset=utf-8');
     res.setHeader('Cache-Control', 's-maxage=1800, stale-while-revalidate=86400');
-    res.end(`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">\n<channel>\n<title>Malta Cosméticos</title>\n<link>${base}/</link>\n<description>Catálogo de produtos da Malta Cosméticos</description>\n${items.join('\n')}\n</channel>\n</rss>`);
+    res.end(`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">\n<channel>\n<title>Eliza Cosméticos</title>\n<link>${base}/</link>\n<description>Catálogo de produtos da Eliza Cosméticos</description>\n${items.join('\n')}\n</channel>\n</rss>`);
   } catch (e) { res.statusCode = 500; res.end('erro'); }
 };

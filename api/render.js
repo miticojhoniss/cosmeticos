@@ -5,7 +5,7 @@ const POLHTML = require('./_pol.json');
 
 let TPL = null;
 const tpl = () => (TPL ||= fs.readFileSync(path.join(process.cwd(), 'app.html'), 'utf8'));
-const SUF=' | Malta Cosméticos';
+const SUF=' | Eliza Cosméticos';
 function cutW(t,max){t=String(t).trim();if(t.length<=max)return t;let x=t.slice(0,max+1);const sp=x.lastIndexOf(' ');x=sp>10?x.slice(0,sp):t.slice(0,max);
  for(let k=0;k<3;k++)x=x.replace(/[\s,;:+\-–|/(]+$/,'').replace(/\s+(com|de|da|do|das|dos|e|para|em|a|o|à|ao|na|no|por|sem)$/i,'').replace(/\s+[A-Za-zÀ-ÿ]{1,2}$/,'');return x}
 function fitTitle(main,suffix=SUF,max=60){main=String(main||'').replace(/\s+/g,' ').trim();
@@ -40,7 +40,7 @@ function page(base, { title, desc, canonical, image, jsonld = [], body = '', noi
     .replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${D}">`)
     .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${esc(canonical)}">`)
     .replace(/<meta property="og:type" content="[^"]*">/, `<meta property="og:type" content="${type}">`)
-    .replace(/<meta property="og:image" content="[^"]*">/, `<meta property="og:image" content="${esc(image || base + '/assets/og.jpg?v=2')}">`);
+    .replace(/<meta property="og:image" content="[^"]*">/, `<meta property="og:image" content="${esc(image || base + '/assets/og.jpg?v=3')}">`);
   const extra = (noindex ? '<meta name="robots" content="noindex, follow">\n' : '<meta name="robots" content="index, follow, max-image-preview:large">\n') +
     jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n');
   h = h.replace('</head>', extra + '\n</head>');
@@ -49,7 +49,7 @@ function page(base, { title, desc, canonical, image, jsonld = [], body = '', noi
 }
 const org = (base) => ({
   '@context': 'https://schema.org', '@type': 'OnlineStore', '@id': base + '/#loja', name: STORE.name, legalName: STORE.legal, url: base + '/',
-  logo: base + '/assets/logo.webp?v=2', image: base + '/assets/og.jpg?v=2', taxID: STORE.cnpj, email: STORE.email, telephone: STORE.phone,
+  logo: base + '/assets/logo.webp?v=3', image: base + '/assets/og.jpg?v=3', taxID: STORE.cnpj, email: STORE.email, telephone: STORE.phone,
   address: { '@type': 'PostalAddress', streetAddress: STORE.street, addressLocality: STORE.city, addressRegion: STORE.uf, postalCode: STORE.cep, addressCountry: 'BR' },
   contactPoint: { '@type': 'ContactPoint', telephone: STORE.phone, contactType: 'customer service', availableLanguage: 'Portuguese' },
 });
@@ -68,7 +68,7 @@ module.exports = async (req, res) => {
     let m;
     if ((m = key.match(/^produto\/([a-z0-9-]+)$/))) {
       const [p] = await q(`produtos?select=id,slug,nome,titulo_seo,marca,descricao,preco,estoque,imagem_url,imagens,sku,ean,categoria_id&slug=eq.${encodeURIComponent(m[1])}&ativo=eq.true`);
-      if (!p) return send(404, page(base, { title: 'Produto não encontrado | Malta Cosméticos', desc: 'Este produto não está mais disponível.', canonical: base + '/' + key, noindex: true }), 's-maxage=300');
+      if (!p) return send(404, page(base, { title: 'Produto não encontrado | Eliza Cosméticos', desc: 'Este produto não está mais disponível.', canonical: base + '/' + key, noindex: true }), 's-maxage=300');
       const cat = CATS.find((c) => c[0] === p.categoria_id) || CATS[0];
       const url = `${base}/produto/${p.slug}`;
       const imgs = (p.imagens || []).map((f) => `${SB}/storage/v1/object/public/produtos/${f}`);
@@ -104,32 +104,32 @@ module.exports = async (req, res) => {
       const rows = allRows.slice(0, 48), rest = allRows.slice(48);
       const marcasCat = [...new Set(allRows.map((r) => r.marca).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt'));
       const body = `<section class="band"><div class="wrap"><nav class="crumb"><a href="/">Início</a> › ${esc(cat[1])}</nav><div class="sec-h"><h1 style="font-size:34px;margin:0">${esc(cat[1])}</h1></div><p class="pix">${esc(cat[2])} São ${allRows.length} produtos originais de ${marcasCat.length} marcas, com envio para todo o Brasil.</p>${cardList(rows)}${rest.length ? `<h2>Mais produtos de ${esc(cat[1])}</h2><ul class="seo-list">${rest.map((r) => `<li><a href="/produto/${esc(r.slug)}">${esc(r.nome)}</a></li>`).join('')}</ul>` : ''}<h2>Marcas de ${esc(cat[1])}</h2><p class="seo-brands">${marcasCat.map((b) => `<a href="/marca/${bslug(b)}">${esc(b)}</a>`).join(' · ')}</p></div></section>`;
-      return send(200, page(base, { title: fitTitle(CAT_TITLE[cat[0]] || `${cat[1]} originais`), desc: cut(cat[2] + ' Compre na Malta Cosméticos.', 158), canonical: `${base}/${cat[0]}`, body,
+      return send(200, page(base, { title: fitTitle(CAT_TITLE[cat[0]] || `${cat[1]} originais`), desc: cut(cat[2] + ' Compre na Eliza Cosméticos.', 158), canonical: `${base}/${cat[0]}`, body,
         jsonld: [org(base), crumbs(base, [['Início', '/'], [cat[1], '/' + cat[0]]]), { '@context': 'https://schema.org', '@type': 'CollectionPage', name: cat[1], url: `${base}/${cat[0]}`, mainEntity: { '@type': 'ItemList', itemListElement: rows.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${base}/produto/${p.slug}` })) } }] }));
     }
     if ((m = key.match(/^marca\/([a-z0-9-]+)$/))) {
       const b = [...(await brands()).keys()].find((x) => bslug(x) === m[1]);
-      if (!b) return send(404, page(base, { title: 'Marca não encontrada | Malta Cosméticos', desc: 'Marca não encontrada.', canonical: base + '/' + key, noindex: true }), 's-maxage=300');
+      if (!b) return send(404, page(base, { title: 'Marca não encontrada | Eliza Cosméticos', desc: 'Marca não encontrada.', canonical: base + '/' + key, noindex: true }), 's-maxage=300');
       const rows = await all(`produtos?select=slug,nome,marca,preco,imagem_url&marca=eq.${encodeURIComponent(b)}&ativo=eq.true&order=id`);
-      const body = `<section class="band"><div class="wrap"><nav class="crumb"><a href="/">Início</a> › <a href="/marcas">Marcas</a> › ${esc(b)}</nav><div class="sec-h"><h1 style="font-size:34px;margin:0">${esc(b)}</h1></div><p class="pix">${rows.length} produto${rows.length > 1 ? 's' : ''} ${esc(b)} originais na Malta Cosméticos, com envio para todo o Brasil.</p>${cardList(rows)}</div></section>`;
-      return send(200, page(base, { title: fitTitle(`${b}: produtos originais`), desc: cut(`Compre produtos ${b} originais na Malta Cosméticos: ${rows.slice(0, 3).map((r) => r.nome).join(', ')}. Envio para todo o Brasil.`, 158), canonical: `${base}/marca/${m[1]}`, body,
+      const body = `<section class="band"><div class="wrap"><nav class="crumb"><a href="/">Início</a> › <a href="/marcas">Marcas</a> › ${esc(b)}</nav><div class="sec-h"><h1 style="font-size:34px;margin:0">${esc(b)}</h1></div><p class="pix">${rows.length} produto${rows.length > 1 ? 's' : ''} ${esc(b)} originais na Eliza Cosméticos, com envio para todo o Brasil.</p>${cardList(rows)}</div></section>`;
+      return send(200, page(base, { title: fitTitle(`${b}: produtos originais`), desc: cut(`Compre produtos ${b} originais na Eliza Cosméticos: ${rows.slice(0, 3).map((r) => r.nome).join(', ')}. Envio para todo o Brasil.`, 158), canonical: `${base}/marca/${m[1]}`, body,
         jsonld: [org(base), crumbs(base, [['Início', '/'], ['Marcas', '/marcas'], [b, '/marca/' + m[1]]])] }));
     }
     if (key === '') {
       const cats = await Promise.all(CATS.map((c) => q(`produtos?select=slug,nome,marca,preco,imagem_url&categoria_id=eq.${c[0]}&ativo=eq.true&order=id&limit=8`)));
       const bm = await brands(); const total = [...bm.values()].reduce((a, b) => a + b, 0);
       const top = [...bm.entries()].sort((a, b) => b[1] - a[1]).slice(0, 40).map(([b]) => b).sort((a, b) => a.localeCompare(b, 'pt'));
-      const body = `<section class="band"><div class="wrap"><h1>Malta Cosméticos: dermocosméticos, maquiagem e cuidados capilares originais</h1><p class="pix">Loja de cosméticos em Limeira/SP com mais de ${Math.floor(total / 100) * 100} produtos originais de ${bm.size} marcas, como Vichy, La Roche-Posay, CeraVe, Eucerin, L'Oréal, Wella e Kérastase. Envio para todo o Brasil, frete grátis acima de R$ 199 e parcelamento em até 6x sem juros.</p></div></section>` +
+      const body = `<section class="band"><div class="wrap"><h1>Eliza Cosméticos: dermocosméticos, maquiagem e cuidados capilares originais</h1><p class="pix">Loja de cosméticos em Limeira/SP com mais de ${Math.floor(total / 100) * 100} produtos originais de ${bm.size} marcas, como Vichy, La Roche-Posay, CeraVe, Eucerin, L'Oréal, Wella e Kérastase. Envio para todo o Brasil, frete grátis acima de R$ 199 e parcelamento em até 6x sem juros.</p></div></section>` +
         CATS.map((c, i) => `<section class="band"><div class="wrap"><div class="sec-h"><h2><a href="/${c[0]}">${esc(c[1])}</a></h2></div><p class="pix">${esc(c[2])}</p>${cardList(cats[i])}<p><a href="/${c[0]}">Ver todos os produtos de ${esc(c[1])}</a></p></div></section>`).join('') +
         `<section class="band"><div class="wrap"><h2><a href="/marcas">Marcas</a></h2><p class="seo-brands">${top.map((b) => `<a href="/marca/${bslug(b)}">${esc(b)}</a>`).join(' · ')}</p></div></section>`;
       const site = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': base + '/#site', name: STORE.name, url: base + '/', inLanguage: 'pt-BR', publisher: { '@id': base + '/#loja' },
         potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: base + '/busca?q={search_term_string}' }, 'query-input': 'required name=search_term_string' } };
-      return send(200, page(base, { title: 'Malta Cosméticos | Dermocosméticos, Maquiagem e Cabelos', desc: `Mais de ${Math.floor(total / 100) * 100} produtos originais de dermocosméticos, protetor solar, maquiagem e cuidados capilares. Envio para todo o Brasil e até 6x sem juros.`, canonical: base + '/', body, jsonld: [org(base), site] }));
+      return send(200, page(base, { title: 'Eliza Cosméticos | Dermocosméticos, Maquiagem e Cabelos', desc: `Mais de ${Math.floor(total / 100) * 100} produtos originais de dermocosméticos, protetor solar, maquiagem e cuidados capilares. Envio para todo o Brasil e até 6x sem juros.`, canonical: base + '/', body, jsonld: [org(base), site] }));
     }
     if (key === 'marcas') {
       const bm = await brands(); const list = [...bm.entries()].sort((a, b) => a[0].localeCompare(b[0], 'pt'));
-      const body = `<section class="band"><div class="wrap"><nav class="crumb"><a href="/">Início</a> › Marcas</nav><h1>Todas as marcas</h1><p class="pix">${list.length} marcas originais de dermocosméticos, maquiagem, cabelos e corpo na Malta Cosméticos.</p><ul class="seo-list">${list.map(([b, n]) => `<li><a href="/marca/${bslug(b)}">${esc(b)}</a> (${n})</li>`).join('')}</ul></div></section>`;
-      return send(200, page(base, { title: 'Todas as marcas | Malta Cosméticos', desc: cut(`Conheça as ${list.length} marcas originais da Malta Cosméticos: ${list.slice(0, 12).map(([b]) => b).join(', ')} e muito mais.`, 158), canonical: base + '/marcas', body,
+      const body = `<section class="band"><div class="wrap"><nav class="crumb"><a href="/">Início</a> › Marcas</nav><h1>Todas as marcas</h1><p class="pix">${list.length} marcas originais de dermocosméticos, maquiagem, cabelos e corpo na Eliza Cosméticos.</p><ul class="seo-list">${list.map(([b, n]) => `<li><a href="/marca/${bslug(b)}">${esc(b)}</a> (${n})</li>`).join('')}</ul></div></section>`;
+      return send(200, page(base, { title: 'Todas as marcas | Eliza Cosméticos', desc: cut(`Conheça as ${list.length} marcas originais da Eliza Cosméticos: ${list.slice(0, 12).map(([b]) => b).join(', ')} e muito mais.`, 158), canonical: base + '/marcas', body,
         jsonld: [org(base), crumbs(base, [['Início', '/'], ['Marcas', '/marcas']])] }));
     }
     if (POL[key]) {
@@ -137,9 +137,9 @@ module.exports = async (req, res) => {
       return send(200, page(base, { title: fitTitle(POL[key]), desc: `${POL[key]} da Eliza Cosméticos e Presentes, CNPJ ${STORE.cnpj}, ${STORE.city}/${STORE.uf}.`, canonical: `${base}/${key}`, jsonld: [org(base)], noindex: key === 'rastreio', body }));
     }
     if (NOINDEX.has(key)) {
-      return send(200, page(base, { title: 'Malta Cosméticos', desc: 'Malta Cosméticos', canonical: `${base}/${key}`, noindex: true }), 'no-store');
+      return send(200, page(base, { title: 'Eliza Cosméticos', desc: 'Eliza Cosméticos', canonical: `${base}/${key}`, noindex: true }), 'no-store');
     }
-    return send(404, page(base, { title: 'Página não encontrada | Malta Cosméticos', desc: 'Página não encontrada.', canonical: base + '/' + key, noindex: true }), 's-maxage=300');
+    return send(404, page(base, { title: 'Página não encontrada | Eliza Cosméticos', desc: 'Página não encontrada.', canonical: base + '/' + key, noindex: true }), 's-maxage=300');
   } catch (e) {
     return send(200, tpl(), 'no-store');
   }
