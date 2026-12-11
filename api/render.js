@@ -40,7 +40,7 @@ function page(base, { title, desc, canonical, image, jsonld = [], body = '', noi
     .replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${D}">`)
     .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${esc(canonical)}">`)
     .replace(/<meta property="og:type" content="[^"]*">/, `<meta property="og:type" content="${type}">`)
-    .replace(/<meta property="og:image" content="[^"]*">/, `<meta property="og:image" content="${esc(image || base + '/assets/og.jpg')}">`);
+    .replace(/<meta property="og:image" content="[^"]*">/, `<meta property="og:image" content="${esc(image || base + '/assets/og.jpg?v=2')}">`);
   const extra = (noindex ? '<meta name="robots" content="noindex, follow">\n' : '<meta name="robots" content="index, follow, max-image-preview:large">\n') +
     jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n');
   h = h.replace('</head>', extra + '\n</head>');
@@ -49,7 +49,7 @@ function page(base, { title, desc, canonical, image, jsonld = [], body = '', noi
 }
 const org = (base) => ({
   '@context': 'https://schema.org', '@type': 'OnlineStore', '@id': base + '/#loja', name: STORE.name, legalName: STORE.legal, url: base + '/',
-  logo: base + '/assets/logo.webp', image: base + '/assets/og.jpg', taxID: STORE.cnpj, email: STORE.email, telephone: STORE.phone,
+  logo: base + '/assets/logo.webp?v=2', image: base + '/assets/og.jpg?v=2', taxID: STORE.cnpj, email: STORE.email, telephone: STORE.phone,
   address: { '@type': 'PostalAddress', streetAddress: STORE.street, addressLocality: STORE.city, addressRegion: STORE.uf, postalCode: STORE.cep, addressCountry: 'BR' },
   contactPoint: { '@type': 'ContactPoint', telephone: STORE.phone, contactType: 'customer service', availableLanguage: 'Portuguese' },
 });
