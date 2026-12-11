@@ -34,6 +34,6 @@ async function all(path) {
 const STORE = {
   name: 'Malta Cosméticos', legal: 'MARIA ELISA SALHAB ALVES', cnpj: '58.047.150/0001-30',
   street: 'Rua Ceará, 250, Vila Cristovam', city: 'Limeira', uf: 'SP', cep: '13480-565',
-  phone: '+55-19-3442-6723', email: 'atendimento@maltacosmeticos.online',
+  phone: '+55-19-3442-6723', email: 'contato@elizacosmeticos.com',
 };
 module.exports = { SB, KEY, CATS, POL, NOINDEX, norm, bslug, esc, q, all, STORE };
