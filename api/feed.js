@@ -3,6 +3,17 @@ const x = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<'
 const plain = (t) => String(t || '').replace(/#+|\*\*+/g, ' ').replace(/\s+/g, ' ').trim();
 const cut = (t, n) => (t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '').replace(/[\s,;:+\-–]+$/, '') : t);
 const gtinOk = (g) => { if (!/^\d{8}$|^\d{12,14}$/.test(g || '')) return false; const d = g.split('').map(Number); const c = d.pop(); let s = 0; d.reverse().forEach((v, i) => (s += v * (i % 2 ? 1 : 3))); return (10 - (s % 10)) % 10 === c; };
+const NUM = { dois: 2, duas: 2, tres: 3, 'três': 3, quatro: 4, seis: 6 };
+const packOf = (n) => {
+  if (/\s\+\s|\be\s+condicionador|shampoo,|trio|duo|itens|produtos/i.test(n)) return 0;
+  const pats = [/kit\s*c\s*\/\s*(\d+)\s*un/i, /kit\s+c\/\s*(\d+)/i, /^kit\s+0?(\d+)\s*(un)?\b/i, /\((\d+)\s*unidades\)/i, /(\d+)\s*pacotes/i, /\bcom\s+(\d+)\s+unidades\b(?!\s*de\s*\d)/i, /\b(\d+)\s+unidades(\s+de\s+\d+\w*\s*cada)?$/i, /kit\s+com\s+(\d+)\s+unidades/i, /com\s+(\d+)\s+unidades\s+de\s+\d/i, /\b(\d+)\s+unidades\s+com\s+\d/i];
+  if (!/\bkit\b/i.test(n)) return 0;
+  for (const r of pats) { const m = n.match(r); if (m) { const v = +m[1]; if (v >= 2 && v <= 12) return v; } }
+  const w = n.match(/kit\s+(?:com\s+)?(dois|duas|tr[eê]s|quatro|seis)\b/i) || n.match(/kit\s*-\s*(\d+)\s/i);
+  if (w) { const v = NUM[w[1].toLowerCase()] || +w[1]; if (v >= 2 && v <= 12) return v; }
+  return 0;
+};
+const isBundle = (n) => /\bkit\b|\btrio\b|\bduo\b/i.test(n) || /(Loção Hidratante \d+ml \+ Cicaplast|Shaving Gel Nerk( Menthol)? \+ Shaving Cream|Grooming Capilar Nerk \+ Shaving|Blant Blindagem das Unhas Fibra de Nylon \+|Base Amarga \+ Gel Amargo|\(shampoo \+ Tratamento\))/i.test(n);
 module.exports = async (req, res) => {
   const proto = req.headers['x-forwarded-proto'] || 'https';
   const base = 'https://maltacosmeticos.online';
@@ -12,7 +23,8 @@ module.exports = async (req, res) => {
       const cat = (CATS.find((c) => c[0] === p.categoria_id) || CATS[0])[1];
       const imgs = (p.imagens || []).map((f) => `${SB}/storage/v1/object/public/produtos/${f}`);
       const main = imgs[0] || p.imagem_url;
-      const bundle = /^kit\b/i.test(p.nome) && /\s\+\s/.test(p.nome);
+      const pack = packOf(p.nome);
+      const bundle = !pack && isBundle(p.nome);
       const ship = Number(p.preco) >= 199 ? '0.00' : '19.90';
       const gtin = gtinOk(p.ean) ? p.ean : null;
       return `<item>
@@ -28,6 +40,7 @@ ${imgs.slice(1, 11).map((u) => `<g:additional_image_link>${x(u)}</g:additional_i
 <g:brand>${x(p.marca)}</g:brand>
 ${gtin ? `<g:gtin>${gtin}</g:gtin>` : '<g:identifier_exists>no</g:identifier_exists>'}
 ${bundle ? '<g:is_bundle>yes</g:is_bundle>' : ''}
+${pack ? `<g:multipack>${pack}</g:multipack>` : ''}
 <g:product_type>${x('Beleza > ' + cat)}</g:product_type>
 <g:shipping><g:country>BR</g:country><g:service>PAC</g:service><g:price>${ship} BRL</g:price></g:shipping>
 <g:shipping_weight>0.5 kg</g:shipping_weight>
