@@ -134,7 +134,7 @@ module.exports = async (req, res) => {
     }
     if (POL[key]) {
       const body = key !== 'rastreio' && POLHTML[key] ? POLHTML[key].split('__HOST__').join(esc(req.headers['x-forwarded-host'] || req.headers.host)) : '';
-      return send(200, page(base, { title: fitTitle(POL[key]), desc: `${POL[key]} da Malta Cosméticos – ${STORE.legal}, CNPJ ${STORE.cnpj}, ${STORE.city}/${STORE.uf}.`, canonical: `${base}/${key}`, jsonld: [org(base)], noindex: key === 'rastreio', body }));
+      return send(200, page(base, { title: fitTitle(POL[key]), desc: `${POL[key]} da Eliza Cosméticos e Presentes, CNPJ ${STORE.cnpj}, ${STORE.city}/${STORE.uf}.`, canonical: `${base}/${key}`, jsonld: [org(base)], noindex: key === 'rastreio', body }));
     }
     if (NOINDEX.has(key)) {
       return send(200, page(base, { title: 'Malta Cosméticos', desc: 'Malta Cosméticos', canonical: `${base}/${key}`, noindex: true }), 'no-store');
