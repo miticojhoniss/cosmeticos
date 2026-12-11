@@ -32,8 +32,8 @@ async function all(path) {
   return out;
 }
 const STORE = {
-  name: 'Malta Cosméticos', legal: '67.600.045 PRISCILA DE PAULA PEREIRA MALTA', cnpj: '67.600.045/0001-78',
-  street: 'Alameda Rui Ferreira, 61, Centro', city: 'Foz do Iguaçu', uf: 'PR', cep: '85851-400',
+  name: 'Malta Cosméticos', legal: 'MARIA ELISA SALHAB ALVES', cnpj: '58.047.150/0001-30',
+  street: 'Rua Ceará, 250, Vila Cristovam', city: 'Limeira', uf: 'SP', cep: '13480-565',
   phone: '+55-45-99965-8427', email: 'atendimento@maltacosmeticos.online',
 };
 module.exports = { SB, KEY, CATS, POL, NOINDEX, norm, bslug, esc, q, all, STORE };
