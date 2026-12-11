@@ -402,8 +402,8 @@ const scene=`<svg class="scene" viewBox="0 0 560 400" role="img" aria-label="Fra
 <g><rect x="480" y="200" width="34" height="60" rx="14" fill="#c0616f"/><rect x="474" y="256" width="46" height="64" rx="10" fill="#6b1d33"/></g>
 <circle cx="150" cy="80" r="6" fill="#fff" opacity=".8"/><circle cx="420" cy="120" r="4" fill="#fff" opacity=".8"/><circle cx="470" cy="70" r="7" fill="#fff" opacity=".6"/></svg>`;
 
-let cart={};try{cart=JSON.parse(localStorage.getItem('malta-cart')||'{}')}catch(e){}
-const save=()=>{try{localStorage.setItem('malta-cart',JSON.stringify(cart))}catch(e){}};
+let cart={};try{cart=JSON.parse(localStorage.getItem('loja-cart')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('loja-cart',JSON.stringify(cart))}catch(e){}};
 const byId=id=>P.find(p=>p.id==id);
 
 function home(){
@@ -584,8 +584,8 @@ function qr(seed){let h=0;for(const c of seed)h=(h*31+c.charCodeAt(0))>>>0;let r
  return `<svg viewBox="-2 -2 29 29" role="img" aria-label="QR Code Pix de exemplo"><rect x="-2" y="-2" width="29" height="29" fill="#fff"/><g fill="#2b1118">${r}</g></svg>`}
 const SB='https://wilralriqtfvklgyjlef.supabase.co',SBK='sb_publishable_fO0oCD_OQUSxmSgp8I8Blg_TUgO4vDA';
 const sb=window.supabase?window.supabase.createClient(SB,SBK,{auth:{flowType:'pkce',detectSessionInUrl:true,persistSession:true}}):null;
-let user=null,favs=new Set();try{favs=new Set(JSON.parse(localStorage.getItem('malta-favs')||'[]'))}catch(e){}
-const saveFavLocal=()=>{try{localStorage.setItem('malta-favs',JSON.stringify([...favs]))}catch(e){}};
+let user=null,favs=new Set();try{favs=new Set(JSON.parse(localStorage.getItem('loja-favs')||'[]'))}catch(e){}
+const saveFavLocal=()=>{try{localStorage.setItem('loja-favs',JSON.stringify([...favs]))}catch(e){}};
 function favUI(){const n=favs.size;$('#fcount').hidden=!n;$('#fcount').textContent=n;
  document.querySelectorAll('[data-fav]').forEach(b=>{const on=favs.has(+b.dataset.fav);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);if(b.classList.contains('favbtn'))b.textContent=on?'♥ Nos favoritos':'♡ Favoritar'})}
 async function toggleFav(id){const on=!favs.has(id);on?favs.add(id):favs.delete(id);saveFavLocal();favUI();toast(on?'Adicionado aos favoritos':'Removido dos favoritos');
@@ -615,7 +615,7 @@ document.addEventListener('submit',async e=>{if(e.target.id=='acc-form'){e.preve
  btn.disabled=false;
  if(r.error){$('#aerr').textContent=ERR[r.error.message]||(/is invalid/.test(r.error.message)?'Esse e-mail não foi aceito. Use um e-mail real que você consiga abrir.':/rate limit|security purposes/i.test(r.error.message)?'Muitas tentativas seguidas. Aguarde alguns minutos e tente de novo.':/Password should/.test(r.error.message)?'A senha precisa ter pelo menos 8 caracteres.':r.error.message);return}
  if(m=='cadastro'&&!r.data.session){$('#app').innerHTML=`<section class="band"><div class="authbox panel"><h2>Confirme seu e-mail</h2><p>Enviamos um link para <b>${esc(email)}</b>. Abra o e-mail e clique no link para ativar sua conta.</p><a class="cta" href="/">Continuar comprando</a></div></section>`;return}
- toast(m=='nova-senha'?'Senha alterada':'Bem-vindo(a)!');let nx='conta';try{nx=sessionStorage.getItem('malta-after')||'conta';sessionStorage.removeItem('malta-after')}catch(_){}co.pref=false;go(nx)});
+ toast(m=='nova-senha'?'Senha alterada':'Bem-vindo(a)!');let nx='conta';try{nx=sessionStorage.getItem('loja-after')||'conta';sessionStorage.removeItem('loja-after')}catch(_){}co.pref=false;go(nx)});
 document.addEventListener('click',async e=>{const f=e.target.closest('[data-fav]');if(f){e.preventDefault();toggleFav(+f.dataset.fav);return}
  if(e.target.id=='forgot'){const email=$('#a-email').value.trim();if(!email){$('#aerr').textContent='Digite seu e-mail acima e clique de novo.';return}
   const r=await sb.auth.resetPasswordForEmail(email,{redirectTo:location.origin+'/'});$('#aerr').textContent=r.error?r.error.message:'Se o e-mail estiver cadastrado, enviamos um link para criar uma nova senha.'}
@@ -662,7 +662,7 @@ async function cepFill(el){const d=el.value.replace(/\D/g,'');if(d.length!=8||el
 document.addEventListener('input',e=>{if(e.target.id=='e-cep'||e.target.id=='f-cep')cepFill(e.target)});
 document.addEventListener('click',e=>{const k=e.target.closest('[data-ck]');if(!k)return;const v=k.dataset.ck;
  if(v=='guest'){co.guest=true;$('#app').innerHTML=checkout();$('#f-nome')?.focus();return}
- try{sessionStorage.setItem('malta-after','checkout')}catch(_){}go(v)});
+ try{sessionStorage.setItem('loja-after','checkout')}catch(_){}go(v)});
 async function prefillCo(){if(!user||!sb||co.pref)return;co.pref=true;const [c,e]=await Promise.all([sb.from('clientes').select('nome,telefone,cpf').eq('id',user.id).maybeSingle(),sb.from('enderecos').select('*').eq('cliente_id',user.id).order('id').limit(1)]);
  const d=co.d,a=e.data?.[0]||{},put=(k,v)=>{if(v&&!d[k])d[k]=v};put('nome',c.data?.nome||user.user_metadata?.nome);put('email',user.email);put('tel',c.data?.telefone);put('cpf',c.data?.cpf);
  put('cep',a.cep);put('rua',a.rua);put('num',a.numero);put('comp',a.complemento);put('bairro',a.bairro);put('cidade',a.cidade);put('uf',a.uf);if(curKey()=='checkout'&&co.step==0)$('#app').innerHTML=checkout()}
