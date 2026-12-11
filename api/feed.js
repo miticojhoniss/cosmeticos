@@ -30,7 +30,7 @@ module.exports = async (req, res) => {
       return `<item>
 <g:id>${x(p.sku || 'UNI-' + p.id)}</g:id>
 <g:title>${x(cut(p.nome, 150))}</g:title>
-<g:description>${x(cut(plain(p.descricao) || p.nome, 5000))}</g:description>
+<g:description>${x(cut(plain(p.descricao) || p.nome, 1500))}</g:description>
 <g:link>${x(`${base}/produto/${p.slug}`)}</g:link>
 <g:image_link>${x(main)}</g:image_link>
 ${imgs.slice(1, 11).map((u) => `<g:additional_image_link>${x(u)}</g:additional_image_link>`).join('\n')}
