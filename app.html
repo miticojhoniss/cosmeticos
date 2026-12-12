@@ -741,7 +741,7 @@ function route(){
  document.querySelectorAll('nav.cats a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='/'+h));
  const c=CATS.find(c=>c.id==h);
  if(c){current=P.filter(p=>p.cat==c.id);$('#app').innerHTML=list(c.n,current)}
- else if(/^produto-\d+$/.test(h)&&byId(h.slice(8))){const pp=byId(h.slice(8));$('#app').innerHTML=prodPage(pp);document.title=pp.ts||fitTitle(pp.name);if(!pp.full)loadFull(pp)}
+ else if(/^produto-\d+$/.test(h)&&byId(h.slice(8))){const pp=byId(h.slice(8));$('#app').innerHTML=prodPage(pp);document.title=pp.name+' | Eliza Cosméticos';if(!pp.full)loadFull(pp)}
  else if(h=='marcas'){$('#app').innerHTML=brandsPage()}
  else if(/^marca-/.test(h)){const b=P.find(x=>x.brand&&bslug(x.brand)==h.slice(6))?.brand;current=b?P.filter(x=>x.brand==b):[];$('#app').innerHTML=list(b||'Marca não encontrada',current);if(b)document.querySelector('.lay').classList.add('nof')}
  else if(h=='entrar'||h=='cadastro'||h=='nova-senha'){$('#app').innerHTML=authPage(h)}
@@ -887,7 +887,7 @@ async function loadSB(){const PF=`${SB}/storage/v1/object/public/produtos/`;cons
  if(!all.length)throw 0;return all}
 async function loadFull(p){if(p.full||p._ld)return;p._ld=1;try{const r=await fetch(`${SB}/rest/v1/produtos?id=eq.${p.id}&select=descricao,imagens,sku,ean,titulo_seo`,{headers:{apikey:SBK}});const [x]=await r.json();
  if(x){p.desc=x.descricao||'';p.sku=x.sku;p.ean=x.ean;p.ts=x.titulo_seo||'';p.imgs=(x.imagens||[]).map(f=>`${SB}/storage/v1/object/public/produtos/${f}`);p.full=true}}catch(e){}p._ld=0;
- if(curKey()=='produto-'+p.id){const y=scrollY;$('#app').innerHTML=prodPage(p);document.title=p.ts||fitTitle(p.name);scrollTo(0,y)}}
+ if(curKey()=='produto-'+p.id){const y=scrollY;$('#app').innerHTML=prodPage(p);document.title=p.name+' | Eliza Cosméticos';scrollTo(0,y)}}
 if(location.hash.length>1){const k=location.hash.slice(1);history.replaceState(null,'','/'+(k=='inicio'?'':k))}
 loadSB().catch(async()=>{const PF=`${SB}/storage/v1/object/public/produtos/`;const pg=o=>fetch(`${SB}/rest/v1/produtos?select=id,slug,categoria_id,marca,nome,preco,preco_antigo,estoque,imagem_url&ativo=eq.true&order=id&offset=${o}&limit=1000`,{headers:{apikey:SBK}}).then(r=>{if(!r.ok)throw 0;return r.json()});
  let all=[];for(let o=0;;o+=4000){const g=await Promise.all([0,1,2,3].map(k=>pg(o+k*1000)));for(const d of g)all=all.concat(d);if(g[3].length<1000)break}

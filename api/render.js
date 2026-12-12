@@ -96,7 +96,7 @@ module.exports = async (req, res) => {
 <div class="pdp"><div>${imgs[0] || p.imagem_url ? `<img src="${esc(imgs[0] || p.imagem_url)}" alt="${esc(p.nome)}" style="width:100%;max-width:520px;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:20px">` : ''}</div>
 <div><span class="brand">${esc(p.marca || cat[1])}</span><h1>${esc(p.nome)}</h1><div class="price"><div class="big">${brl(p.preco)}</div></div>${Math.min(6,Math.floor(p.preco/10))>1?`<p class="pix">ou ${Math.min(6,Math.floor(p.preco/10))}x de ${brl(p.preco/Math.min(6,Math.floor(p.preco/10)))} sem juros no cartão</p>`:''}${shipHtml(p.preco)}
 <h2 style="font-size:22px">Descrição</h2><p>${esc(cut(d, 1500))}</p></div></div></div></section>${rel.length ? `<section class="band"><div class="wrap"><h2>Você também pode gostar</h2>${cardList(rel)}${p.marca ? `<p><a href="/marca/${bslug(p.marca)}">Ver todos os produtos ${esc(p.marca)}</a> · <a href="/${cat[0]}">Ver tudo em ${esc(cat[1])}</a></p>` : ''}</div></section>` : ''}`;
-      return send(200, page(base, { title: p.titulo_seo || fitTitle(p.nome), desc, canonical: url, image: imgs[0] || p.imagem_url, type: 'product', body,
+      return send(200, page(base, { title: `${String(p.nome).replace(/\s+/g, ' ').trim()} | Eliza Cosméticos`, desc, canonical: url, image: imgs[0] || p.imagem_url, type: 'product', body,
         jsonld: [org(base), prod, crumbs(base, [['Início', '/'], [cat[1], '/' + cat[0]], ...(p.marca ? [[p.marca, '/marca/' + bslug(p.marca)]] : []), [p.nome, '/produto/' + p.slug]])] }));
     }
     const cat = CATS.find((c) => c[0] === key);
