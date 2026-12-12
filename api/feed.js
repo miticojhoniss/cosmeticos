@@ -16,7 +16,7 @@ const packOf = (n) => {
 const isBundle = (n) => /\bkit\b|\btrio\b|\bduo\b/i.test(n) || /(Loção Hidratante \d+ml \+ Cicaplast|Shaving Gel Nerk( Menthol)? \+ Shaving Cream|Grooming Capilar Nerk \+ Shaving|Blant Blindagem das Unhas Fibra de Nylon \+|Base Amarga \+ Gel Amargo|\(shampoo \+ Tratamento\))/i.test(n);
 module.exports = async (req, res) => {
   const proto = req.headers['x-forwarded-proto'] || 'https';
-  const base = 'https://maltacosmeticos.online';
+  const base = 'https://www.elizacosmeticos.online';
   const F = 'produtos?select=id,slug,nome,marca,descricao,preco,estoque,imagem_url,imagens,sku,ean,categoria_id&ativo=eq.true&order=id';
   const page = async (o) => { for (let a = 0; ; a++) { try { return await q(`${F}&offset=${o}&limit=1000`); } catch (e) { if (a >= 3) throw e; await new Promise((z) => setTimeout(z, 700 * (a + 1))); } } };
   const item = (p) => {

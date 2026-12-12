@@ -1,6 +1,6 @@
 const { CATS, POL, bslug, q, all } = require('./_lib');
 module.exports = async (req, res) => {
-  const base = 'https://maltacosmeticos.online';
+  const base = 'https://www.elizacosmeticos.online';
   const today = new Date().toISOString().slice(0, 10);
   const u = (loc, pri, freq, img) => `<url><loc>${base}${loc}</loc><lastmod>${today}</lastmod><changefreq>${freq}</changefreq><priority>${pri}</priority>${img ? `<image:image><image:loc>${img.replace(/&/g, '&amp;')}</image:loc></image:image>` : ''}</url>`;
   const F = 'produtos?select=slug,imagem_url&ativo=eq.true&order=id';

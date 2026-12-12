@@ -9,4 +9,4 @@ Disallow: /busca
 Disallow: /nova-senha
 Disallow: /api/
 
-Sitemap: https://maltacosmeticos.online/sitemap.xml
+Sitemap: https://www.elizacosmeticos.online/sitemap.xml

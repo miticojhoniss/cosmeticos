@@ -31,7 +31,7 @@
           "value": "cosmeticos-fawn.vercel.app"
         }
       ],
-      "destination": "https://maltacosmeticos.online/:path*",
+      "destination": "https://www.elizacosmeticos.online/:path*",
       "permanent": true
     }
   ]
