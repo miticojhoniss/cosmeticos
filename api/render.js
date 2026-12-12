@@ -1,4 +1,5 @@
 const fs = require('fs');
+const BRAND_ALIAS = {"closeup": "close-up", "deva-curl": "devacurl", "jay-luc": "jayluc", "kpro": "k-pro", "la-facon": "lafacon", "ob": "o-b", "oboticario": "o-boticario", "boticario": "o-boticario", "oh-my-cosmetics": "oh-my", "oui": "o-u-i", "pompom": "pom-pom", "rubyrose": "ruby-rose", "skin-1004": "skin1004", "treehut": "tree-hut", "alfaparf": "alfaparf-milano", "amend-cosmeticos": "amend", "belliz-company": "belliz", "cless-cosmeticos": "cless", "elseve-haircare": "l-oreal-paris", "loreal-paris-elseve": "l-oreal-paris", "genoma": "genomma", "johnson": "johnson-s", "johnson-johnson": "johnson-s", "johnson-baby": "johnson-s", "johnsons": "johnson-s", "karseel": "karseell", "kiss-ny": "kiss-new-york", "lattafa-perfumes": "lattafa", "mantecorp": "mantecorp-skincare", "mantecorp-farmasa": "mantecorp-skincare", "mood-care": "my-health", "moroccannoil": "moroccanoil", "richee": "richee-professional", "vizella": "vizzela", "vizzela-cosmeticos": "vizzela", "vult-cabelos": "vult", "vult-cosmetica": "vult", "vult-cosmeticos": "vult", "vult-hair": "vult", "wide-care": "widi-care", "loccitane": "l-occitane-au-bresil", "plax": "pupa", "negabella-store": "generico", "shophex": "generico", "beauty-pack": "wella-professionals", "unhas": "acemar", "hintz": "expressao-facial", "itely": "plattelli", "passion-comerci": "euro-parfum", "cara-da-riqueza": "biowell", "gross": "saforelle", "l-039occitane": "l-occitane-au-bresil", "elseve-l-039oreal": "l-oreal-paris", "johnson-039s-baby": "johnson-s", "hi-amp-dri": "hi-dri"};
 const path = require('path');
 const { SB, CATS, POL, NOINDEX, bslug, esc, q, all, STORE } = require('./_lib');
 const POLHTML = require('./_pol.json');
@@ -112,6 +113,7 @@ module.exports = async (req, res) => {
     }
     if ((m = key.match(/^marca\/([a-z0-9-]+)$/))) {
       const b = [...(await brands()).keys()].find((x) => bslug(x) === m[1]);
+      if (!b && BRAND_ALIAS[m[1]]) { res.statusCode = 301; res.setHeader('Location', '/marca/' + BRAND_ALIAS[m[1]]); res.setHeader('Cache-Control', 's-maxage=86400'); return res.end(); }
       if (!b) return send(404, page(base, { title: 'Marca não encontrada | Eliza Cosméticos', desc: 'Marca não encontrada.', canonical: base + '/' + key, noindex: true }), 's-maxage=300');
       const nb = BRANDS.get(b) || 0;
       const allB = await q(`produtos?select=slug,nome,marca,preco,imagem_url&marca=eq.${encodeURIComponent(b)}&ativo=eq.true&order=id&limit=348`);
