@@ -1,6 +1,26 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/oleo-hidratante-de-amendoas-johnsons-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-hidratante-de-amendoas-johnson-johnson-200ml/:f"
+    },
+    {
+      "source": "/fotos/shampoo-johnsons-baby-glicerina-400ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-glicerina-400ml-johnson-s-baby/:f"
+    },
+    {
+      "source": "/fotos/shampoo-pant-antiqueda-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-pant-ache-antiqueda-200ml/:f"
+    },
+    {
+      "source": "/fotos/absorvente-sempre-livre-adapt-plus-suave-com-abas-32-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/absorvente-sempre-livre-johnson-johnson-adapt-plus-suave-com-abas-32un/:f"
+    },
+    {
+      "source": "/fotos/absorvente-externo-johnsons-conforto-noturno-suave-com-abas-16-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/absorvente-externo-johnson-johnson-conforto-noturno-suave-com-abas-16-unidades/:f"
+    },
+    {
       "source": "/fotos/oleo-rosa-mosqueta-sveda-15ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-rosa-mosqueta-sveda-assifarma-15ml/:f"
     },
