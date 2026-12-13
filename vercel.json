@@ -1,6 +1,18 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/kit-oleo-em-creme-dabelle-explosao-de-brilho-shampoo-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-em-creme-dabelle-explosao-de-brilho-ganhe-1-shampoo-100ml/:f"
+    },
+    {
+      "source": "/fotos/kit-desmaia-cabelo-forever-liss-escova-para-pentear/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-desmaia-cabelo-forever-liss-ganhe-escova-para-pentear/:f"
+    },
+    {
+      "source": "/fotos/kit-nutricao-magia-de-unicornio-forever-liss-adesivos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-nutricao-magia-de-unicornio-ganhe-adesivos-forever-liss/:f"
+    },
+    {
       "source": "/fotos/kit-6-oleos-de-sucupira-amazonleve-20ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-06un-ov-sucupira-20ml-amazonleve/:f"
     },
