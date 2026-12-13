@@ -1,6 +1,170 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/colonia-granado-lavanda-cedro-230ml-fresca-e-amadeirada/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/colonia-granado-lavanda-cedro-230ml-fresca-e-amadeirada-original/:f"
+    },
+    {
+      "source": "/fotos/zaad-infinity-eau-de-parfum-95ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/zaad-infinity-eau-de-parfum-95ml-original/:f"
+    },
+    {
+      "source": "/fotos/creme-hidratante-corporal-unissex-mandacaru-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-hidratante-corporal-unissex-mandacaru-200ml-original/:f"
+    },
+    {
+      "source": "/fotos/lip-flavor-gloss-honey-shine-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-flavor-gloss-honey-shine-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/lip-flavor-gloss-sugar-high-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-flavor-gloss-sugar-high-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-papaya-paradise-sugar-scrub-esfoliante-corporal-510g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-papaya-paradise-sugar-scrub-esfoliante-corporal-510g-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-bikini-reef-shea-sugar-scrub-esfoliante-corporal-510g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-bikini-reef-shea-sugar-scrub-esfoliante-corporal-510g-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-desert-haze-sugar-scrub-esfoliante-corporal-510g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-desert-haze-sugar-scrub-esfoliante-corporal-510g-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-coconut-lime-shea-sugar-scrub-esfoliante-corporal-510g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-coconut-lime-shea-sugar-scrub-esfoliante-corporal-510g-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-vitamin-c-whipped-shea-body-butter-hidratante-corporal-240g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-vitamin-c-whipped-shea-body-butter-hidratante-corporal-240g-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-midnight-bloom-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-midnight-bloom-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-aqua-kiss-shimmer-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-aqua-kiss-shimmer-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-romantic-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-romantic-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corpo-e-maos-ameixa-intensa-50ml-boticario/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corpo-e-maos-ameixa-intensa-50-ml-boticario-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-moroccan-rose-shea-sugar-scrub-esfoliante-corporal-510g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-moroccan-rose-shea-sugar-scrub-esfoliante-corporal-510g-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-temptation-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-temptation-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-pure-seduction-shimmer-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-pure-seduction-shimmer-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-love-spell-shimmer-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-love-spell-shimmer-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-cotton-candy-shea-sugar-scrub-esfoliante-corporal-510g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-cotton-candy-shea-sugar-scrub-esfoliante-corporal-510g-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-coconut-shimmer-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-coconut-shimmer-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/egeo-melancia-desodorante-colonia-90ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/egeo-melancia-desodorante-colonia-90ml-original/:f"
+    },
+    {
+      "source": "/fotos/egeo-vanilla-vibe-desodorante-colonia-90ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/egeo-vanilla-vibe-desodorante-colonia-90ml-original/:f"
+    },
+    {
+      "source": "/fotos/creme-hidratante-asad-pasta-200ml-lattafa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-hidratante-asad-pasta-200ml-lattafa-original/:f"
+    },
+    {
+      "source": "/fotos/men-only-desodorante-colonia-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/men-only-desodorante-colonia-100ml-original/:f"
+    },
+    {
+      "source": "/fotos/floratta-gold-desodorante-colonia-75ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/floratta-gold-desodorante-colonia-75ml-original/:f"
+    },
+    {
+      "source": "/fotos/egeo-bomb-black-desodorante-colonia-90ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/egeo-bomb-black-desodorante-colonia-90ml-original/:f"
+    },
+    {
+      "source": "/fotos/egeo-dolce-desodorante-colonia-90ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/egeo-dolce-desodorante-colonia-90ml-original/:f"
+    },
+    {
+      "source": "/fotos/floratta-romance-de-verao-desodorante-colonia-75ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/floratta-romance-de-verao-desodorante-colonia-75ml-original/:f"
+    },
+    {
+      "source": "/fotos/malbec-ultra-bleu-desodorante-colonia-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/malbec-ultra-bleu-desodorante-colonia-100ml-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-watermelon-shea-sugar-scrub-esfoliante-corporal-510g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-watermelon-shea-sugar-scrub-esfoliante-corporal-510g-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-velvet-petals-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-velvet-petals-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-moroccan-rose-whipped-shea-body-butter-hidratante-corporal-240g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-moroccan-rose-whipped-shea-body-butter-hidratante-corporal-240g-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-bare-vanilla-shimmer-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-bare-vanilla-shimmer-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-aqua-kiss-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-aqua-kiss-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-love-spell-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-love-spell-victoria-s-secret-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-vanilla-shea-sugar-scrub-esfoliante-corporal-510g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-vanilla-shea-sugar-scrub-esfoliante-corporal-510g-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-exotic-bloom-shea-sugar-scrub-esfoliante-corporal-510g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-exotic-bloom-shea-sugar-scrub-esfoliante-corporal-510g-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-vitamin-c-shea-sugar-scrub-esfoliante-corporal-510g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-vitamin-c-shea-sugar-scrub-esfoliante-corporal-510g-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-coco-colada-whipped-shea-body-butter-hidratante-corporal-240g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-coco-colada-whipped-shea-body-butter-hidratante-corporal-240g-original/:f"
+    },
+    {
+      "source": "/fotos/tree-hut-watermelon-foaming-gel-wash-sabonete-corporal-532ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tree-hut-watermelon-foaming-gel-wash-sabonete-corporal-532ml-original/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-velvet-petals-shimmer-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-velvet-petals-shimmer-victoria-s-secret-original/:f"
+    },
+    {
       "source": "/fotos/hidratante-corporal-alien-mugler-200ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratantante-original-alien-mugler-200ml/:f"
     },
