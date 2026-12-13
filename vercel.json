@@ -1,6 +1,98 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/hidratante-corporal-alien-mugler-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratantante-original-alien-mugler-200ml/:f"
+    },
+    {
+      "source": "/fotos/rolo-de-jade-massageador-facial-natural/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/rolo-de-jade-massageador-facial-natural-detox-lifting-e-rejuvenescimento/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-o-boticario-cuide-se-bem-deleite-3-itens/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cuide-se-bem-deleite-presente-maes-mulher-namorados-natal-o-boticario-3-itens-ref-8931/:f"
+    },
+    {
+      "source": "/fotos/blindagem-angel-magic-pri-lessa-catharine-hill-30ml-fixador-de-maquiagem-a-prova-dagua/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/blindagem-angel-magic-pri-lessa-catharine-hill-original-30ml-fixador-de-maquiagem-a-prova/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-natura-laco-rosa-hidratante-sabonete-coracao-sacola/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/presente-natura-laco-rosa-hidratante-sabonete-coracao-sacola-mulher-mae-natal-aniversario/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-natura-tododia-caixa-com-6-sabonetes-miniaturas-estrelas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/presente-natura-tododia-caixa-6-sabonetes-miniaturas-estrelas-natal-ref-186438/:f"
+    },
+    {
+      "source": "/fotos/hidratante-bem-me-fiz-60ml-vegano/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-bem-me-fiz-para-dermatite-atopica-60ml-vegano/:f"
+    },
+    {
+      "source": "/fotos/kit-hidratante-bem-me-fiz-250ml-60ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-hidratante-bem-me-fiz-250ml-60ml-dermatite-atopica/:f"
+    },
+    {
+      "source": "/fotos/hidratante-bem-me-fiz-250ml-vegano/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-bem-me-fiz-para-dermatite-atopica-250ml-vegano/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-natura-coracao-com-sabonetes-sacola/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/presente-coracao-com-sabonetes-natura-sacola-lembrancinha-natal-mulher-mae-aniversario-nam/:f"
+    },
+    {
+      "source": "/fotos/mini-selagem-3d-borabella-90ml-saches/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mini-selagem-3d-borabella-original-90ml-saches/:f"
+    },
+    {
+      "source": "/fotos/esponja-soft-perfect-para-po-acabamento-profissional-lf-pro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esponja-soft-perfect-para-po-acabamento-profissional-original-lf-pro/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-natura-hidratante-sabonete-sacola/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/presente-mulher-hidratante-sabonete-sacola-lembrancinha-mae-natal-aniversario-ref-t11/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-natura-na-caixinha-hidratante-sabonete-sacola/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/presente-natal-mulher-mae-aniversario-personalizado-na-caixinha-hidratante-sabonete-sacola/:f"
+    },
+    {
+      "source": "/fotos/mini-selagem-capilar-borabella-90ml-oleo-e-pente/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mini-selagem-capilar-borabella-original-90ml-oleo-e-pente/:f"
+    },
+    {
+      "source": "/fotos/selagem-termica-borabella-90ml-cumbuca-pente/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/selagem-termica-borabella-original-90ml-cumbuca-pente/:f"
+    },
+    {
+      "source": "/fotos/cadiveu-essentials-glamour-kit-de-home-care-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cadiveu-essentials-glamour-kit-de-home-care-original-200ml/:f"
+    },
+    {
+      "source": "/fotos/cadiveu-essentials-hair-remedy-3-produtos-home-care/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cadiveu-essentials-hair-remedy-original-3-produtos-home-care/:f"
+    },
+    {
+      "source": "/fotos/cadiveu-essentials-quartzo-shine-kit-home-care-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cadiveu-essentials-quartzo-shine-kit-homecare-original-250ml/:f"
+    },
+    {
+      "source": "/fotos/cadiveu-professional-nutri-glow-kit-home-care-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cadiveu-professional-nutri-glow-kit-homecare-original-250ml/:f"
+    },
+    {
+      "source": "/fotos/kit-pos-selagem-capilar-cadiveu-cumbuca-escova/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-pos-selagem-capilar-cadiveu-original-cumbuca-escova/:f"
+    },
+    {
+      "source": "/fotos/xo-frizz-capilar-forever-liss-cumbuca-pente/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/xo-frizz-capilar-original-com-nf-forever-liss-cumbuca-pente/:f"
+    },
+    {
+      "source": "/fotos/select-one-prohall-antifrizz-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/select-one-prohall-120ml-tamanho-novo-original-antifrizz/:f"
+    },
+    {
       "source": "/fotos/kit-oleo-em-creme-dabelle-explosao-de-brilho-shampoo-100ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-em-creme-dabelle-explosao-de-brilho-ganhe-1-shampoo-100ml/:f"
     },
