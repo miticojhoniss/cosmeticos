@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/escova-black-and-gold-vertix-25/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-black-and-gold-vertix-25-original/:f"
+    },
+    {
+      "source": "/fotos/cadiveu-professional-kit-homecare-repair-solution/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cadiveu-professional-kit-homecare-repair-solution-original/:f"
+    },
+    {
       "source": "/fotos/aroomhealth-blend-de-oleos-faciais-rejuvenescedor-30ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/aroomhealth-blend-de-oleos-faciais-rejuvenescedor-30-ml-formula-exclusiva/:f"
     },
