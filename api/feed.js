@@ -21,12 +21,12 @@ module.exports = async (req, res) => {
   const page = async (o) => { for (let a = 0; ; a++) { try { return await q(`${F}&offset=${o}&limit=1000`); } catch (e) { if (a >= 3) throw e; await new Promise((z) => setTimeout(z, 700 * (a + 1))); } } };
   const item = (p) => {
       const cat = (CATS.find((c) => c[0] === p.categoria_id) || CATS[0])[1];
-      const imgs = (p.imagens || []).map((f) => `${SB}/storage/v1/object/public/produtos/${f}`);
+      const imgs = (p.imagens || []).map((f) => (/^https?:/.test(f) ? f : `${SB}/storage/v1/object/public/produtos/${f}`));
       const main = imgs[0] || p.imagem_url;
       const pack = packOf(p.nome);
       const bundle = !pack && isBundle(p.nome);
       const ship = Number(p.preco) >= 199 ? '0.00' : '19.90';
-      const gtin = gtinOk(p.ean) ? p.ean : null;
+      const gtin = gtinOk(p.ean) && !/^17\d{12}$/.test(p.ean) ? p.ean : null;
       return `<item>
 <g:id>${x(p.sku || 'UNI-' + p.id)}</g:id>
 <g:title>${x(cut(p.nome, 150))}</g:title>

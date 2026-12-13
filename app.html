@@ -886,7 +886,7 @@ async function loadSB(){const PF=`${SB}/storage/v1/object/public/produtos/`;cons
  const all=[];for(const d of parts)for(const x of d.rows){const b=x[3]>=0?d.brands[x[3]]:'';all.push({...prep({id:x[0],s:x[1],c:x[2],b,n:x[4],p:x[5],o:x[6],q:x[7]}),img:x[8]===1?PF+x[1]+'/1.webp':x[8]?(/^https?:/.test(x[8])?x[8]:PF+x[8]):'',full:false})}
  if(!all.length)throw 0;return all}
 async function loadFull(p){if(p.full||p._ld)return;p._ld=1;try{const r=await fetch(`${SB}/rest/v1/produtos?id=eq.${p.id}&select=descricao,imagens,sku,ean,titulo_seo`,{headers:{apikey:SBK}});const [x]=await r.json();
- if(x){p.desc=x.descricao||'';p.sku=x.sku;p.ean=x.ean;p.ts=x.titulo_seo||'';p.imgs=(x.imagens||[]).map(f=>`${SB}/storage/v1/object/public/produtos/${f}`);p.full=true}}catch(e){}p._ld=0;
+ if(x){p.desc=x.descricao||'';p.sku=x.sku;p.ean=x.ean;p.ts=x.titulo_seo||'';p.imgs=(x.imagens||[]).map(f=>/^https?:/.test(f)?f:`${SB}/storage/v1/object/public/produtos/${f}`);p.full=true}}catch(e){}p._ld=0;
  if(curKey()=='produto-'+p.id){const y=scrollY;$('#app').innerHTML=prodPage(p);document.title=p.name+' | Eliza Cosméticos';scrollTo(0,y)}}
 if(location.hash.length>1){const k=location.hash.slice(1);history.replaceState(null,'','/'+(k=='inicio'?'':k))}
 loadSB().catch(async()=>{const PF=`${SB}/storage/v1/object/public/produtos/`;const pg=o=>fetch(`${SB}/rest/v1/produtos?select=id,slug,categoria_id,marca,nome,preco,preco_antigo,estoque,imagem_url&ativo=eq.true&order=id&offset=${o}&limit=1000`,{headers:{apikey:SBK}}).then(r=>{if(!r.ok)throw 0;return r.json()});

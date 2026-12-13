@@ -1,6 +1,42 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/kit-6-oleos-de-sucupira-amazonleve-20ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-06un-ov-sucupira-20ml-amazonleve/:f"
+    },
+    {
+      "source": "/fotos/protetor-labial-carmed-barbie-pink-cimed-10g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lancamento-carmed-barbie-10g-todas-as-opcoes-barbie-pink/:f"
+    },
+    {
+      "source": "/fotos/sabonete-dermatologico-em-barra-dercutan-peles-oleosas-e-acneicas-90g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-dermatologico-em-barra-dercutan-divcom-pharma-peles-oleosas-e-acneicas-90g/:f"
+    },
+    {
+      "source": "/fotos/caixa-com-15-esmaltes-beleza-express-e-display/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/caixa-de-esmaltes-atacado-15-unidades-e-display/:f"
+    },
+    {
+      "source": "/fotos/mercedes-benz-club-black-man-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mercedes-benz-club-black-man-100ml-selo-adipec-original/:f"
+    },
+    {
+      "source": "/fotos/kit-desodorante-roll-on-giovanna-baby-blue-2-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-desodorante-roll-on-giovanna-baby-blue-2-unidades-preco-diferenciado-na-2-unidade/:f"
+    },
+    {
+      "source": "/fotos/kit-desodorante-roll-on-giovanna-baby-classic-2-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-desodorante-roll-on-giovanna-baby-classic-2-unidades-preco-diferenciado-na-2-unidade/:f"
+    },
+    {
+      "source": "/fotos/kit-hair-spray-fix-care-liss-extra-forte-cless-600ml-6-itens/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-hair-spray-fix-care-liss-extra-forte-cless-leve-600ml-pague-400ml-6itens/:f"
+    },
+    {
+      "source": "/fotos/kit-widi-care-finalizando-a-jubinha-3-cremes-de-pentear-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-widi-care-finalizando-a-jubinha-leve-3-creme-de-pentear-300-ml/:f"
+    },
+    {
       "source": "/sitemap.xml",
       "destination": "/api/sitemap"
     },

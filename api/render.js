@@ -79,7 +79,7 @@ module.exports = async (req, res) => {
       if (!p) return send(404, page(base, { title: 'Produto não encontrado | Eliza Cosméticos', desc: 'Este produto não está mais disponível.', canonical: base + '/' + key, noindex: true }), 's-maxage=300');
       const cat = CATS.find((c) => c[0] === p.categoria_id) || CATS[0];
       const url = `${base}/produto/${p.slug}`;
-      const imgs = (p.imagens || []).map((f) => `${SB}/storage/v1/object/public/produtos/${f}`);
+      const imgs = (p.imagens || []).map((f) => (/^https?:/.test(f) ? f : `${SB}/storage/v1/object/public/produtos/${f}`));
       const d = plain(p.descricao);
       const resumo = d.replace(/^(O que (é|são)[^?]*\?|Para que serve[^?]*\?|Descrição)\s*/i, '').replace(/\s+(Benefícios|Como usar|Modo de uso|Advertências)\b[\s\S]*$/i, '');
       const desc = cut(resumo && resumo.length > 40 ? resumo : `${p.nome}${p.marca ? ' – ' + p.marca : ''}. Produto original com envio para todo o Brasil.`, 158);
