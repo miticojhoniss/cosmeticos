@@ -71,6 +71,10 @@ module.exports = async (req, res) => {
     let m;
     if ((m = key.match(/^produto\/([a-z0-9-]+)$/))) {
       const [p] = await q(`produtos?select=id,slug,nome,titulo_seo,marca,descricao,preco,estoque,imagem_url,imagens,sku,ean,categoria_id&slug=eq.${encodeURIComponent(m[1])}&ativo=eq.true`);
+      if (!p && !SLUG_ALIAS[m[1]]) {
+        const [o] = await q(`produtos?select=slug&ativo=eq.true&limit=1&imagem_url=eq.${encodeURIComponent(SB + '/storage/v1/object/public/produtos/' + m[1] + '/1.webp')}`);
+        if (o && o.slug !== m[1]) { res.statusCode = 301; res.setHeader('Location', '/produto/' + o.slug); res.setHeader('Cache-Control', 's-maxage=86400'); return res.end(); }
+      }
       if (!p && SLUG_ALIAS[m[1]]) { res.statusCode = 301; res.setHeader('Location', '/produto/' + SLUG_ALIAS[m[1]]); res.setHeader('Cache-Control', 's-maxage=86400'); return res.end(); }
       if (!p) return send(404, page(base, { title: 'Produto não encontrado | Eliza Cosméticos', desc: 'Este produto não está mais disponível.', canonical: base + '/' + key, noindex: true }), 's-maxage=300');
       const cat = CATS.find((c) => c[0] === p.categoria_id) || CATS[0];
