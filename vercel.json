@@ -1,6 +1,50 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/oleo-rosa-mosqueta-sveda-15ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-rosa-mosqueta-sveda-assifarma-15ml/:f"
+    },
+    {
+      "source": "/fotos/sabonete-intimo-diario-oaz-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-intimo-diario-oaz-200ml-eurofarma/:f"
+    },
+    {
+      "source": "/fotos/oaz-creme-para-pernas-cansadas-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oaz-creme-para-pernas-cansadas-300ml-eurofarma-7891317024338/:f"
+    },
+    {
+      "source": "/fotos/kit-2-cetaphil-locao-hidratante-corporal-473ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-2-cetaphil-locao-hidratante-corporal-473ml-galderma-7897930777743/:f"
+    },
+    {
+      "source": "/fotos/dermotivin-sabonete-liquido-facial-pele-muito-oleosa-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/dermotivin-sabonete-liquido-facial-pele-muito-oleosa-120ml-galderma-7-897930-761926/:f"
+    },
+    {
+      "source": "/fotos/oleo-rosa-mosqueta-sveda-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-rosa-mosqueta-sveda-50ml-assifarma/:f"
+    },
+    {
+      "source": "/fotos/oaz-locao-hidratante-com-10-de-ureia-hidratacao-intensa-48-horas-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oaz-locao-hidratante-com-10-de-ureia-hidratacao-intensa-48-horas-150ml-eurofarma-789131702/:f"
+    },
+    {
+      "source": "/fotos/cetaphil-creme-hidratante-pele-extremamente-seca-e-sensivel-453g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cetaphil-creme-hidratante-pele-extremamente-seca-e-sensivel-453g-galderma-7-897930-777798/:f"
+    },
+    {
+      "source": "/fotos/pos-sol-oaz-gel-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pos-sol-eurofarma-oaz-gel-com-120ml/:f"
+    },
+    {
+      "source": "/fotos/protetor-solar-aerosol-oaz-fps-50-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/protetor-solar-aerosol-oaz-fps-50-eurofarma-200ml/:f"
+    },
+    {
+      "source": "/fotos/cetaphil-optimal-serum-renovador-para-olhos-15ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/galderma-cetaphil-optimal-serum-renovador-para-olhos-15ml/:f"
+    },
+    {
       "source": "/fotos/escova-black-and-gold-vertix-25/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-black-and-gold-vertix-25-original/:f"
     },
