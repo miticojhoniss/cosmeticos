@@ -1,6 +1,26 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/pam-by-pamella-gloss-labial-las-vegas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pam-by-pamela-gloss-labial-las-vegas/:f"
+    },
+    {
+      "source": "/fotos/fio-dental-johnsons-reach-extra-fino-50-metros/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fio-dental-johnson-e-johnson-reach-extra-fino-50-metros/:f"
+    },
+    {
+      "source": "/fotos/kit-lavabo-capim-maracuja-locao-sabonete-liq-maos-loccitane-au-bresil/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-lavabo-capim-maracuja-locao-sabonete-liq-maos-loccitane-brasil/:f"
+    },
+    {
+      "source": "/fotos/fio-dental-johnsons-reach-plus-50-metros/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fio-dental-johnson-e-johnson-reach-plus-50-metros/:f"
+    },
+    {
+      "source": "/fotos/kit-boca-rosa-gloss-combo-noite-dia-kit-hidra-rosa-vermelho-2-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-boca-roca-gloss-combo-noite-dia-kit-hidra-rosa-vermelho-2-unid/:f"
+    },
+    {
       "source": "/fotos/tonico-facial-calmante-tirtir-matcha-pdrn-150ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tonico-facial-calmente-tirtir-matcha-pdrn/:f"
     },
