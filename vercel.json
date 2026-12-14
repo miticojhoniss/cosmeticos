@@ -1,6 +1,1858 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/ruby-rose-fixador-de-maquiagem/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-fixador-de-maquiagem-hb312/:f"
+    },
+    {
+      "source": "/fotos/maquiagem-capilar-kiss-new-york-quick-cover-6g-marrom-escuro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/maquiagem-capilar-kiss-new-york-quick-cover-6g-marrom-escuro-lgc03br/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-gel-para-sobrancelha-brow-boss-by-natalia-beauty-4ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-gel-para-sobrancelha-brow-boss-by-natalia-beauty-hbe2505-4ml/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-cleasing-oil-make-melt-by-natalia-beauty-130ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-cleasing-oil-make-melt-by-natalia-beauty-hbs3000-130ml/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-po-compacto-matificante-radiant-kiss-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-po-compacto-matificante-radiant-kiss-hbm402-6-5g/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-brow-rise-para-sobrancelha-3g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-brow-rise-para-sobrancelha-hbe2503-8-3g/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-caneta-delineadora-preta-glass-6g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-caneta-delineadora-preta-glass-hb524-0-6g/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-po-solto-silk-system-p20-wonder-8g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-po-solto-silk-system-p20-wonder-hbm4112-28-8g/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-po-solto-silk-system-p30-wonder-8g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-po-solto-silk-system-p30-wonder-hbm4113-28-8g/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-po-solto-silk-system-p10-wonder-8g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-po-solto-silk-system-p10-wonder-hbm4111-28-8g/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-delineador-glitter-shine-3ml-3/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-delineador-glitter-shine-hb8416-3-3ml-3/:f"
+    },
+    {
+      "source": "/fotos/batom-duo-ruby-rose-duo-kiss-dk03/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-duo-ruby-rose-duo-kiss-dk03-hb-l6203-3/:f"
+    },
+    {
+      "source": "/fotos/gloss-tint-ruby-rose-shine-ink-si20/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-tint-ruby-rose-shine-ink-si20-hb-l6600-2/:f"
+    },
+    {
+      "source": "/fotos/batom-ultra-slick-ruby-rose-mood-girly/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ultra-slick-ruby-rose-mood-girly-hb-7001-6/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-wonder-lumen-sparkle/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-wonder-lumen-sparkle-hb-l6414-7/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-wonder-lumen-glorious/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-wonder-lumen-glorious-hb-l6414-5/:f"
+    },
+    {
+      "source": "/fotos/glossy-balm-ruby-rose-wonder-iris-war-chief-com-chaveiro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/glossy-balm-ruby-rose-wonder-iris-war-chief-com-chaveiro-hb-l6413-5/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-wonder-lumen-sunlight/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-wonder-lumen-sunlight-hb-l6414-4/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-wonder-lumen-burning/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-wonder-lumen-burning-hb-l6414-9/:f"
+    },
+    {
+      "source": "/fotos/laby-luxo-manteiga-de-cacau-fps-8-3-3g-display-com-50-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/laby-luxo-manteiga-de-cacau-fps-8-3-3g-display-com-50-unidades-07896186000032/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-wonder-lumen-noctiluca/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-wonder-lumen-noctiluca-hb-l6414-11/:f"
+    },
+    {
+      "source": "/fotos/glossy-balm-ruby-rose-wonder-iris-superstition-com-chaveiro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/glossy-balm-ruby-rose-wonder-iris-superstition-com-chaveiro-hb-l6413-6/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-wonder-lumen-lux/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-wonder-lumen-lux-hb-l6414-1/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-blow-shine-like-gloss-sb10-soft-shine/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-blow-shine-like-gloss-sb10-soft-shine-hb-l6408-1/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-wonder-lumen-shining/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-wonder-lumen-shining-hb-l6414-3/:f"
+    },
+    {
+      "source": "/fotos/batom-duo-ruby-rose-duo-kiss-dk01/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-duo-ruby-rose-duo-kiss-dk01-hb-l6203-1/:f"
+    },
+    {
+      "source": "/fotos/batom-duo-ruby-rose-duo-kiss-dk05/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-duo-ruby-rose-duo-kiss-dk05-hb-l6203-5/:f"
+    },
+    {
+      "source": "/fotos/batom-duo-ruby-rose-duo-kiss-dk06/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-duo-ruby-rose-duo-kiss-dk06-hb-l6203-6/:f"
+    },
+    {
+      "source": "/fotos/oleo-labial-ruby-rose-lip-glow-eletric-red/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-labial-ruby-rose-lip-glow-eletric-red-hb-l6502-1/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-perfect-lips-positivity/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-perfect-lips-positivity-hb-l6200-2/:f"
+    },
+    {
+      "source": "/fotos/gloss-tint-ruby-rose-popstar-glam-girl-heartbreaker/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-tint-ruby-rose-popstar-glam-girl-heartbreaker-hb-l6603-4/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-popstar-girls-culture-lucky/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-popstar-girls-culture-lucky-hb-l6204-2/:f"
+    },
+    {
+      "source": "/fotos/gloss-tint-ruby-rose-popstar-glam-girl-obsessed/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-tint-ruby-rose-popstar-glam-girl-obsessed-hb-l6603-1/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-silk-skin-comfort-lips-sl07/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-silk-skin-comfort-lips-sl07-hb-l6201-7/:f"
+    },
+    {
+      "source": "/fotos/hidratante-labial-ruby-rose-blow-balm-to-go-bg20-go-to-the-beach/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-labial-ruby-rose-blow-balm-to-go-bg20-go-to-the-beach-hb-l6508-2/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-popstar-party-time-just-dance/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-popstar-party-time-just-dance-hb-l6406-4/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-popstar-party-time-deja-vu/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-popstar-party-time-deja-vu-hb-l6406-5/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-popstar-party-time-bye-bye/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-popstar-party-time-bye-bye-hb-l6406-2/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-popstar-girls-culture-dramatic/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-popstar-girls-culture-dramatic-hb-l6204-6/:f"
+    },
+    {
+      "source": "/fotos/batom-lipstick-ruby-rose-obsidian-cream-satin-ocs04/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-lipstick-ruby-rose-obsidian-cream-satin-ocs04-hb-7000-4/:f"
+    },
+    {
+      "source": "/fotos/gloss-tint-ruby-rose-popstar-glam-girl-luxurious/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-tint-ruby-rose-popstar-glam-girl-luxurious-hb-l6603-5/:f"
+    },
+    {
+      "source": "/fotos/gloss-tint-ruby-rose-popstar-glam-girl-fancy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-tint-ruby-rose-popstar-glam-girl-fancy-hb-l6603-3/:f"
+    },
+    {
+      "source": "/fotos/gloss-tint-ruby-rose-popstar-glam-girl-single/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-tint-ruby-rose-popstar-glam-girl-single-hb-l6603-6/:f"
+    },
+    {
+      "source": "/fotos/eudora-paleta-de-sombras-green-by-niina-secrets-5-6g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eudora-paleta-de-sombras-green-by-niina-secrets-5-6g-7891033560905/:f"
+    },
+    {
+      "source": "/fotos/glossy-balm-ruby-rose-wonder-iris-copatonic-com-chaveiro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/glossy-balm-ruby-rose-wonder-iris-copatonic-com-chaveiro-hb-l6413-4/:f"
+    },
+    {
+      "source": "/fotos/glossy-balm-ruby-rose-wonder-iris-dusky-challenger-com-chaveiro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/glossy-balm-ruby-rose-wonder-iris-dusky-challenger-com-chaveiro-hb-l6413-2/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-wild-savage/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-wild-savage-hb-l6208-8/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl21/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl21-hb-l6001-21/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl20/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl20-hb-l6001-20/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-wild-free/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-wild-free-hb-l6208-3/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-wild-ferocioues/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-wild-ferocioues-hb-l6208-2/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-soul-courage/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-soul-courage-hb-l6209-4/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-soul-vitality/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-soul-vitality-hb-l6209-5/:f"
+    },
+    {
+      "source": "/fotos/corretivo-liquido-melu-by-ruby-rose-alta-cobertura-cafe-6-11ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/corretivo-liquido-melu-by-ruby-rose-alta-cobertura-cafe-6-hb-8105-11ml/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-melu-maca-do-amor/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-melu-maca-do-amor-rr-8235-4/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl24/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl24-hb-l6001-24/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl17/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl17-hb-l6001-17/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl04/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl04-hb-l6001-4/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl22/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl22-hb-l6001-22/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl07/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl07-hb-l6001-7/:f"
+    },
+    {
+      "source": "/fotos/base-liquida-melu-by-ruby-rose-cafe-4-29ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/base-liquida-melu-by-ruby-rose-cafe-4-hb-8055-12-29ml/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-glaze-lips-cinnamon/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-glaze-lips-cinnamon-hb-l6539-1/:f"
+    },
+    {
+      "source": "/fotos/locao-hidratante-corporal-kiss-new-york-rose-glamour-180ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-hidratante-corporal-kiss-new-york-rose-glamour-lcb05b-180ml/:f"
+    },
+    {
+      "source": "/fotos/kit-ruby-rose-bronzer-e-iluminador-glass-batom-gl03/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-ruby-rose-blonzer-e-iluminador-glass-hbf16051-batom-gl03/:f"
+    },
+    {
+      "source": "/fotos/condicionador-linha-vegana-vou-de-oliva-griffus-420ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/condicionador-linha-vegana-vou-de-oliva-griffus-420ml-gf0229/:f"
+    },
+    {
+      "source": "/fotos/batom-blush-e-sombra-3x1-bruna-tavares-bt-plush-coffee-6g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-blush-e-sombra-3x1-bruna-tavares-bt-plush-coffee-6g-bps13b/:f"
+    },
+    {
+      "source": "/fotos/mascara-esfoliante-para-calcanhares-kiss-new-york/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-esfoliante-para-calcanhares-kiss-new-york-kehm01b-2/:f"
+    },
+    {
+      "source": "/fotos/po-compacto-ruby-kisses-super-fixo-cor-122/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-compacto-ruby-kisses-super-fixo-cor-122-sfp122b/:f"
+    },
+    {
+      "source": "/fotos/po-compacto-ruby-kisses-super-fixo-cor-105/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-compacto-ruby-kisses-super-fixo-cor-105-sfp105b/:f"
+    },
+    {
+      "source": "/fotos/iluminador-liquido-ruby-kisses-diamond-pop-bronze/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/iluminador-liquido-ruby-kisses-diamond-pop-bronze-dlh04bb/:f"
+    },
+    {
+      "source": "/fotos/po-compacto-ruby-kisses-super-fixo-cor-118/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-compacto-ruby-kisses-super-fixo-cor-118-sfp118b/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-blow-glow-theory-lo10-authenticity/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-blow-glow-theory-lo10-authenticity-hb-l6513-1/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-wonder-flora-night-bloom/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-wonder-flora-night-bloom-hb-l6525-1/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-perfect-lips-fearless/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-perfect-lips-fearless-hb-l6200-1/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl02-hb-l6001-2/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl10/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl10-hb-l6001-10/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl18/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl18-hb-l6001-18/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-duo-ruby-rose-double-layer-dl10/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-duo-ruby-rose-double-layer-hbl6102-dl10/:f"
+    },
+    {
+      "source": "/fotos/po-compacto-rubyrose-blow-pbw20-oh-my-blur/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-compacto-rubyrose-blow-pbw20-oh-my-blur-hbm405-2/:f"
+    },
+    {
+      "source": "/fotos/neostrata-minesol-oil-control-sem-cor-fps70-40g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/neostrata-minesol-oil-control-sem-cor-fps70-40g-7891010248178/:f"
+    },
+    {
+      "source": "/fotos/creme-antiassaduras-bepantol-baby-120g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-antiassaduras-bepantol-baby-120g-7891106910248/:f"
+    },
+    {
+      "source": "/fotos/bioderma-kit-sensibio-h2o-agua-micelar-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bioderma-kit-sensibio-h2o-agua-micelar-100ml-0602883999541/:f"
+    },
+    {
+      "source": "/fotos/imecap-face-creme-facial-antirrugas-dia-fps30-com-vitamina-c-35g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/imecap-face-creme-facial-antirrugas-dia-fps30-com-vitamina-c-35g-7898040329129/:f"
+    },
+    {
+      "source": "/fotos/eucerin-gel-e-oleo-de-banho-pele-sensivel-a-seca-400ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eucerin-gel-e-oleo-de-banho-pele-sensivel-a-seca-400ml-4006000122069/:f"
+    },
+    {
+      "source": "/fotos/dove-oleo-de-banho-glicerinado-240ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/dove-oleo-de-banho-glicerinado-240ml-7891150098442/:f"
+    },
+    {
+      "source": "/fotos/vult-po-compacto-matte-tradicional-ultra-fino-cor-v450-9g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/vult-po-compacto-matte-tradicional-ultra-fino-cor-v450-9g-7899852022635/:f"
+    },
+    {
+      "source": "/fotos/vult-multi-balm-2-em-1-boca-e-olhos-cheirinho-de-bala-de-morango-6-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/vult-multi-balm-2-em-1-boca-e-olhos-cheirinho-de-bala-de-morango-6-5g-7899852027814/:f"
+    },
+    {
+      "source": "/fotos/profuse-hidradeep-gel-de-banho-corpo-e-rosto-pele-normal-a-seca-400g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/profuse-hidradeep-gel-de-banho-corpo-e-rosto-pele-normal-a-seca-400g-7896658033407/:f"
+    },
+    {
+      "source": "/fotos/vult-balm-soleil-protetor-labial-vegano-cranberry-fps15-3-6g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/vult-balm-soleil-protetor-labial-vegano-cranberry-fps15-3-6g-7899852020952/:f"
+    },
+    {
+      "source": "/fotos/eudora-base-liquida-multifuncional-niina-secrets-daily-tint-cream-25ml-cor-85/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eudora-base-liquida-multifuncional-niina-secrets-daily-tint-cream-25ml-cor-85-789103348157/:f"
+    },
+    {
+      "source": "/fotos/asepxia-sabonete-liquido-limpeza-profunda-antioleosidade-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/asepxia-sabonete-liquido-limpeza-profunda-antiolesidade-150ml-7898636192441/:f"
+    },
+    {
+      "source": "/fotos/balm-magico-ruby-rose-wonder-aura-prophecy-essence/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/balm-magico-ruby-rose-wonder-aura-prophecy-essence-hb-l6523-2/:f"
+    },
+    {
+      "source": "/fotos/tio-nacho-shampoo-antiqueda-clareador-com-geleia-real-camomila-415ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tio-nacho-shampoo-antiqueda-clareador-com-geleia-real-camomila-415ml-7898949409724/:f"
+    },
+    {
+      "source": "/fotos/tio-nacho-shampoo-antiqueda-anticaspa-415ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tio-nacho-shampoo-antiqueda-anticaspa-415ml-7898636194254/:f"
+    },
+    {
+      "source": "/fotos/mascara-para-cilios-melu-by-ruby-rose-peel-off-challenge-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-para-cilios-melu-by-ruby-rose-peel-off-challange-hb-517-14-5g/:f"
+    },
+    {
+      "source": "/fotos/profuse-nutrel-suavizante-balm-hidratante-calmante-facial-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/profuse-nutrel-suavizante-balm-hidratante-calmante-facial-50g-7896658030451/:f"
+    },
+    {
+      "source": "/fotos/isdin-ureadin-gel-de-banho-hidratante-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/isdin-ureadin-gel-de-banho-hidratante-100ml-8429420145757/:f"
+    },
+    {
+      "source": "/fotos/asepxia-sabonete-em-barra-suavizante-para-rosto-e-corpo-85g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/asepxia-sabonete-em-barra-suavizante-para-rosto-e-corpo-85g-7898636194513/:f"
+    },
+    {
+      "source": "/fotos/eucerin-urea-repair-creme-para-pes-pele-seca-e-extremamente-seca-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eucerin-urea-repair-creme-para-pes-pele-seca-e-extremamente-seca-100ml-7804955001180/:f"
+    },
+    {
+      "source": "/fotos/isdin-fusion-water-fps50-cor-clara-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/isdin-fusion-water-fps50-cor-clara-50ml-8429420226241/:f"
+    },
+    {
+      "source": "/fotos/vult-facial-acido-hialuronico-serum-preenchedor-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/vult-facial-acido-hialuronico-serum-preenchedor-30ml-7899852026183/:f"
+    },
+    {
+      "source": "/fotos/vult-fruit-tella-5free-roxo-blueberry-esmalte-cremoso-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/vult-fruit-tella-5free-roxo-blueberry-esmalte-cremoso-8ml-7899852026466/:f"
+    },
+    {
+      "source": "/fotos/isdin-fusion-water-sem-cor-fps60-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/isdin-fusion-water-s-cor-fps60-30ml-8429420225718/:f"
+    },
+    {
+      "source": "/fotos/cilios-individuais-kiss-new-york-falscara-natural-wisps-wisps/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-individuais-kiss-new-york-falscara-natural-wisps-wisps-kfcm02/:f"
+    },
+    {
+      "source": "/fotos/vult-mascara-de-cilios-extreme-super-lashes-alongamento-definicao-e-volume-10g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/vult-mascara-de-cilios-extreme-super-lashes-alongamento-definicao-e-volume-10g-78998520213/:f"
+    },
+    {
+      "source": "/fotos/niely-gold-recarga-de-queratina-reconstrucao-potente-80ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/niely-gold-recarga-de-queratina-reconstrucao-potente-80ml-7908785464525/:f"
+    },
+    {
+      "source": "/fotos/lapis-colorido-em-gel-para-olhos-ruby-rose-game-on-quit/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lapis-colorido-em-gel-para-olhos-ruby-rose-game-on-quit-hb-2400-6/:f"
+    },
+    {
+      "source": "/fotos/kit-cuide-se-bem-amoruda-boticario-3-itens/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cuide-se-bem-amoruda-boticario-3-itens-7891033899692/:f"
+    },
+    {
+      "source": "/fotos/tio-nacho-kit-efeito-antigrisalho-shampoo-475ml-e-condicionador-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tio-nacho-kit-efeito-antigrisalho-shampoo-475ml-e-condicionador-200ml-7898636194407/:f"
+    },
+    {
+      "source": "/fotos/kit-tio-nacho-engrossador-shampoo-415ml-condicionador-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-tio-nacho-engrossador-shampoo-415ml-condicionador-200ml-7898636191581/:f"
+    },
+    {
+      "source": "/fotos/eudora-shampoo-especialista-siage-men-limpeza-purificante-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eudora-shampoo-especialista-siage-men-limpeza-purificante-250ml-7891033522040/:f"
+    },
+    {
+      "source": "/fotos/nivea-creme-hidratante-soft-48g-hidratacao-suave-48h/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nivea-creme-hidratante-soft-48g-hidratacao-suave-48h-42110200/:f"
+    },
+    {
+      "source": "/fotos/sabonete-asepxia-antiacne-suavizante-80g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-asepxia-antiacne-suavizante-80g-7898949409540/:f"
+    },
+    {
+      "source": "/fotos/higicalm-calmante-sabonete-intimo-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/higicalm-calmante-sabonete-intimo-100ml-7896112408994/:f"
+    },
+    {
+      "source": "/fotos/kit-3-pomadas-bepantol-baby-assaduras-30g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-3-pomadas-bepantol-baby-assaduras-30g-7891106912167/:f"
+    },
+    {
+      "source": "/fotos/nivea-hidratante-labial-lip-oil-brilho-nutritivo-natural-glow-5-5ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nivea-hidratante-labial-lip-oil-brilho-nutritivo-natural-glow-5-5ml-8806322113372/:f"
+    },
+    {
+      "source": "/fotos/pomada-bepantol-baby-assaduras-30g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pomada-bepantol-baby-assaduras-30g-7891106912167/:f"
+    },
+    {
+      "source": "/fotos/gino-canesten-sabonete-intimo-calmante-em-gel-calm-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gino-canesten-sabonete-intimo-calmante-em-gel-calm-100ml-7891106912273/:f"
+    },
+    {
+      "source": "/fotos/musquee-serum-facial-hidratante-antissinais-efeito-lift-tensor-18ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/musquee-serum-facial-hidratante-antissinais-efeito-lift-tensor-18ml-7896083412143/:f"
+    },
+    {
+      "source": "/fotos/pantene-pro-v-miracles-oleo-milagroso-95ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pantene-pro-v-miracles-oleo-milagroso-95ml-7500435240512/:f"
+    },
+    {
+      "source": "/fotos/tio-nacho-royal-care-creme-capilar-180ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tio-nacho-royal-care-creme-capilar-180ml-7898636194551/:f"
+    },
+    {
+      "source": "/fotos/nivea-creme-facial-antissinais-q10-power-noite-todos-os-tipos-de-pele-49g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nivea-creme-facial-antissinais-q10-power-noite-todos-os-tipos-de-pele-49g-4005808812899/:f"
+    },
+    {
+      "source": "/fotos/hidradeep-daily-hidratante-corpo-e-rosto-pele-normal-a-seca-400g-profuse/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidradeep-daily-hidratante-corpo-e-rosto-pele-normal-a-seca-400g-profuse-7896658033391/:f"
+    },
+    {
+      "source": "/fotos/goicoechea-diabet-tx-alivia-o-ressecamento-extremo-creme-hidratante-350g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/goicoechea-diabet-tx-alivia-o-ressecamento-extremo-creme-hidratante-350g-7898636190515/:f"
+    },
+    {
+      "source": "/fotos/nivea-creme-hidratante-em-lata-145g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nivea-creme-hidratante-em-lata-145g-4005900408891/:f"
+    },
+    {
+      "source": "/fotos/nivea-facial-creme-noturno-100g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nivea-facial-creme-noturno-100g-0000042389248/:f"
+    },
+    {
+      "source": "/fotos/nivea-locao-hidratante-beleza-radiante-fps-15-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nivea-locao-hidratante-beleza-radiante-fps-15-200ml-4005900929365/:f"
+    },
+    {
+      "source": "/fotos/vult-po-compacto-facial-fps90-efeito-matte-cor-1-claro-6g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/vult-po-compacto-facial-fps90-efeito-matte-cor-1-claro-6g-7899852024790/:f"
+    },
+    {
+      "source": "/fotos/eudora-shampoo-siage-nutri-oleos-poderosos-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eudora-shampoo-siage-nutri-oleos-poderosos-250ml-7891033931033/:f"
+    },
+    {
+      "source": "/fotos/eudora-siage-condicionador-cauterizacao-dos-fios-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eudora-siage-condicionador-cauterizacao-dos-fios-200ml-7891033534302/:f"
+    },
+    {
+      "source": "/fotos/eudora-siage-dermo-hair-scalp-rebalance-shampoo-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eudora-siage-dermo-hair-scalp-rebalance-shampoo-300ml-7891033554720/:f"
+    },
+    {
+      "source": "/fotos/eudora-niina-secrets-contorno-stick-multifuncional-rosto-boca-e-olhos-cor-1-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eudora-niina-secrets-contorno-stick-multifuncional-rosto-boca-e-olhos-cor-1-5g-78910338745/:f"
+    },
+    {
+      "source": "/fotos/nivea-locao-deo-hidratante-milk-oleo-de-amendoas-pele-seca-e-extrasseca-400ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nivea-locao-deo-hidratante-milk-oleo-de-amendoas-pele-seca-e-extrasseca-400ml-400580831569/:f"
+    },
+    {
+      "source": "/fotos/esthederm-paris-intensive-retinol-oil-serum-redutor-de-linhas-15ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esthederm-paris-intensive-retinol-oil-serum-redutor-de-linhas-15ml-3461020014113/:f"
+    },
+    {
+      "source": "/fotos/iluminador-liquido-ruby-kisses-diamond-pop-silver/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/iluminador-liquido-ruby-kisses-diamond-pop-silver-dlh01bb/:f"
+    },
+    {
+      "source": "/fotos/blush-e-lip-bouncy-ruby-kisses-melon-pop-wine/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/blush-e-lip-bouncy-ruby-kisses-melon-pop-wine-mbb06bb/:f"
+    },
+    {
+      "source": "/fotos/asepxia-sabonete-antiacne-com-carvao-ativado-80g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/asepxia-sabonete-antiacne-com-carvao-ativado-80g-7898636190874/:f"
+    },
+    {
+      "source": "/fotos/mustela-gel-lavante-suave-pele-normal-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mustela-gel-lavante-suave-pele-normal-500ml-3504105035617/:f"
+    },
+    {
+      "source": "/fotos/locao-hidratacao-intensiva-sem-fragrancia-400ml-neutrogena/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-hidratacao-intensiva-sem-fragrancia-400ml-neutrogena-7891010254995/:f"
+    },
+    {
+      "source": "/fotos/kit-nivea-sun-protect-hidrata-protetor-solar-corporal-fps30-200ml-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-nivea-sun-protect-hidrata-protetor-solar-corporal-fps30-200ml-100ml-4005900695543/:f"
+    },
+    {
+      "source": "/fotos/nivea-creme-facial-nutritivo-100g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nivea-creme-facial-nutritivo-100g-42360407/:f"
+    },
+    {
+      "source": "/fotos/kit-proart-6-piranhas-pequenas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-proart-6-piranhas-pequenas-pdc05b/:f"
+    },
+    {
+      "source": "/fotos/escova-oval-proart-marble-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-oval-proart-marble-rosa-em02b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-curto-lilac-sky/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-curto-lilac-sky-imc26y2b/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-candy-vermelha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-candy-vermelha-pdc74b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-bailarina-chic/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-bailarina-chic-bipam520br/:f"
+    },
+    {
+      "source": "/fotos/pente-para-baby-hair-proart-3x1-wonder-curly/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-para-baby-hair-proart-3x1-wonder-curly-ebh02b/:f"
+    },
+    {
+      "source": "/fotos/elasticos-de-cabelo-proart-flor-cor-preto/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/elasticos-de-cabelo-proat-flor-cor-preto-ec11b/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-paparazzi-04-kiss-new-york-i-envy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-paparazzi-04-kiss-new-york-kpe20nbr-i-envy/:f"
+    },
+    {
+      "source": "/fotos/kit-proart-2-presilhas-planas-cor-marrom-e-bege/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-proart-2-presilhas-planas-cor-marrom-e-bege-pdc70bb/:f"
+    },
+    {
+      "source": "/fotos/kiss-new-york-tesoura-para-pelos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-new-york-tesoura-para-pelos-scl0br/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-kiss-new-york-pov-crush-date/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-kiss-new-york-pov-crush-date-pov04b/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-metal-black-quadrada/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-metal-black-quadrada-pdc66b/:f"
+    },
+    {
+      "source": "/fotos/necessaire-termica-rubys-com-alca-lilas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/necessaire-termica-rubys-com-alca-lilas-necf-154b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-lacy-bailarina/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-lacy-bailarina-bipam523/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lip-oil-fresh-lips-hbl6526-3/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lip-oil-fresh-lips-hbl6526-3/:f"
+    },
+    {
+      "source": "/fotos/pente-baby-hair-pro-art-4-em-1/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-baby-hair-pro-art-4-em-1-ebh01b/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-kiss-new-york-i-envy-hollywood-02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-kiss-new-york-i-envy-hollywood-02-kpe37br/:f"
+    },
+    {
+      "source": "/fotos/necessaire-termica-rubys-com-alca-azul-marinho/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/necessaire-termica-rubys-com-alca-azul-marinho-necf-154b/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-kiss-ny-broadway-classic-colors-quadrado-petit-midnight/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-kiss-ny-broadway-classic-colors-quadrado-petit-midnight-bco06b/:f"
+    },
+    {
+      "source": "/fotos/kit-proart-2-presilhas-anti-marcas-grande/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-proart-2-presilhas-anti-marcas-grande-pdc59b/:f"
+    },
+    {
+      "source": "/fotos/navalha-para-sobrancelha-lamina-curta-kiss-new-york/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/navalha-para-sobrancelha-lamina-curta-kiss-new-york-rbtb02br/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-impress-kiss-ny-premium-ice-crystals/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-impress-kiss-ny-premium-ice-crystals-ime04c/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-kiss-ny-impress-francesinha-my-worth-30un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-kiss-ny-impress-francesinha-my-worth-30un-im32c/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-bailarina-winery-in-nyc/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-bailarina-winery-in-nyc-imc511b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-the-no-glue-mani-premium-memory-lane/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-the-no-glue-mani-premium-memory-lane-ime12/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-colors-stiletto-medio-cool-mint/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-colors-stiletto-medio-cool-mint-bco10b/:f"
+    },
+    {
+      "source": "/fotos/necessaire-termica-rubys-azul-escuro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/necessaire-termica-rubys-azul-escuro-nec-644d/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-kiss-new-york-i-envy-day-by-day-no-filter-3d/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-kiss-new-york-i-envy-day-by-day-no-filter-3d-dbd11b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-bailarina-dusk-till-dawn/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-bailarina-dusk-till-dawn-imc507b/:f"
+    },
+    {
+      "source": "/fotos/kiss-new-york-cilios-au-naturale-04/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-new-york-cilios-au-naturale-04-kpe11s/:f"
+    },
+    {
+      "source": "/fotos/kiss-new-york-cilios-au-naturale-03/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-new-york-cilios-au-naturale-03-kpe10s/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-kiss-new-york-i-envy-nude-04/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-kiss-new-york-i-envy-nude-04-kpe56br/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-candy-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-candy-azul-pdc75b/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-kiss-broadway-classic-naturals-oval-longo-com-28-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-kiss-broadway-classic-naturals-oval-longo-com-28-unidades-bbn07b/:f"
+    },
+    {
+      "source": "/fotos/piranha-proart-gold-tranca/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-proart-gold-tranca-pdc45bb/:f"
+    },
+    {
+      "source": "/fotos/kiss-new-york-cilios-beyond-naturale-02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-new-york-cilios-beyond-naturale-02-kpe34nbr/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-kiss-new-york-pov-girls-dinner/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-kiss-new-york-pov-girls-dinner-pov03b/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-kiss-new-york-pov-girls-night/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-kiss-new-york-pov-girls-night-pov01b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-the-no-glue-mani-premium-visions/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-the-no-glue-mani-premium-visions-ime10/:f"
+    },
+    {
+      "source": "/fotos/kiss-new-york-cola-para-cilios-individuais-clear-6g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-new-york-cola-para-cilios-individuais-clear-ref-kpeg03s-6g/:f"
+    },
+    {
+      "source": "/fotos/escova-oval-proart-marble-branca-cerdas-mistas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-oval-proart-marble-branca-cerdas-mistas-em08b/:f"
+    },
+    {
+      "source": "/fotos/cilios-autocolantes-kiss-new-york-impress-spiky/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-autocolantes-kiss-new-york-impress-spiky-ilk03/:f"
+    },
+    {
+      "source": "/fotos/cilios-individuais-kiss-new-york-falscara-wisps/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-individuais-kiss-new-york-falscara-wisps-kfcm01/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-colors-bailarina-longo-lavender/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-colors-bailarina-longo-lavender-bco14b/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-colors-bailarina-curto-bordeaux/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-colors-bailarina-curto-bordeaux-bco12b/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-colors-quadrado-curto-matcha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-colors-quadrado-curto-matcha-bco08b/:f"
+    },
+    {
+      "source": "/fotos/lapis-de-sobrancelha-2x1-medium-mood-rubyrose/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lapis-de-sobrancelha-2x1-medium-mood-hb5212-rubyrose/:f"
+    },
+    {
+      "source": "/fotos/kiss-new-york-cilios-juicy-volume-04/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-new-york-cilios-juicy-volume-04-kpe15s/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-impress-kiss-ny-glazed-pink/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-impress-kiss-ny-glazed-pink-imm30/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-impress-kiss-ny-checkmate/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-impress-kiss-ny-checkmate-imm33/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-kiss-ny-broadway-classic-colors-quadrado-curto/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-kiss-ny-broadway-classic-colors-quadrado-curto-bco01b/:f"
+    },
+    {
+      "source": "/fotos/necessaire-termica-rubys-preta/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/necessaire-termica-rubys-preta-nec-644d/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-candy-lilas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-candy-lilas-pdc73b/:f"
+    },
+    {
+      "source": "/fotos/unhas-naturais-kiss-ny-broadway-classic-naturals-quadrado-medio-create/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-naturais-kiss-ny-broadway-classic-naturals-quadrado-medio-create-bbn02b/:f"
+    },
+    {
+      "source": "/fotos/elasticos-de-cabelo-proart-cor-azul-e-laranja/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/elasticos-de-cabelo-proart-cor-azul-e-laranja-ec19b/:f"
+    },
+    {
+      "source": "/fotos/kit-proart-2-presilhas-planas-cor-preto-e-bege/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-proart-2-presilhas-planas-cor-preto-e-bege-pdc69b/:f"
+    },
+    {
+      "source": "/fotos/pente-fino-proart-separador-de-mechas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-fino-proart-separador-de-mechas-ppb03b/:f"
+    },
+    {
+      "source": "/fotos/esponja-gota-kiss-new-york-rk/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esponja-gota-kiss-new-york-rk-mus01br/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-kiss-new-york-pov-party-night/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-kiss-new-york-pov-party-night-pov06b/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-metal-black-borboleta/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-metal-black-borboleta-pdc64b/:f"
+    },
+    {
+      "source": "/fotos/kit-pinca-ponta-reta-kiss-new-york-c-12-un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-pinca-ponta-reta-kiss-new-york-c-12-un-twzb03br/:f"
+    },
+    {
+      "source": "/fotos/necessaire-termica-rubys-marrom/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/necessaire-termica-rubys-marrom-nec-644d/:f"
+    },
+    {
+      "source": "/fotos/paleta-iluminadora-ruby-rose-feels-mood-d/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/paleta-iluminadora-ruby-rose-feels-mood-hb-7525-d/:f"
+    },
+    {
+      "source": "/fotos/tio-nacho-shampoo-antiqueda-fortalecedor-geleia-real-ervas-milenares-415ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tio-nacho-shampoo-antiqueda-fortalecedor-geleia-real-ervas-milenares-415ml-7898949409731/:f"
+    },
+    {
+      "source": "/fotos/grampo-frances-proart-tortoise/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/grampo-frances-proart-tortoise-pdc62b/:f"
+    },
+    {
+      "source": "/fotos/escova-pro-art-raquete-mista-marble-cinza/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-pro-art-raquete-mista-marble-cinza-em11b/:f"
+    },
+    {
+      "source": "/fotos/pente-baby-hair-pro-art-3-em-1/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-baby-hair-pro-art-3-em-1-ebh02b/:f"
+    },
+    {
+      "source": "/fotos/prendedor-de-cabelos-proart-gold-hair/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/prendedor-de-cabelos-proart-gold-hair-pdc78bb/:f"
+    },
+    {
+      "source": "/fotos/escova-oval-proart-marble-cinza/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-oval-proart-marble-cinza-em10b/:f"
+    },
+    {
+      "source": "/fotos/elasticos-de-cabelo-proart-pequeno-cor-marrom/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/elasticos-de-cabelo-proart-pequeno-cor-marrom-ec07b/:f"
+    },
+    {
+      "source": "/fotos/lip-gloss-firework-crush-ruby-rose/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-gloss-firework-crush-hb82344-ruby-rose/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-gold-laco/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-gold-laco-pdc44bb/:f"
+    },
+    {
+      "source": "/fotos/piranha-proart-rose-gold-flor/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-proart-rose-gold-flor-pdc50bb/:f"
+    },
+    {
+      "source": "/fotos/necessaire-termica-rubys-com-alca-terracota/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/necessaire-termica-rubys-com-alca-terracota-necf-138b/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-metal-black-nuvem/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-metal-black-nuvem-pdc65b/:f"
+    },
+    {
+      "source": "/fotos/piranha-proart-couture-vinho/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-proart-couture-vinho-pdc84bb/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-metal-black-laco/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-metal-black-laco-pdc63b/:f"
+    },
+    {
+      "source": "/fotos/piranha-proart-couture-off-white/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-proart-couture-off-white-pdc86bb/:f"
+    },
+    {
+      "source": "/fotos/creme-de-pele-29g-nivea/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-de-pele-29g-nivea-0000042277217/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-kiss-new-york-gel-fantasy-bailarina-longo-c-28un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-kiss-new-york-gel-fantasy-bailarina-longo-c-28un-fs14b/:f"
+    },
+    {
+      "source": "/fotos/actine-protetor-solar-30fps-antioliosidade-12h-40g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/actine-protetor-solar-30fps-antioliosidade-12h-40g-3282770388619/:f"
+    },
+    {
+      "source": "/fotos/mascara-hidratante-para-pes-kiss-new-york/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-hidratante-para-pes-kiss-new-york-kmfm01b-2/:f"
+    },
+    {
+      "source": "/fotos/shampoo-restaurador-qloira-griffus-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-restaurador-griffus-qloira-300ml-gf0052/:f"
+    },
+    {
+      "source": "/fotos/shampoo-linha-vegana-vou-de-coco-griffus-420ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-linha-vegana-vou-de-coco-griffus-420ml-gf1544/:f"
+    },
+    {
+      "source": "/fotos/piranha-pro-art-metal-black-quadrada/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-pro-art-metal-black-quadrada-pdc66b/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-kiss-new-york-pov-vacations/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-kiss-new-york-pov-vacations-pov05b/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-iluminador-celestial-shine-prism-light-5-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-ilumninador-celestial-shine-prism-light-hbm701-2-5-5g/:f"
+    },
+    {
+      "source": "/fotos/cilios-autocolantes-kiss-new-york-impress-glamorous/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-autocolantes-kiss-new-york-impress-glamorous-ilk04y2/:f"
+    },
+    {
+      "source": "/fotos/hidratante-labial-ruby-rose-wonder-starlight-capella/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-labial-ruby-rose-wonder-starlight-capella-hb-l6530-4/:f"
+    },
+    {
+      "source": "/fotos/hidratante-labial-ruby-rose-blow-balm-to-go-bg50-go-to-the-gym/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-labial-ruby-rose-blow-balm-to-go-bg50-go-to-the-gym-hb-l6508-5/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-silk-skin-comfort-lips-sl09/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-silk-skin-comfort-lips-sl09-hb-l6201-9/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl19/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl19-hb-l6001-19/:f"
+    },
+    {
+      "source": "/fotos/cream-tint-olhos-e-labios-ruby-rose-mood-cream-rust-c60/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cream-tint-olhos-e-labios-ruby-rose-mood-cream-rust-c60-hb-575-4/:f"
+    },
+    {
+      "source": "/fotos/kit-ruby-rose-bronzer-e-iluminador-glass-batom-gl02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-ruby-rose-blonzer-e-iluminador-glass-hbf16051-batom-gl02/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-fresh-star-medio-c-24/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-fresh-star-medio-bipm061-c-24/:f"
+    },
+    {
+      "source": "/fotos/cilios-individuais-kiss-new-york-the-new-natural-trio-com-24-tufos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-individuais-kiss-new-york-the-new-natural-trio-com-24-tufos-nnt01b/:f"
+    },
+    {
+      "source": "/fotos/cilios-individuais-kiss-new-york-falscara-petite-volume-wisps/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-individuais-kiss-new-york-falscara-petite-volume-wisps-kfcm04/:f"
+    },
+    {
+      "source": "/fotos/kit-pinca-ponta-reta-kiss-new-york-c-6-un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-pinca-ponta-reta-kiss-new-york-c-6-un-twzb03br/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-impress-kiss-ny-good-news/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-impress-kiss-ny-good-news-imm47ip/:f"
+    },
+    {
+      "source": "/fotos/kiss-new-york-cilios-juicy-volume-05/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-new-york-cilios-juicy-volume-05-kpe16s/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-colors-quadrado-curto-vintage/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-colors-quadrado-curto-vintage-bco05b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-the-no-glue-mani-shining/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-the-no-glue-mani-shining-imm58/:f"
+    },
+    {
+      "source": "/fotos/escova-corporal-esfoliante-proart/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-corporal-esfoliante-proart-edb05b/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-kiss-new-york-gel-fantasy-jelly-bailarina-medio-c-28un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-kiss-new-york-gel-fantasy-jelly-bailarina-medio-c-28un-fj14b/:f"
+    },
+    {
+      "source": "/fotos/kit-pinca-ponta-reta-kiss-new-york-c-3-un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-pinca-ponta-reta-kiss-new-york-c-3-un-twzb03br/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-message-me-medio-impress-kiss-ny/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-message-me-medio-impress-kiss-ny-bipm240/:f"
+    },
+    {
+      "source": "/fotos/kiss-new-york-cilios-pacote-duplo-au-naturale-02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-new-york-cilios-pacote-duplo-au-naturale-02-kped09br/:f"
+    },
+    {
+      "source": "/fotos/cilios-individuais-kiss-new-york-falscara-extra-drama-wisps/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-individuais-kiss-new-york-falscara-extra-drama-wisps-kfcm03/:f"
+    },
+    {
+      "source": "/fotos/pinca-aplicadora-de-extensao-kiss-new-york-falscara-applicator/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pinca-aplicadora-de-extensao-kiss-new-york-falscara-applicator-kfca01/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-bailarina-fancy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-bailarina-fancy-bipam521br/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-colors-quadrado-curto-lipstick/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-colors-quadrado-curto-lipstick-bco04b/:f"
+    },
+    {
+      "source": "/fotos/piranha-pro-art-metal-black-borboleta/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-pro-art-metal-black-borboleta-pdc64b/:f"
+    },
+    {
+      "source": "/fotos/piranha-proart-laco-preta-media/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-proart-laco-preta-media-pdc19bb/:f"
+    },
+    {
+      "source": "/fotos/iluminador-liquido-ruby-kisses-diamond-pop-golden/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/iluminador-liquido-ruby-kisses-diamond-pop-golden-dlh03bb/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-glaze-lips-brown-sugar/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-glaze-lips-brown-sugar-hb-l6539-3/:f"
+    },
+    {
+      "source": "/fotos/necessaire-termica-rubys-com-alca-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/necessaire-termica-rubys-com-alca-azul-nec-038tx/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-bailarina-french-lavender/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-bailarina-french-lavender-imc16y9b/:f"
+    },
+    {
+      "source": "/fotos/piranha-pro-art-metal-black-nuvem/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-pro-art-metal-black-nuvem-pdc65b/:f"
+    },
+    {
+      "source": "/fotos/mini-unhas-autocolantes-infantil-kiss-new-york-impress-dream-big/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mini-unhas-autocolantes-infantil-kiss-new-york-impress-dream-big-imm304b/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-metal-black-concha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-metal-black-concha-pdc68b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-curto-abstract/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-curto-abstract-imc17xb/:f"
+    },
+    {
+      "source": "/fotos/piranha-proart-couture-preta/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-proart-couture-preta-pdc87bb/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-kiss-i-envy-nude-03/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-kiss-i-envy-nude-03-kpe55br/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-naturals-bailarina-longo-dream/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-naturals-bailarina-longo-dream-bbn06b/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-colors-bailarina-longo-denim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-colors-bailarina-longo-denim-bco15b/:f"
+    },
+    {
+      "source": "/fotos/po-compacto-ruby-kisses-super-fixo-cor-130/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-compacto-ruby-kisses-super-fixo-cor-130-sfp130b/:f"
+    },
+    {
+      "source": "/fotos/escova-oval-proart-marble-branca/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-oval-proart-marble-branca-em06b/:f"
+    },
+    {
+      "source": "/fotos/pente-fino-proart-multiuso/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-fino-proart-multiuso-ppb04b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-impress-nail-art-legacy-bailarina-c-30un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-impress-nail-art-legacy-bailarina-c-30un-ime02/:f"
+    },
+    {
+      "source": "/fotos/pente-special-proart-hair-lock-2/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-special-proart-hair-lock-2-ppb02b/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-perfect-lips-wildflower/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-perfect-lips-wildflower-hb-l6200-5/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-metal-black-retangular/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-metal-black-retangular-pdc67b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-the-no-glue-mani-secretly-yours/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-the-no-glue-mani-secretly-yours-im55/:f"
+    },
+    {
+      "source": "/fotos/blush-e-lip-bouncy-ruby-kisses-melon-pop-blonzy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/blush-e-lip-bouncy-ruby-kisses-melon-pop-blonzy-mbb05bb/:f"
+    },
+    {
+      "source": "/fotos/piranha-pro-art-metal-black-retangular/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-pro-art-metal-black-retangular-pdc67b/:f"
+    },
+    {
+      "source": "/fotos/piranha-retangular-proart-marrom-grande/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-retangular-proart-marrom-grande-pdc13bb/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-gold-borboleta-pequena/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-gold-borboleta-pequena-pdc47bb/:f"
+    },
+    {
+      "source": "/fotos/presilha-plana-proart-grande-preta/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/presilha-plana-proart-grande-preta-pdc79bb/:f"
+    },
+    {
+      "source": "/fotos/balm-magico-ruby-rose-wonder-aura-feel-ethereal/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/balm-magico-ruby-rose-wonder-aura-feel-ethereal-hb-l6523-1/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-medio-new-wave/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-medio-new-wave-imc12y9b/:f"
+    },
+    {
+      "source": "/fotos/elasticos-de-cabelo-proart-cor-preto-com-bolinhas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/elasticos-de-cabelo-proart-cor-preto-com-bolinhas-ec20b/:f"
+    },
+    {
+      "source": "/fotos/elasticos-de-cabelo-proart-preto-com-6-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/elasticos-de-cabelo-proart-preto-com-6-unidades-ec14bb/:f"
+    },
+    {
+      "source": "/fotos/blush-e-lip-bouncy-ruby-kisses-melon-pop-pink/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/blush-e-lip-bouncy-ruby-kisses-melon-pop-pink-mbb04bb/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-bailarina-beet-snacks/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-bailarina-beet-snacks-imc17y9b/:f"
+    },
+    {
+      "source": "/fotos/kit-proart-2-presilhas-planas-cor-vinho-e-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-proart-2-presilhas-planas-cor-vinho-e-rosa-pdc71b/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-naturals-stiletto-longo-power/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-naturals-stiletto-longo-power-bbn05b/:f"
+    },
+    {
+      "source": "/fotos/blush-e-lip-bouncy-ruby-kisses-melon-pop-rosy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/blush-e-lip-bouncy-ruby-kisses-melon-pop-rosy-mbb02bb/:f"
+    },
+    {
+      "source": "/fotos/piranha-proart-couture-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-proart-couture-rosa-pdc83bb/:f"
+    },
+    {
+      "source": "/fotos/necessaire-termica-rubys-com-alca-verde/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/necessaire-termica-rubys-com-alca-verde-nec-038tx/:f"
+    },
+    {
+      "source": "/fotos/blush-e-lip-bouncy-ruby-kisses-melon-pop-peach/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/blush-e-lip-bouncy-ruby-kisses-melon-pop-peach-mbb03bb/:f"
+    },
+    {
+      "source": "/fotos/necessaire-termica-rubys-com-alca-verde-claro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/necessaire-termica-rubys-com-alca-verde-claro-necf-138b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-impress-nail-art-before-sunrise-quadrado-curto-c-30un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-impress-nail-art-before-sunrise-quadrado-curto-c-30un-im35b/:f"
+    },
+    {
+      "source": "/fotos/piranha-para-cabelo-proart-gold-borboleta-grande/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-para-cabelo-proart-gold-borboleta-grande-pdc46bb/:f"
+    },
+    {
+      "source": "/fotos/piranha-pro-art-metal-black-concha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-pro-art-metal-black-concha-pdc68b/:f"
+    },
+    {
+      "source": "/fotos/unhas-autocolantes-kiss-ny-impress-the-no-glue-mani-slip-dress/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-autocolantes-kiss-ny-impress-the-no-glue-mani-slip-dress-im49/:f"
+    },
+    {
+      "source": "/fotos/pente-special-proart-hair-lock-1/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-special-proart-hair-lock-1-ppb01b/:f"
+    },
+    {
+      "source": "/fotos/piranha-proart-gold-meia-lua/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-proart-gold-meia-lua-pdc48bb/:f"
+    },
+    {
+      "source": "/fotos/mini-unhas-autocolantes-infantil-kiss-new-york-impress-nighttime/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mini-unhas-autocolantes-infantil-kiss-new-york-impress-nighttime-imm301b/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-naturals-quadrado-longo-no-limit/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-naturals-quadrado-longo-no-limit-bbn04b/:f"
+    },
+    {
+      "source": "/fotos/necessaire-termica-rubys-com-alca-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/necessaire-termica-rubys-com-alca-rosa-necf-138b/:f"
+    },
+    {
+      "source": "/fotos/pente-para-baby-hair-proart-4x1-wonder-curly/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-para-baby-hair-proart-4x1-wonder-curly-ebh01b/:f"
+    },
+    {
+      "source": "/fotos/oleo-labial-ruby-rose-lip-glow-vintage-rose/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-labial-ruby-rose-lip-glow-vintage-rose-hb-l6502-2/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-ny-classic-colors-bailarina-longo-oatmeal/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-ny-classic-colors-bailarina-longo-oatmeal-bco11b/:f"
+    },
+    {
+      "source": "/fotos/piranha-proart-couture-marrom/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/piranha-proart-couture-marrom-pdc85bb/:f"
+    },
+    {
+      "source": "/fotos/iluminador-liquido-ruby-kisses-diamond-pop-rose/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/iluminador-liquido-ruby-kisses-diamond-pop-rose-dlh02bb/:f"
+    },
+    {
+      "source": "/fotos/escova-oval-proart-marble-rosa-cerdas-mistas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-oval-proart-marble-rosa-cerdas-mistas-em04b/:f"
+    },
+    {
+      "source": "/fotos/kit-broadway-kiss-new-york-cilios-posticos-5d-02-e-cola-para-cilios/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-broadway-kiss-new-york-cilios-posticos-5d-02-bcs02b-e-cola-para-cilios/:f"
+    },
+    {
+      "source": "/fotos/locao-hidratante-corporal-kiss-new-york-dark-kiss-180ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-hidratante-corporal-kiss-new-york-dark-kiss-lcb07b-180ml/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-fios-naturais-broadway-20-kiss-new-york/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-fios-naturais-broadway-20-bla04-kiss-new-york/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-broadway-kiss-new-york-classic-french-francesinha-oval-curto-lovely/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-broadway-kiss-new-york-classic-french-francesinha-oval-curto-lovely-bfr03b/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-obsidian-glossy-lips-rose-quartz/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-obsidian-glossy-lips-rose-quartz-hb-7200-3/:f"
+    },
+    {
+      "source": "/fotos/lapis-colorido-em-gel-para-olhos-ruby-rose-game-on-run/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lapis-colorido-em-gel-para-olhos-ruby-rose-game-on-run-hb-2400-5/:f"
+    },
+    {
+      "source": "/fotos/cilios-autocolantes-kiss-new-york-impress-voluminous/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-autocolantes-kiss-new-york-impress-voluminous-ilk02/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-5d-broadway-kiss-new-york-02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-5d-broadway-kiss-new-york-02-bcs01b/:f"
+    },
+    {
+      "source": "/fotos/base-liquida-blow-fbw80-ruby-rose-oh-my-skin/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/base-liquida-blow-fbw80-ruby-rose-oh-my-skin-hbm303-8/:f"
+    },
+    {
+      "source": "/fotos/locao-hidratante-corporal-kiss-new-york-pink-romance-180ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-hidratante-corporal-kiss-new-york-pink-romance-lcb08b-180ml/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-fios-naturais-broadway-217-kiss-new-york/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-fios-naturais-broadway-217-bla09-kiss-new-york/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-fios-naturais-broadway-43-kiss-new-york/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-fios-naturais-broadway-43-bla14-kiss-new-york/:f"
+    },
+    {
+      "source": "/fotos/kit-mini-unhas-autocolantes-infantil-kiss-new-york-impress-nail-artist/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-mini-unhas-autocolantes-infantil-kiss-new-york-impress-nail-artist-ima300b/:f"
+    },
+    {
+      "source": "/fotos/unhas-posticas-kiss-new-york-gel-fantasy-allure-quadrado-medio-c-28un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-kiss-new-york-gel-fantasy-allure-quadrado-medio-c-28un-fa03b/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-serum-para-cilios-e-sobrancelhas-two-much-4ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-serum-para-cilios-e-sobrancelhas-two-much-hbm1009-4ml/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-paleta-de-sombra-mirror-shade-glass-7g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-paleta-de-sombra-mirror-shade-glass-hbf2603-25-7g/:f"
+    },
+    {
+      "source": "/fotos/lapis-labial-iconic-popstar-pop-perfection-ruby-rose/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lapis-labial-iconic-popstar-pop-perfection-hbl6700-1-ruby-rose/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-blow-the-glossier-one-gb20-jane/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-blow-the-glossier-one-gb20-jane-hb-l6407-2/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-blow-shine-like-gloss-sb40-shy-shine/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-blow-shine-like-gloss-sb40-shy-shine-hb-l6408-4/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-popstar-girls-culture-kitty/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-popstar-girls-culture-kitty-hb-l6204-4/:f"
+    },
+    {
+      "source": "/fotos/kit-pinca-refil-cilios-autocolantes-kiss-new-york-impress-curly-c-30-tufos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-pinca-refil-cilios-autocolantes-kiss-new-york-impress-curly-c-30-tufos-ilm02/:f"
+    },
+    {
+      "source": "/fotos/corretivo-liquido-ruby-rose-glass/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/corretivo-liquido-ruby-rose-glass-hb-911-1/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-cera-de-sobrancelha-brow-on-top-by-natalia-beauty-7ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-cera-de-sobrancelha-brow-on-top-by-natalia-beauty-hbe2507-4-7ml/:f"
+    },
+    {
+      "source": "/fotos/glossy-balm-ruby-rose-wonder-iris-immortality-com-chaveiro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/glossy-balm-ruby-rose-wonder-iris-immortality-com-chaveiro-hb-l6413-1/:f"
+    },
+    {
+      "source": "/fotos/batom-em-bala-velvety-glass-bg01-ruby-rose/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-em-bala-velvety-glass-bg01-ruby-rose-hb5481/:f"
+    },
+    {
+      "source": "/fotos/bruma-efeito-glow-ruby-rose-stay-fix-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bruma-efeito-glow-ruby-rose-stay-fix-120ml-hb-341/:f"
+    },
+    {
+      "source": "/fotos/esponja-de-banho-proart-soft-duo-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esponja-de-banho-proart-soft-duo-rosa-edb07bb/:f"
+    },
+    {
+      "source": "/fotos/eudora-siage-nutri-rose-mascara-de-reparacao-capilar-250g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eudora-siage-nutri-rose-mascara-de-reparacao-capilar-250g-7891033534371/:f"
+    },
+    {
+      "source": "/fotos/caneta-delineadora-ruby-rose-glass-marrom-light-brown-be01/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/caneta-delineadora-ruby-rose-glass-marrom-light-brown-be01-hb527-1/:f"
+    },
+    {
+      "source": "/fotos/corretivo-liquido-melu-by-ruby-rose-cobertura-leve-cappuccino-4-5ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/corretivo-liquido-melu-by-ruby-rose-cobertura-leve-cappuccino-4-hb-8104-5ml/:f"
+    },
+    {
+      "source": "/fotos/corretivo-liquido-natural-blend-ruby-rose-tom-c10/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/corretivo-liquido-natural-blend-ruby-rose-tom-c10-hbm600-1/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lip-oil-fresh-lips-hbl6526-5/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lip-oil-fresh-lips-hbl6526-5/:f"
+    },
+    {
+      "source": "/fotos/gel-para-sobrancelhas-melu-by-ruby-rose-3g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gel-para-sobrancelhas-melu-by-ruby-rose-rr-8422-8-3g/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl23/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl23-hb-l6001-23/:f"
+    },
+    {
+      "source": "/fotos/batom-duo-ruby-rose-duo-kiss-dk04/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-duo-ruby-rose-duo-kiss-dk04-hb-l6203-4/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl01/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl01-hb-l6001-1/:f"
+    },
+    {
+      "source": "/fotos/sombra-para-sobrancelhas-ruby-rose-brow-me-bm02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sombra-para-sobrancelhas-ruby-rose-brow-me-bm02-hbe2516-2/:f"
+    },
+    {
+      "source": "/fotos/batom-duo-ruby-rose-duo-kiss-dk12/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-duo-ruby-rose-duo-kiss-dk12-hb-l6203-12/:f"
+    },
+    {
+      "source": "/fotos/mascara-linha-vegana-vou-de-coco-griffus-550g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-linha-vegana-vou-de-coco-griffus-550g-gf1520/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-glaze-lips-chocolate/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-glaze-lips-chocolate-hb-l6539-5/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-blow-the-glossier-one-gb40-blair/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-blow-the-glossier-one-gb40-blair-hb-l6407-4/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-blow-the-glossier-one-gb50-rachel/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-blow-the-glossier-one-gb50-rachel-hb-l6407-5/:f"
+    },
+    {
+      "source": "/fotos/tio-nacho-shampoo-anti-idade-415ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tio-nacho-shampoo-anti-idade-415ml-7898949409717/:f"
+    },
+    {
+      "source": "/fotos/cola-para-glitter-stay-fix-ruby-rose-a-prova-d-agua/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cola-para-glitter-stay-fix-ruby-rose-hb584-a-prova-d-agua/:f"
+    },
+    {
+      "source": "/fotos/kiss-ny-mascara-facial-de-aloe-vera/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-ny-mascara-facial-de-aloe-vera-kfms08sbr/:f"
+    },
+    {
+      "source": "/fotos/eudora-condicionador-siage-combate-o-frizz-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eudora-condicionador-siage-combate-o-frizz-200ml-7891033471683/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-paleta-de-blush-e-iluminador-flash-cheeks-hbm1000/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-paleta-de-blush-e-iluminador-flash-cheeks-hbm1000/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-popstar-gimme-bling-plush/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-popstar-gimme-bling-plush-hb-l6507-2/:f"
+    },
+    {
+      "source": "/fotos/batom-blush-e-sombra-3x1-bruna-tavares-bt-plush-nuts-6g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-blush-e-sombra-3x1-bruna-tavares-bt-plush-nuts-6g-bps09b/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl12/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl12-hb-l6001-12/:f"
+    },
+    {
+      "source": "/fotos/batom-blush-e-sombra-bruna-tavares-bt-plush-3x1-latte/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-blush-e-sombra-bruna-tavares-bt-plush-3x1-latte-bps14b/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl08/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl08-hb-l6001-8/:f"
+    },
+    {
+      "source": "/fotos/corretivo-liquido-stay-fix-ruby-rose-c00/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/corretivo-liquido-stay-fix-ruby-rose-hb-912-1-c00/:f"
+    },
+    {
+      "source": "/fotos/po-compacto-ruby-rose-glass-gpf10/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-compacto-ruby-rose-glass-gpf10-hb-863-1/:f"
+    },
+    {
+      "source": "/fotos/batom-duo-ruby-rose-duo-kiss-dk02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-duo-ruby-rose-duo-kiss-dk02-hb-l6203-2/:f"
+    },
+    {
+      "source": "/fotos/blush-cremoso-ruby-rose-mood-cb02-hbf5872/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/blush-cremoso-ruby-rose-mood-cb02-hbf5872/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-soul-ego/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-soul-ego-hb-l6209-2/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-glass-gpm03-po-solto-15g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-glass-gpm03-po-solto-hb8623-15g/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-wonder-lumen-star/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-wonder-lumen-star-hb-l6414-8/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-soul-conscience/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-soul-conscience-hb-l6209-3/:f"
+    },
+    {
+      "source": "/fotos/tint-blur-ruby-rose-soft-focus-scarlet/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tint-blur-ruby-rose-foft-focus-scarlet-hb-l6601-3/:f"
+    },
+    {
+      "source": "/fotos/lip-fix-ruby-kisses-glossy-tint-alta-fixacao-berry-charm/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-fix-ruby-kisses-glossy-tint-alta-fixacao-berry-charm-lgt05bb/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-wonder-lumen-constelattion/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-wonder-lumen-constelattion-hb-l6414-12/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lip-oil-fresh-lips-hbl6526-6/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lip-oil-fresh-lips-hbl6526-6/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lip-oil-fresh-lips-hbl6526-8/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lip-oil-fresh-lips-hbl6526-8/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-delineador-com-glitter-shine-1n-pearl-azure/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-delineador-com-glitter-shine-hb8416-1n-pearl-azure/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lip-oil-fresh-lips-hbl6526-1/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lip-oil-fresh-lips-hbl6526-1/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lip-oil-gimme-bling-plush-popstar/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lip-oil-gimme-bling-plush-popstar-hbl6507-2/:f"
+    },
+    {
+      "source": "/fotos/caneta-delineadora-marrom-ruby-rose-glass-be01-0-6g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/caneta-delineadora-marrom-ruby-rose-glass-be01-0-6g-hb-527-1/:f"
+    },
+    {
+      "source": "/fotos/mascara-serum-de-cilios-feels-mood-ruby-rose-3-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-serum-de-cilios-feels-mood-ruby-rose-3-8ml-hb-512/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-pure-porcelain-p80-po-compacto/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-pure-porcelain-p80-po-compacto-hbm4018/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-perfect-lips-chasing-dreams-batom-liquido-4-8g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-perfect-lips-chasing-dreams-batom-liquido-hbl6200-8-4-8g/:f"
+    },
+    {
+      "source": "/fotos/lip-balm-ruby-rose-radiance-balm-rb20/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-balm-ruby-rose-radiance-balm-rb20-hb-l6501-2/:f"
+    },
+    {
+      "source": "/fotos/wella-koleston-condicionador-tratamento-poderoso-170ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/wella-koleston-condicionador-tratamento-poderoso-170ml-7908946100583/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-perfect-lips-dream-big-batom-liquido-4-8g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-perfect-lips-dream-big-batom-liquido-hbl6200-7-4-8g/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-silk-skin-comfort-lips-sl05-3-5ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-silk-skin-comfort-lips-sl05-3-5ml-hb-l6201-5/:f"
+    },
+    {
+      "source": "/fotos/lip-balm-ruby-rose-radiance-balm-rb30/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-balm-ruby-rose-radiance-balm-rb30-hb-l6501-3/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-skin-sabonete-esfoliante-facial-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-skin-sabonete-esfoliante-facial-hbs3400-100ml/:f"
+    },
+    {
+      "source": "/fotos/duo-blush-e-iluminador-melu-new-rules-dreams/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-blush-e-iluminador-melu-new-rules-dreams-rr-1002-3/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-gel-incolor-cilios-sob-gameon-3-8mls/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-hb509-gel-incolor-cilios-sob-gameon-3-8mls/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-perfect-lips-flawless-batom-liquido-4-8g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-perfect-lips-flawless-batom-liquido-hbl6200-6-4-8g/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-perfect-lips-wildflower-batom-liquido-4-8g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-perfect-lips-wildflower-batom-liquido-hbl6200-5-4-8g/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-silk-skin-comfort-lips-sl06-3-5ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-silk-skin-comfort-lips-sl06-3-5ml-hb-l6201-6/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-mascara-de-sobrancelha-brow-thick-6g-cor-medium/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-mascara-de-sobrancelha-brow-thick-hbf2800-6g-cor-medium/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-mascara-de-sobrancelha-brow-thick-6g-cor-dark/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-mascara-de-sobrancelha-brow-thick-hbf2800-6g-cor-dark/:f"
+    },
+    {
+      "source": "/fotos/oleo-de-umectacao-tratamento-intensivo-linha-vegana-vou-de-oliva-griffus-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-de-umectacao-tratamento-intensivo-linha-vegana-vou-de-oliva-griffus-100ml-gf0267/:f"
+    },
+    {
+      "source": "/fotos/profuse-puriance-sabonete-barra-facial-peles-oleosas-ou-acneica-80g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/profuse-puriance-sabonete-barra-facial-peles-oleosas-ou-acneica-80g-7896658027246/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-trio-de-sombras-para-sobrancelhas-1-1g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-hb9354-trio-de-sombras-para-sobrancelhas-1-1g/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-flashlight-lip-gloss/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-flashlight-lip-gloss-hb-8234-2/:f"
+    },
+    {
+      "source": "/fotos/lip-gloss-firework-ruby-rose/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-gloss-firework-hb82346-ruby-rose/:f"
+    },
+    {
+      "source": "/fotos/alicate-para-cuticulas-proart-aco-inox-com-espatula-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/alicate-para-cuticulas-proart-aco-inox-com-espatula-rosa-acp01bb/:f"
+    },
+    {
+      "source": "/fotos/alicate-para-cuticulas-proart-aco-inox-com-espatula-roxo/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/alicate-para-cuticulas-proart-aco-inox-com-espatula-roxo-acp02bb/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lip-oil-gimme-bling-liquor-popstar/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lip-oil-gimme-bling-liquor-popstar-hbl6507-1/:f"
+    },
+    {
+      "source": "/fotos/lapis-labial-ruby-rose-popstar-iconic-red-carpet/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lapis-labial-ruby-rose-popstar-iconic-red-carpet-hb-l6700-3/:f"
+    },
+    {
+      "source": "/fotos/batom-blush-e-sombra-3x1-bruna-tavares-bt-plush-mocha-6g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-blush-e-sombra-3x1-bruna-tavares-bt-plush-mocha-6g-bps06b/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-pure-porcelain-p70-po-compacto/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-pure-porcelain-p70-po-compacto-hbm4017/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-blow-glow-theory-lo30-yourself/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-blow-glow-theory-lo30-yourself-hb-l6513-3/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-soul-mind/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-soul-mind-hb-l6209-6/:f"
+    },
+    {
+      "source": "/fotos/corretivo-liquido-melu-by-ruby-rose-cobertura-leve-chocolate-5/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/corretivo-liquido-melu-by-ruby-rose-cobertura-leve-chocolate-5-hb-8104/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl09/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl09-hb-l6001-9/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-blow-shine-like-gloss-sb30-serious-shine/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-blow-shine-like-gloss-sb30-serious-shine-hb-l6408-3/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl05/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl05-hb-l6001-5/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl13/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl13-hb-l6001-13/:f"
+    },
+    {
+      "source": "/fotos/batom-satin-ruby-rose-lip-luxe-ll70/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-satin-ruby-rose-lip-luxe-ll70-hb-l6000-7/:f"
+    },
+    {
+      "source": "/fotos/batom-satin-ruby-rose-lip-luxe-ll60/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-satin-ruby-rose-lip-luxe-ll60-hb-l6000-6/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl11/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl11-hb-l6001-11/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-popstar-party-time-one-more-time/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-popstar-party-time-one-more-time-hb-l6406-6/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-agua-micelar-120mls/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-hb304-agua-micelar-120mls/:f"
+    },
+    {
+      "source": "/fotos/batom-lipstick-ruby-rose-obsidian-cream-satin-ocs06/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-lipstick-ruby-rose-obsidian-cream-satin-ocs06-hb-7000-6/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-blow-glow-theory-lo20-intuition/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-blow-glow-theory-lo20-intuition-hb-l6513-2/:f"
+    },
+    {
+      "source": "/fotos/sabonete-facial-mousse-feels-mood-ruby-rose/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-facial-mousse-feels-mood-hb-322-ruby-rose/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-glaze-lips-sprinkles/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-glaze-lips-sprinkles-hb-l6539-4/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-blow-shine-like-gloss-sb60-loud-shine/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-blow-shine-like-gloss-sb60-loud-shine-hb-l6408-6/:f"
+    },
+    {
+      "source": "/fotos/batom-satin-ruby-rose-lip-luxe-ll50/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-satin-ruby-rose-lip-luxe-ll50-hb-l6000-5/:f"
+    },
+    {
+      "source": "/fotos/kiss-ny-mascara-facial-de-carvao/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-ny-mascara-facial-de-carvao-kfms01sbr/:f"
+    },
+    {
+      "source": "/fotos/corretivo-liquido-ruby-rose-flawless-collection-bege-5-4ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/corretivo-liquido-ruby-rose-flawless-collection-bege-5-hb-8080-4ml/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-glaze-lips-frosting/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-glaze-lips-frosting-hb-l6539-6/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-mood-colour-lips-modern/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-mood-colour-lips-modern-hb-7201-5/:f"
+    },
+    {
+      "source": "/fotos/kiss-ny-mascara-facial-de-pepino/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kiss-ny-mascara-facial-de-pepino-kfms04sbr/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-popstar-party-time-oops/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-popstar-party-time-oops-hb-l6406-1/:f"
+    },
+    {
+      "source": "/fotos/lip-fix-ruby-kisses-glossy-tint-alta-fixacao-sweet-brown/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-fix-ruby-kisses-glossy-tint-alta-fixacao-sweet-brown-lgt04bb/:f"
+    },
+    {
+      "source": "/fotos/nivea-protetor-solar-labial-nivea-sun-protect-fps30-4-8g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nivea-protetor-solar-labial-nivea-sun-protect-fps30-4-8g-7890704851335/:f"
+    },
+    {
+      "source": "/fotos/caneta-delineadora-ruby-rose-game-on-mermaid/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/caneta-delineadora-ruby-rose-game-on-mermaid-hb-2201-7/:f"
+    },
+    {
+      "source": "/fotos/esponja-de-banho-proart-soft-duo-off-white/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esponja-de-banho-proart-soft-duo-off-white-edb06bb/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl06/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl06-hb-l6001-6/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lip-oil-fresh-lips-hbl6526-2/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lip-oil-fresh-lips-hbl6526-2/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lip-oil-fresh-lips-hbl6526-4/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lip-oil-fresh-lips-hbl6526-4/:f"
+    },
+    {
+      "source": "/fotos/glossy-balm-ruby-rose-wonder-iris-burgundy-brown-com-chaveiro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/glossy-balm-ruby-rose-wonder-iris-burgundy-brown-com-chaveiro-hb-l6413-3/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lip-oil-fresh-lips-hbl6526-7/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lip-oil-fresh-lips-hbl6526-7/:f"
+    },
+    {
+      "source": "/fotos/batom-blush-e-sombra-bruna-tavares-bt-plush-3x1-cookie/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-blush-e-sombra-bruna-tavares-bt-plush-3x1-cookie-bps05b/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-soul-spirit/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-soul-spirit-hb-l6209-1/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-glaze-lips-jam/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-glaze-lips-jam-hb-l6539-2/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-popstar-girls-culture-angel/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-popstar-girls-culture-angel-hb-l6204-1/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-paleta-de-sombras-basic-fall-8g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-paleta-de-sombras-basic-fall-hbf527-46-8g/:f"
+    },
+    {
+      "source": "/fotos/lip-balm-ruby-rose-cherry-lips-cl20/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-balm-ruby-rose-cherry-lips-cl20-hb-l6503-2/:f"
+    },
+    {
+      "source": "/fotos/batom-ultra-slick-ruby-rose-mood-mysterious/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ultra-slick-ruby-rose-mood-mysterious-hb-7001-5/:f"
+    },
+    {
+      "source": "/fotos/gloss-tint-ruby-rose-popstar-glam-girl-problem/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-tint-ruby-rose-popstar-glam-girl-problem-hb-l6603-2/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl16/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl16-hb-l6001-16/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-ruby-rose-wonder-flora-rise-flower/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-ruby-rose-wonder-flora-rise-flower-hb-l6525-2/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-wonder-lumen-bright/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-wonder-lumen-bright-hb-l6414-6/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-blow-classic-thing-bl60-classic-cinema-hb-l6205-6/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-blow-classic-thing-bl60-classic-cinema-hb-l6205-6/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-popstar-girls-culture-doll/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-popstar-girls-culture-doll-hb-l6204-3/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-popstar-girls-culture-juicy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-popstar-girls-culture-juicy-hb-l6204-5/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-wild-furious/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-wild-furious-hb-l6208-4/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-wonder-wild-fierce/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-wonder-wild-fierce-hb-l6208-1/:f"
+    },
+    {
+      "source": "/fotos/batom-ruby-rose-charm-lips-cl14/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-ruby-rose-charm-lips-cl14-hb-l6001-14/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-ruby-rose-blow-the-glossier-one-gb60-annalise/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-blow-the-glossier-one-gb60-annalise-hb-l6407-6/:f"
+    },
+    {
+      "source": "/fotos/caneta-delineadora-ruby-rose-game-on-hunter/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/caneta-delineadora-ruby-rose-game-on-hunter-hb-2201-6/:f"
+    },
+    {
+      "source": "/fotos/po-compacto-rubyrose-blow-pb20-baked-filter/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-compacto-rubyrose-blow-pb20-baked-filter-hbm408-2/:f"
+    },
+    {
+      "source": "/fotos/caneta-delineadora-ruby-rose-game-on-wizard/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/caneta-delineadora-ruby-rose-game-on-wizard-hb-2201-1/:f"
+    },
+    {
+      "source": "/fotos/caneta-delineadora-ruby-rose-game-on-fighter/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/caneta-delineadora-ruby-rose-game-on-fighter-hb-2201-4/:f"
+    },
+    {
+      "source": "/fotos/caneta-delineadora-ruby-rose-game-on-speedster/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/caneta-delineadora-ruby-rose-game-on-speedster-hb-2201-2/:f"
+    },
+    {
+      "source": "/fotos/lapis-colorido-em-gel-para-olhos-ruby-rose-game-on-load/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lapis-colorido-em-gel-para-olhos-ruby-rose-game-on-load-hb-2400-3/:f"
+    },
+    {
+      "source": "/fotos/batom-liquido-ruby-rose-silk-skin-comfort-lips-sl08/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-liquido-ruby-rose-silk-skin-comfort-lips-sl08-hb-l6201-8/:f"
+    },
+    {
+      "source": "/fotos/locao-hidratante-corporal-kiss-new-york-seduction-gold-180ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-hidratante-corporal-kiss-new-york-seduction-gold-lcb06b-180ml/:f"
+    },
+    {
+      "source": "/fotos/primer-facial-ruby-rose-soft-skin/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/primer-facial-ruby-rose-soft-skin-hbm1700/:f"
+    },
+    {
       "source": "/fotos/sabonete-vegetal-em-barra-ameixa-e-praline-instance-eudora-caixa-com-4-unidades-de-80g/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-vegetal-em-barra-ameixa-e-praline-instance-eudora-caixa-com-4-unid-de-80g-ref-588/:f"
     },
