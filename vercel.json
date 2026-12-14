@@ -1,6 +1,86 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/magic-color-gloss-matizador-3d-100ml-efeito-perola/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/magic-color-gloss-matizador-3d-100mls-efeito-perola/:f"
+    },
+    {
+      "source": "/fotos/senscience-purify-shampoo-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/senscience-purify-shampoo-1lt/:f"
+    },
+    {
+      "source": "/fotos/sebastian-professional-penetraitt-condicionador-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sebastian-professional-penetraitt-condicionador-1lt/:f"
+    },
+    {
+      "source": "/fotos/dailus-esmalte-gkay-to-ryca-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/dailus-esmalte-gkay-to-ryca-8mls/:f"
+    },
+    {
+      "source": "/fotos/shampoo-umectante-oleo-de-coco-bio-extratus-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-umectante-oleo-de-coco-bio-extratus-1lt/:f"
+    },
+    {
+      "source": "/fotos/dailus-esmalte-licor-de-cereja-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/dailus-esmalte-licor-de-cereja-8mls/:f"
+    },
+    {
+      "source": "/fotos/ykas-botanic-mascara-1kg/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ykas-botanic-mascara-1kilo/:f"
+    },
+    {
+      "source": "/fotos/dailus-esmalte-queridinhos-petit-four-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/dailus-esmalte-queridinhos-petit-four-8mls/:f"
+    },
+    {
+      "source": "/fotos/charming-fix-spray-extra-forte-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/charming-fix-spray-extra-forte-150mls/:f"
+    },
+    {
+      "source": "/fotos/truss-ultra-hydration-plus-condicionador-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/truss-ultra-hydration-plus-condicionador-300mls/:f"
+    },
+    {
+      "source": "/fotos/karina-shampoo-a-seco-revitalizante-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/karina-shampoo-a-seco-revitalisante-150mls/:f"
+    },
+    {
+      "source": "/fotos/bonequinha-japonesa-kit-anti-residuos-2x1-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bonequinha-japonesa-kit-anti-residuos-2x1-300mls/:f"
+    },
+    {
+      "source": "/fotos/trim-modelador-de-cabelo-for-men-65g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/trim-modelador-de-cabelo-for-men-65grs/:f"
+    },
+    {
+      "source": "/fotos/brilia-nails-desidratador-10ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/brilia-nails-desidratador-10mls/:f"
+    },
+    {
+      "source": "/fotos/magic-color-gloss-matizador-3d-100ml-platinum-branco/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/magic-color-gloss-matizador-3d-100mls-platinum-branco/:f"
+    },
+    {
+      "source": "/fotos/kerasys-propolis-energy-shine-mascara-condicionante-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kerasys-propolis-energy-shine-mascara-condicionante-1lt/:f"
+    },
+    {
+      "source": "/fotos/impala-verniz-extra-brilho-linha-profissional-60ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/impala-verniz-extra-brilho-linha-profissional-60mls/:f"
+    },
+    {
+      "source": "/fotos/dailus-esmalte-faca-sua-sorte-olho-grego-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/dailus-esmalte-faca-sua-sorte-olho-grego-8mls/:f"
+    },
+    {
+      "source": "/fotos/dermachem-sabonete-hidratante-rosa-mosqueta-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/dermachem-sabonete-hidratante-rosa-mosqueta-100mls-6183/:f"
+    },
+    {
+      "source": "/fotos/dailus-esmalte-finalizacao-poupa-meu-tempo-ultra-secante-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/dailus-esmalte-finalizacao-poupa-meu-tempo-ultra-secante-8mls/:f"
+    },
+    {
       "source": "/fotos/sebastian-professional-potion-9-necessaire-off-white-laranja/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sebastian-professional-potion-9-necessarie-off-white-laranja/:f"
     },
@@ -1637,7 +1717,7 @@
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-blush-e-iluminador-melu-new-rules-dreams-rr-1002-3/:f"
     },
     {
-      "source": "/fotos/ruby-rose-gel-incolor-cilios-sob-gameon-3-8mls/:f",
+      "source": "/fotos/ruby-rose-gel-incolor-cilios-sob-gameon-3-8ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-hb509-gel-incolor-cilios-sob-gameon-3-8mls/:f"
     },
     {
@@ -1749,7 +1829,7 @@
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-ruby-rose-popstar-party-time-one-more-time-hb-l6406-6/:f"
     },
     {
-      "source": "/fotos/ruby-rose-agua-micelar-120mls/:f",
+      "source": "/fotos/ruby-rose-agua-micelar-120ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-hb304-agua-micelar-120mls/:f"
     },
     {
