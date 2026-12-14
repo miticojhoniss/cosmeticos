@@ -1,6 +1,86 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/escova-pro-art-metalica-rosa-38mm/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-pro-art-metalica-rosa-38mm-epm06b/:f"
+    },
+    {
+      "source": "/fotos/escova-pro-art-metalica-rosa-25mm/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-pro-art-metalica-rosa-25mm-epm05b/:f"
+    },
+    {
+      "source": "/fotos/escova-pro-art-desembaracante-rosa-e-laranja/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-pro-art-desembaracante-rosa-e-laranja-ed02b/:f"
+    },
+    {
+      "source": "/fotos/escova-pro-art-metalica-rosa-15mm/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-pro-art-metalica-rosa-15mm-epm04b/:f"
+    },
+    {
+      "source": "/fotos/escova-pro-art-ceramic-expert-pro-lavanda-28mm/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-pro-art-ceramic-expert-pro-lavanda-28mm-ecp08b/:f"
+    },
+    {
+      "source": "/fotos/elastico-de-cetim-pro-art-premium-preto-c-3-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/elastico-de-cetim-pro-art-premium-preto-c-3-unidades-xc03b/:f"
+    },
+    {
+      "source": "/fotos/deva-curl-delight-kit-shampoo-condicionador-leave-in/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/deva-curl-deligth-kit-shampoo-condicionador-leave-in/:f"
+    },
+    {
+      "source": "/fotos/color-wow-dream-coat-extra-strength-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/color-wow-dream-coat-extra-strenght-200ml/:f"
+    },
+    {
+      "source": "/fotos/cleansing-oil-oleo-de-limpeza-facial-ricca/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cleasing-oil-oleo-de-limpeza-facial-ricca/:f"
+    },
+    {
+      "source": "/fotos/lanza-strength-silk-serum-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lanza-strenght-silk-serum-100ml/:f"
+    },
+    {
+      "source": "/fotos/demaquilante-ricca-cleansing-balm-30g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/demaquilante-ricca-cleasing-balm-30g/:f"
+    },
+    {
+      "source": "/fotos/demaquilante-ricca-cleansing-oil-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/demaquilante-ricca-cleasing-oil-120ml/:f"
+    },
+    {
+      "source": "/fotos/kit-ricca-sabonete-mousse-whip-120g-demaquilante-cleansing-balm-limpeza-30g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-ricca-sabonete-mouse-whip-120g-demaquilante-cleasing-balm-limpeza-30g/:f"
+    },
+    {
+      "source": "/fotos/oleo-para-limpar-a-pele-vizzela-cleansing-oil-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-para-limpar-a-pele-vizzela-cleasing-oil-100ml/:f"
+    },
+    {
+      "source": "/fotos/labotrat-dermoskin-removedor-de-maquiagem-cleansing-oil-110ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/labotrat-dermoskin-removedor-de-maquiagem-cleasing-oil-110ml/:f"
+    },
+    {
+      "source": "/fotos/kerasys-kit-shampoo-scalp-cleansing-180ml-mascara-keramide-damage-clinic-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kerasys-kit-shampoo-scalp-cleasing-180ml-mascara-keramide-damage-clinic-200ml/:f"
+    },
+    {
+      "source": "/fotos/kerasys-kit-shampoo-scalp-cleansing-180ml-mascara-silk-moisture-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kerasys-kit-shampoo-scalp-cleasing-180ml-mascara-silk-moisture-300ml/:f"
+    },
+    {
+      "source": "/fotos/escova-pro-art-desembaracante-preta-e-cinza/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-pro-art-desembaracante-preta-e-cinza-ed03b/:f"
+    },
+    {
+      "source": "/fotos/escova-pro-art-ceramic-expert-pro-lavanda-19mm/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-pro-art-ceramic-expert-pro-lavanda-19mm-ecp07b/:f"
+    },
+    {
+      "source": "/fotos/kerasys-kit-shampoo-scalp-cleansing-180ml-mascara-deep-repair-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kerasys-kit-shampoo-scalp-cleasing-180ml-mascara-deep-repair-300ml/:f"
+    },
+    {
       "source": "/fotos/ruby-rose-fixador-de-maquiagem/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-fixador-de-maquiagem-hb312/:f"
     },
@@ -13,7 +93,7 @@
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-gel-para-sobrancelha-brow-boss-by-natalia-beauty-hbe2505-4ml/:f"
     },
     {
-      "source": "/fotos/ruby-rose-cleasing-oil-make-melt-by-natalia-beauty-130ml/:f",
+      "source": "/fotos/ruby-rose-cleansing-oil-make-melt-by-natalia-beauty-130ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-cleasing-oil-make-melt-by-natalia-beauty-hbs3000-130ml/:f"
     },
     {
