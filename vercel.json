@@ -1,6 +1,18 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/sebastian-professional-potion-9-necessaire-off-white-laranja/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sebastian-professional-potion-9-necessarie-off-white-laranja/:f"
+    },
+    {
+      "source": "/fotos/oceane-edition-mini-iluminador-contorno-necessaire-kit-presenteavel/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oceane-edition-mini-iluminador-contorno-necessarie-kit-presenteavel/:f"
+    },
+    {
+      "source": "/fotos/mini-necessaire-oceane-daily-makeup-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mini-necessarie-oceane-daily-makeup-rosa/:f"
+    },
+    {
       "source": "/fotos/escova-pro-art-metalica-rosa-38mm/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-pro-art-metalica-rosa-38mm-epm06b/:f"
     },
