@@ -1,6 +1,106 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/oleo-de-massagem-facial-koasis-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-de-massagem-facial-koais-30ml/:f"
+    },
+    {
+      "source": "/fotos/profuse-nutrel-b5-creme-multirreparador-calmante-20g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/profuse-nutrel-b5-creme-multireparador-calmante-20g/:f"
+    },
+    {
+      "source": "/fotos/principia-cm01-creme-calmante-multirreparador-40g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/principia-cm01-creme-calmante-multireparador-40g/:f"
+    },
+    {
+      "source": "/fotos/spray-modelador-l-oreal-professionnel-tecni-art-pli-190ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/spray-modelador-l-oreal-professionel-tecni-art-pli-190ml/:f"
+    },
+    {
+      "source": "/fotos/profuse-nutrel-multirreparador-labial-lip-repair-7-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/profuse-nutrel-multireparador-labial-lip-repair-7-5g/:f"
+    },
+    {
+      "source": "/fotos/condicionador-amend-millenar-oleos-marroquinos-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/condicionador-amend-milenar-oil-marroquinos-300ml/:f"
+    },
+    {
+      "source": "/fotos/tonico-capilar-3x1-tricofort-2-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tonico-capilar-3x1-triconfort-2-unidades-2/:f"
+    },
+    {
+      "source": "/fotos/po-solto-skinpowder-medium-bruna-tavares-15g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-solto-skinpower-medium-bruna-tavares-15g/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-bruna-tavares-bridgerton-drama-4-2ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-bruva-tavares-bridgerton-drama-4-2ml/:f"
+    },
+    {
+      "source": "/fotos/mascara-juba-500g-butter-oil-antiporosidade-widi-care/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-juba-500-gramas-butter-oil-antiporosidade/:f"
+    },
+    {
+      "source": "/fotos/ykas-bbtox-capilar-pro-repair-mascara-3-x-1kg/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ykas-bbtox-capilar-pro-repair-mascara-3-x-1-kilo/:f"
+    },
+    {
+      "source": "/fotos/kit-l-oreal-professionnel-vitamino-color-absolut-repair-oil-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-l-oreal-professionel-vitamino-color-absolut-repair-oil-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-l-oreal-professionnel-vitamino-color-absolut-repair-oil-p-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-l-oreal-professionel-vitamino-color-absolut-repair-oil-p-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-bruna-tavares-bridgerton-love-4-2ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-bruva-tavares-bridgerton-love-4-2ml/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-bruna-tavares-bridgerton-diamond-4-2ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-bruva-tavares-bridgerton-diamond-4-2ml/:f"
+    },
+    {
+      "source": "/fotos/kit-muriel-baby-menino-shampoo-condicionador-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-muriel-baby-meninio-shampoo-condicionador-100ml/:f"
+    },
+    {
+      "source": "/fotos/kit-condicionador-200ml-e-leave-in-150ml-l-oreal-professionnel/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-condicionador-200ml-e-leave-in-150ml-l-oreal-professionel/:f"
+    },
+    {
+      "source": "/fotos/protetor-solar-facial-antioleosidade-fps70-neostrata-minesol-oil-control-medio-escuro-40g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/protetor-solar-facial-antioliosidade-fps70-neostrata-minesol-oil-control-medio-escuro-40g/:f"
+    },
+    {
+      "source": "/fotos/po-descolorante-yama-amonia-free-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-descolorante-ammonia-free-50g/:f"
+    },
+    {
+      "source": "/fotos/pant-condicionador-antiqueda-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pant-condicioandor-antiqueda-150ml/:f"
+    },
+    {
+      "source": "/fotos/senscience-silk-moisture-shampoo-280ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sensciense-silk-moisture-shampoo-280ml/:f"
+    },
+    {
+      "source": "/fotos/hidratante-corporal-neutrogena-norwegian-intensivo-sem-fragrancia-400ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-corporal-neutrogena-norwegian-intensivo-sem-fragancia-400ml/:f"
+    },
+    {
+      "source": "/fotos/protetor-solar-facial-antioleosidade-fps-70-bioderma-photoderm-40g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/protetor-solar-facial-antioliosidade-fps-70-bioderma-photoderm-40g/:f"
+    },
+    {
+      "source": "/fotos/widi-care-juba-mascara-reconstrutora-500g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/widi-care-juba-mascara-reconstrutura-500g/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-brilho-labial-chocolatudo-shine-colors-abelha-rainha-3g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-brilho-labial-chocolatetudo-shine-colors-abelha-rainha-3g/:f"
+    },
+    {
       "source": "/fotos/magic-color-gloss-matizador-3d-100ml-efeito-perola/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/magic-color-gloss-matizador-3d-100mls-efeito-perola/:f"
     },
@@ -1057,7 +1157,7 @@
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/unhas-posticas-kiss-new-york-gel-fantasy-bailarina-longo-c-28un-fs14b/:f"
     },
     {
-      "source": "/fotos/actine-protetor-solar-30fps-antioliosidade-12h-40g/:f",
+      "source": "/fotos/actine-protetor-solar-30fps-antioleosidade-12h-darrow-40g/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/actine-protetor-solar-30fps-antioliosidade-12h-40g-3282770388619/:f"
     },
     {
