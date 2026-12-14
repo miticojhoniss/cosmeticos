@@ -1,6 +1,1798 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/tonico-facial-calmante-tirtir-matcha-pdrn-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tonico-facial-calmente-tirtir-matcha-pdrn/:f"
+    },
+    {
+      "source": "/fotos/creme-nutritivo-vichy-neovadiol-menopausa-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/neovadiol-creme-nutritivo-redensificador-menoupausa-50g/:f"
+    },
+    {
+      "source": "/fotos/kit-lola-cosmetics-rapunzel-cronograma-capilar-com-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-rapunzel-lola-cronograma-do-crescimento-c-3/:f"
+    },
+    {
+      "source": "/fotos/protetor-solar-facial-anthelios-ultra-cover-fps-60-cor-3-0-30-g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/protetor-solar-facial-la-roche-posay-anthelios-ultra-cover-fps-60-cor-3-0-cobertura-e-protecao-30g/:f"
+    },
+    {
+      "source": "/fotos/hidratante-facial-narsskin-light-reflecting-moisturizer-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-facial-narsskin-light-refecting-moisturizer/:f"
+    },
+    {
+      "source": "/fotos/loreal-professionnel-resveratrol-condicionador-vitamino-color-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/l-oreal-profissionnel-resveratrol-condicionador-vitamino-color-200ml/:f"
+    },
+    {
+      "source": "/fotos/kit-clareador-wella-professionals-blondor-camomila-com-po-descolorante-locao-ativadora-tigela-espatula/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-clareador-de-cabelos-blondor-camomila-e-manzanilla-com-1-sache-de-po-descolorante-1-frasco-de-locao-ativadora-1-tigela-plastica-1-espatula/:f"
+    },
+    {
+      "source": "/fotos/lenco-demaquilante-umedecido-sem-alcool-20-un-neutrogena/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lenco-demaquilante-umidecido-sem-alcool-20-un-neutrogena/:f"
+    },
+    {
+      "source": "/fotos/blush-em-bastao-clinique-chubby-stick-6g-very-violet/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/blush-em-batsao-clinique-chubby-stick-6g-very-violet/:f"
+    },
+    {
+      "source": "/fotos/kit-principia-protetor-solar-ps-01-fps-60-40ml-gel-de-limpeza-gl-02-200g-serum-nc-10-30ml-gel-hidratante-gh-01-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-facial-principia-skincare-protetor-solar-ps-01-fps-60-40ml-gel-de-limpeza-suave-gl-02-200g-serum-anti-idade-nc-10-30ml-gel-hidratante-gh-01-50g/:f"
+    },
+    {
+      "source": "/fotos/kit-principia-gel-de-limpeza-gl-02-350ml-serum-mix-02-30ml-creme-hidratante-ch-01-50g-protetor-solar-ps-01-fps-60-40ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-facial-principia-skincare-gel-de-limpeza-suave-gl-02-350ml-serum-anti-idade-mix-02-30ml-creme-hidratante-ch-01-50g-protetor-solar-ps-01-fps-60-40ml/:f"
+    },
+    {
+      "source": "/fotos/sombra-duo-em-bastao-larissa-manoela-metallic-copper/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sombra-duo-em-bastao-larissa-manoela-mettalic-cooper/:f"
+    },
+    {
+      "source": "/fotos/liftactiv-serum-h-a-epidermic-filler/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/serum-rejuvenescedor-vichy-liftactiv-h-a-epidermic-filler-30ml/:f"
+    },
+    {
+      "source": "/fotos/spray-de-fixacao-extra-forte-wella-eimi-absolute-set-spray-final-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/spray-de-fixacao-extra-forte-wella-eimi-absolute-set-spay-final/:f"
+    },
+    {
+      "source": "/fotos/love-kit-franciny-ehlke-love-chilli-lip-love-love-liner/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/love-kit-franciny-elkhe-love-chilli-lip-love-love-liner/:f"
+    },
+    {
+      "source": "/fotos/serum-para-sobrancelhas-e-cilios-labotrat-alonga-15g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ativador-crescimento-alonga-sobrancelhas-cilios-labotrat-15g/:f"
+    },
+    {
+      "source": "/fotos/tonico-capilar-tricofort-3x1-com-2-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tonico-capilar-3x1-triconfort-2-unidades/:f"
+    },
+    {
+      "source": "/fotos/kit-principia-gel-de-limpeza-gl-02-500ml-serum-mix-02-30ml-creme-hidratante-ch-01-50g-protetor-solar-ps-01-fps-60-40ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-facial-principia-skincare-gel-de-limpeza-suave-gl-02-500ml-serum-anti-idade-mix-02-30ml-creme-hidratante-ch-01-50g-protetor-solar-ps-01-fps-60-40ml/:f"
+    },
+    {
+      "source": "/fotos/kit-bozzano-masculino-gel-fixador-espuma-de-barbear-pele-sensivel-desodorante-aerosol-extreme-sport-72h/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-bozzano-masculino-gel-fixador-condicionante-acao-prolongada-espuma-de-barbear-pele-sensivel-desodorante-antitranspirante-aerosol-extreme-sport-72h/:f"
+    },
+    {
+      "source": "/fotos/kit-principia-gel-de-limpeza-gl-02-200ml-serum-mix-02-30ml-creme-hidratante-ch-01-50g-protetor-solar-ps-01-fps-60-40ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-facial-principia-skincare-gel-de-limpeza-suave-gl-02-200ml-serum-anti-idade-mix-02-30ml-creme-hidratante-ch-01-50g-protetor-solar-ps-01-fps-60-40ml/:f"
+    },
+    {
+      "source": "/fotos/cetrilan-creme-para-prevenir-assaduras-theraskin-120g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cetrilan-creme-para-previnir-assaduras-theraskin-120g/:f"
+    },
+    {
+      "source": "/fotos/kit-elseve-oleo-extraordinario-leave-in-reparacao-total-5-loreal-paris-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-elseve-oleo-extraordinario-leave-in-l-oreal-paris-elseve-reparacao-total-5-cicatri-renov-100ml/:f"
+    },
+    {
+      "source": "/fotos/base-fortalecedora-unhas-de-gata-abelha-rainha-9ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/base-de-crescimento-unhas-de-gata-ar-tratamento-abelha-rainha-9ml/:f"
+    },
+    {
+      "source": "/fotos/condicionador-vichy-dercos-antiqueda-energy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/condicionador-antiqueda-e-fortalecedor-vichy-dercos-energy-200ml/:f"
+    },
+    {
+      "source": "/fotos/condicionador-redken-acidic-bonding-concentrate-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/condicionador-redken-acidc-bonding-concentrate/:f"
+    },
+    {
+      "source": "/fotos/oleo-de-banho-hidratante-bioderma-atoderm-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-de-banho-hidratante-bioderma-atoderm-1-litro/:f"
+    },
+    {
+      "source": "/fotos/loreal-professionnel-resveratrol-shampoo-vitamino-color-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/l-oreal-profissionnel-resveratrol-shampoo-vitamino-color-300ml/:f"
+    },
+    {
+      "source": "/fotos/serum-antirrugas-eucerin-hy-fi-elasticity-3d-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/serum-antirugas-eucerin-hy-fi-elasticity-3d-30ml/:f"
+    },
+    {
+      "source": "/fotos/creme-hidratante-lancome-hydra-zen-gel-15ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-hidratante-lancome-hydra-zen-gell/:f"
+    },
+    {
+      "source": "/fotos/kit-elseve-cronograma-capilar-cremes-de-tratamento-oleo-extraordinario-nutricao-hidra-hialuronico-reparacao-total-5-loreal-paris/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-l-oreal-paris-elseve-cronograma-capilar-creme-de-tratamento-oleo-extraordinario-nutricao-intensa-preenchedor-hidra-hialuronico-reparacao-total-5/:f"
+    },
+    {
+      "source": "/fotos/gloss-volumizador-labial-fran-by-franciny-ehlke-lip-chilli-1-unidade/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-para-aumentos-dos-labios-fran-by-franciny-ehlke-lip-chilli-1-unidade/:f"
+    },
+    {
+      "source": "/fotos/mini-contorno-bastao-oceane-edition-contour-stick-6g-light/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mini-contorno-bastao-oceane-edition-countor-stick-6g-light/:f"
+    },
+    {
+      "source": "/fotos/po-descolorante-yama-platinado-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-descolorante-yama-platinado-50g-especial/:f"
+    },
+    {
+      "source": "/fotos/creme-facial-demaquilante-oceane-cleansing-balm-100g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-facial-demaquilante-oceane-cleasing-balm-100g/:f"
+    },
+    {
+      "source": "/fotos/fortalecedor-para-cilios-mavala-double-cils-incolor-10ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fortalecedor-e-acelerador-do-crescimento-dos-cilios-mavala-double-cils-incolor-10-ml/:f"
+    },
+    {
+      "source": "/fotos/cicatricure-regene-plast-balsamo-hidratante-rosto-e-corpo-30g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cicatricure-regene-plast-balsamo-hidrante-rosto-e-corpo-30g/:f"
+    },
+    {
+      "source": "/fotos/creme-de-pentear-3-em-1-loreal-paris-elseve-cachos-longos-dos-sonhos-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-milagroso-3-em-1-cabelo-cacheado-l-oreal-paris-elseve-cachos-longos-dos-sonhos-definicao-e-hidratacao-multifuncional-500ml/:f"
+    },
+    {
+      "source": "/fotos/base-fortalecedora-para-unhas-dailus-nao-me-lasco-mais-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/base-de-crescimento-dailus-nao-me-lasco-mais-8ml/:f"
+    },
+    {
+      "source": "/fotos/corretivo-liquido-clinique-even-better-6ml-cn-40-cream-chamois/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/corretivo-liquido-clinique-even-better-6ml-cn-40-cream-chamoils/:f"
+    },
+    {
+      "source": "/fotos/mascara-de-tratamento-elseve-collagen-lifter-efeito-teia-resgate-de-massa-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-de-tratamento-efeito-teia-resgate-de-massa-elseve-collagen-lifter-mascara-com-efeito-teia-de-colageno-300g/:f"
+    },
+    {
+      "source": "/fotos/base-para-unhas-colorama-nutribase-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esmalte-colorama-nutribase-pro-crescimento-8ml/:f"
+    },
+    {
+      "source": "/fotos/creme-hidratante-corporal-curel-peles-secas-e-sensiveis-90g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-hidratante-coporal-curel-peles-secas-e-sensiveis-90g/:f"
+    },
+    {
+      "source": "/fotos/leave-in-loreal-professionnel-serie-expert-blow-dry-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/leave-in-l-oreal-professional-serie-expert-blow-dry/:f"
+    },
+    {
+      "source": "/fotos/fortalecedor-de-unha-ultranail-base-forte-profuse-7ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fortalecedor-de-unha-untralnail-base-forte-profuse-7ml/:f"
+    },
+    {
+      "source": "/fotos/po-descolorante-yama-perolado-20g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-descolorante-yama-perolado-20g-especial/:f"
+    },
+    {
+      "source": "/fotos/hidratante-facial-marina-smith-biotica-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-facial-marina-simth-biotica/:f"
+    },
+    {
+      "source": "/fotos/shampoo-vichy-dercos-solution-queratorregulador-200g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-vichy-dercos-psolution-queratorregulador-200g/:f"
+    },
+    {
+      "source": "/fotos/kit-dove-bond-intense-repair-shampoo-peptideo-complex-condicionador-mascara-de-tratamento-oleo-serum-bifasico-finalizador/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-dove-bond-intense-repair-shampoo-petideo-complex-condicionador-mascara-de-tratamento-oleo-serum-bifasico-finalizador/:f"
+    },
+    {
+      "source": "/fotos/kit-principia-protetor-solar-ps-01-fps-60-40ml-gel-de-limpeza-gl-02-500g-serum-nc-10-30ml-gel-hidratante-gh-01-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-facial-principia-skincare-protetor-solar-ps-01-fps-60-40ml-gel-de-limpeza-suave-gl-02-500g-serum-anti-idade-nc-10-30ml-gel-hidratante-gh-01-50g/:f"
+    },
+    {
+      "source": "/fotos/condicionador-reparador-widi-care-bond-define-repair-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/condicionador-reparador-wide-care-bond-define-repair-300ml/:f"
+    },
+    {
+      "source": "/fotos/tintura-imedia-excellence-6-0-louro-escuro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tintura-imedia-exellence-6-0-louro-escuro/:f"
+    },
+    {
+      "source": "/fotos/kit-granado-terrapeutics-castanha-sabonete-em-barra-sabonete-liquido-hidratante-corporal-manteiga-corporal-lata-decorativa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-granado-terrapeutics-castanha-sabonte-em-barra-sabonete-liquido-hidratante-corporal-ma/:f"
+    },
+    {
+      "source": "/fotos/tintura-imedia-excellence-4-0-castanho-natural/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tintura-imedia-exellence-4-0-castanho-natural/:f"
+    },
+    {
+      "source": "/fotos/creme-de-limpeza-capilar-vichy-sensi-scalp-dercos-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-de-limpeza-capitar-vichy-sensi-scalp-dercos-300ml/:f"
+    },
+    {
+      "source": "/fotos/mascara-de-tratamento-elseve-collagen-lifter-loreal-paris-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-de-tratamento-elseve-collagen-lifter-300g-creme-de-tratamento-elseve-collagen-lift/:f"
+    },
+    {
+      "source": "/fotos/kit-refil-loreal-professionnel-shampoo-pro-longer-mascara-absolut-repair-proteina-e-omega-9/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-refil-l-oreal-professional-shampoo-pro-longer-mascara-absolut-repair-proteina-e-omega/:f"
+    },
+    {
+      "source": "/fotos/mascara-de-tratamento-widi-care-bond-define-repair-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-de-tratamento-wide-care-bond-define-repair-300g/:f"
+    },
+    {
+      "source": "/fotos/contorno-em-bastao-vizzela-stick-cream-contour-7g-01/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/contorno-em-bastao-vizella-stick-cream-contour-7g-01/:f"
+    },
+    {
+      "source": "/fotos/loreal-professionnel-resveratrol-vitamino-color-kit-shampoo-refil/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/loreal-profissionnel-resveratrol-vitamino-color-kit-shampoo-refil/:f"
+    },
+    {
+      "source": "/fotos/shampoo-loreal-paris-elseve-oleo-extraordinario-400ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-l-oreal-paris-elseve-oleo-extraodinario-400ml/:f"
+    },
+    {
+      "source": "/fotos/shampoo-fortalecedor-widi-care-bond-gloss-repair-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-fortalecedor-wide-care-bond-gloss-repair-300ml/:f"
+    },
+    {
+      "source": "/fotos/mascara-liquida-lamelar-widi-care-bond-gloss-repair-200-ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-liquida-lamelar-wide-care-bond-gloss-repair-200-ml/:f"
+    },
+    {
+      "source": "/fotos/shampoo-honey-melty-moist-repair-440ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-honey-melty-moist-repar-440ml/:f"
+    },
+    {
+      "source": "/fotos/mascara-widi-care-phytomanga-butter-oil-ultranutritiva-500g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-phytomanga-500-gramas-butter-oil-ultranutritva/:f"
+    },
+    {
+      "source": "/fotos/tintura-imedia-excellence-8-1-louro-sueco/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tintura-imedia-exellence-8-1-louro-sueco/:f"
+    },
+    {
+      "source": "/fotos/real-techniques-kit-artist-essentials/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/real-techniques-kit-artist-essencials/:f"
+    },
+    {
+      "source": "/fotos/tintura-imedia-excellence-7-louro-natural/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tintura-imedia-exellence-7-louro-natural/:f"
+    },
+    {
+      "source": "/fotos/cera-de-barba-keune-1922-beard-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cera-de-barba-keune-1922-bearb-100ml/:f"
+    },
+    {
+      "source": "/fotos/tsubaki-premium-ex-repair-shampoo-450ml-condicionador-450ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tsubaki-premium-ex-repair-shampoo-450ml-condicioandor-450ml/:f"
+    },
+    {
+      "source": "/fotos/haskell-murumuru-polpa-em-creme-150g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/haskell-mururmuru-polpa-em-creme-150g/:f"
+    },
+    {
+      "source": "/fotos/mascara-capilar-karseell-colageno-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-capilar-karssell-colageno-500ml/:f"
+    },
+    {
+      "source": "/fotos/refil-shampoo-absolut-repair-500ml-loreal-professionnel/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-shampoo-absolut-repair-500ml-l-oreal-profissionnel/:f"
+    },
+    {
+      "source": "/fotos/tintura-imedia-excellence-5-1-castanho-claro-acinzentado/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tintura-imedia-exellence-5-1-castanho-claro-acinzentado/:f"
+    },
+    {
+      "source": "/fotos/kit-2-unidades-cimed-super-desodorante-fragrancia-citrus-250ml-fr/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-2-unidades-cimed-super-desodorante-fragancia-citrus-250ml-kit-2-unidades-super-desodor/:f"
+    },
+    {
+      "source": "/fotos/mantecorp-skincare-epidrat-corpo-intensivo-450g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mantercorp-skincare-epidrat-corpo-intensivo-450g/:f"
+    },
+    {
+      "source": "/fotos/creme-de-maos-kiss-new-york-pessego/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-de-maos-kiss-new-work-pessego/:f"
+    },
+    {
+      "source": "/fotos/mascara-yellow-professional-color-mask-35-warm-brown-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-yellow-professional-color-mask-35-warm-browm-200-ml/:f"
+    },
+    {
+      "source": "/fotos/oleo-puro-infantil-johnsons-baby-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-puro-infantil-jonnsons-baby-200ml/:f"
+    },
+    {
+      "source": "/fotos/honey-milky-precious-ex-repair-shampoo-passo-01-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ehoney-milky-precious-ex-repair-shampoo-passo-01-shampoo-500ml/:f"
+    },
+    {
+      "source": "/fotos/kit-completo-brae-com-10-ampolas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-completo-brae-transforme-seus-cabelos-com-10-ampolas-poderosas/:f"
+    },
+    {
+      "source": "/fotos/protetor-solar-facial-umbrella-perfect-skin-fps50-tom-escuro-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/prototer-solar-facial-umbrella-perfect-skin-fps50-tom-escuro-50g/:f"
+    },
+    {
+      "source": "/fotos/kit-refil-loreal-professionnel-shampoo-vitamino-color-mascara-absolut-repair-proteina-e-omega-9/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-refil-loreal-profissional-shampoo-vitamino-color-mascara-absolut-repair-proteina-e-ome/:f"
+    },
+    {
+      "source": "/fotos/antiatrito-em-spray-pink-cheeks-redless-coat-35ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/antiatrito-em-spray-pink-cheecks-redless-coat-35ml/:f"
+    },
+    {
+      "source": "/fotos/kit-loreal-professionnel-refil-shampoo-vitamino-color-mascara-pro-longer-mascara-absolut-repair/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-loreal-professional-refil-shampoo-vitamino-color-mascara-pro-longer-mascara-absolut-re/:f"
+    },
+    {
+      "source": "/fotos/duo-2x-gel-e-creme-crespos-2-em-1-dhonna-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-2x-gel-e-creme-crespos-2-em-1-300ml-dhonna-hidratacao-e-controle-do-frizz/:f"
+    },
+    {
+      "source": "/fotos/serum-reconstrutor-widi-care-bond-gloss-repair-60ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/serum-reconstrutor-wide-care-bond-gloss-repair-60ml/:f"
+    },
+    {
+      "source": "/fotos/haskell-murumuru-manteiga-hidratante-500g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/haskell-mururmuru-manteiga-hidratante-500g/:f"
+    },
+    {
+      "source": "/fotos/kit-aneethun-care-system-shampoo-revitalizante-mascara/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-aneethun-care-system-shampoo-revitalizante-mascara-limpeza-equilibrada-tratamento-revi/:f"
+    },
+    {
+      "source": "/fotos/lowell-liso-shampoo-hidratante-240ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lowell-liso-magico-shampoo-hidratante-240ml/:f"
+    },
+    {
+      "source": "/fotos/bio-extratus-reconstrutor-capilar-uso-indispensavel-be-use-saches-argan/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bio-extratus-reconstrutor-capiar-uso-indispensavel-be-use-saches-argan/:f"
+    },
+    {
+      "source": "/fotos/esfoliante-corporal-sabonete-mousse-hidramais-frutas-tropicais-350g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esfoliante-corporal-sabonete-mousse-hidramais-frutas-tropicas-350g/:f"
+    },
+    {
+      "source": "/fotos/loreal-absolut-repair-tratamento-condicionante-refil-200g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/loreal-absolut-repair-tratamento-condicionate-refil-200g/:f"
+    },
+    {
+      "source": "/fotos/adesivo-para-remocao-de-cravos-biore-pore-cleansing-strips-mens-branco-10un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/adesivo-para-remocao-de-cravos-biore-pore-cleansing-stips-mens-branco-10un/:f"
+    },
+    {
+      "source": "/fotos/lapis-jumbo-nyx-professional-makeup-cor-milk-branco-604/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lapis-jumbo-nyx-profissional-cor-milk-branco-604/:f"
+    },
+    {
+      "source": "/fotos/sombra-liquida-vizzela-velvet-fix-caramel/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sombra-liquida-vizzlela-velvet-fix-caramel/:f"
+    },
+    {
+      "source": "/fotos/creme-ultra-hidratante-para-os-pes-lisa-pe-120g-biosoft/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-ultra-hidratante-lisa-pe-diabetic-120-g-biosoft/:f"
+    },
+    {
+      "source": "/fotos/joico-k-pak-repair-damage-condicionador-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/joico-k-pak-repair-demage-condicionador-1l/:f"
+    },
+    {
+      "source": "/fotos/n-p-p-e-sh-rd-shining-conditioner-condicionador-reconstrutor-210ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/n-p-p-e-sh-rd-shinning-conditioner-condicionador-reconstrutor-210ml/:f"
+    },
+    {
+      "source": "/fotos/adesivo-para-remocao-de-cravos-biore-pore-cleansing-strips-mens-preto-10un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/adesivo-para-remocao-de-cravos-biore-pore-cleansing-stips-mens-preto-10un/:f"
+    },
+    {
+      "source": "/fotos/kit-mousse-de-limpeza-facial-rosa-mosqueta-colageno-150ml-face-beautiful/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-mousse-de-limpeza-facial-rosa-mosqueta-colageno-150ml-face-beautiful-skincare-antioxid/:f"
+    },
+    {
+      "source": "/fotos/evallos-professional-progressiva-vegana-sem-choro-sem-pausa-1000ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/evallos-profissional-progressiva-vegana-sem-choro-sem-pausa-1000ml/:f"
+    },
+    {
+      "source": "/fotos/mascara-tsubaki-premium-ex-repair-180g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-tsubaki-premiun-ex-repair-180g/:f"
+    },
+    {
+      "source": "/fotos/base-impala-forca-extrema-com-biotina-metionina-e-silicio-7-5ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/base-impala-forca-extrema-com-biotina-metionina-e-silico-7-5ml/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-essentials-quartzo-shine-shampoo-condicionador-e-acai-oil-10ml-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-essentials-quartzo-shine-shampoo-condicionador-e-acao-oil-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/creme-de-pentear-soul-power-curly-styling-800g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/o-creme-pent-soul-power-curly-syling-800g/:f"
+    },
+    {
+      "source": "/fotos/sabonete-em-gel-corporal-mixderme-abelha-rainha-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-em-gel-para-pele-do-diabetico-corporal-mixderme-abelha-rainha-200ml/:f"
+    },
+    {
+      "source": "/fotos/senscience-kit-true-hue-duo-home-care-e-inner-restore-intensif-moisturizing-mask-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/senscience-kit-true-hue-duo-home-care-e-inner-restore-intensif-moiturizing-mask-150ml/:f"
+    },
+    {
+      "source": "/fotos/creamy-skincare-anti-aging-retinal-serum-facial-30g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creamy-skincare-anti-aging-retinal-serum-facil-30g/:f"
+    },
+    {
+      "source": "/fotos/widi-care-shampoo-phyto-manga-nutritivo-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/widi-care-shampoo-phyto-mamga-nutritivo-500ml/:f"
+    },
+    {
+      "source": "/fotos/tintura-imedia-excellence-6-7-chocolate-puro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tintura-imedia-exellence-6-7-chocolate-puro/:f"
+    },
+    {
+      "source": "/fotos/tintura-imedia-excellence-6-1-louro-escuro-acinzentado/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tintura-imedia-exellence-6-1-louro-escuro-acinzentado/:f"
+    },
+    {
+      "source": "/fotos/senscience-true-hue-violet-duo-home-care-e-inner-restore-intensif-moisturizing-mask-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/senscience-true-hue-violet-duo-home-care-e-inner-restore-intensif-moisturinzing-mask-50ml/:f"
+    },
+    {
+      "source": "/fotos/gel-de-limpeza-antioleosidade-loreal-paris-revitalift-hialuronico-80g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gel-de-limpeza-antioleosidade-l-oreal-paris-revitalift-hiauronico-80g/:f"
+    },
+    {
+      "source": "/fotos/mascara-nutritiva-lowell-protect-care-240g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-nutritiva-lowell-protet-care-in-240g/:f"
+    },
+    {
+      "source": "/fotos/tintura-imedia-excellence-7-1-louro-acinzentado/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tintura-imedia-exellence-7-1-louro-acinzentado/:f"
+    },
+    {
+      "source": "/fotos/giovanna-baby-giby-shampoo-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/giovanny-baby-giby-shampoo-200ml/:f"
+    },
+    {
+      "source": "/fotos/kit-k-pro-profissional-deep-reconstrutor-ph-balancer-prime-mask-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-k-pro-profissional-deep-recostrutor-ph-balancer-prime-mask-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/revlon-volumizing-blackest-black-noir-intense-901-mascara-de-cilios-9ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/revlon-volumazing-blackest-black-noir-intense-901-mascara-de-cilios-9ml/:f"
+    },
+    {
+      "source": "/fotos/serum-facial-principia-nc-10-niacinamida-10-zinco-1-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/serum-facial-principia-nc-10-niacinamida-10-zinco-1-30ml-nota/:f"
+    },
+    {
+      "source": "/fotos/eos-stick-lip-balm-smooth-birthday-cake-labios/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eos-stick-lip-balm-smoth-birthday-cake-labios/:f"
+    },
+    {
+      "source": "/fotos/po-facial-fix-hd-powder-vizzela-a-prova-dagua-15g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-facil-fix-hd-powder-vizzela-a-prova-d-agua-15g/:f"
+    },
+    {
+      "source": "/fotos/mascara-facial-rejuvenescedora-missha-time-revolution-night-repair-30g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-facial-rejuvenecedora-missha-time-revolution-night-repair-30g/:f"
+    },
+    {
+      "source": "/fotos/cosrx-low-ph-good-morning-gel-cleanser-150ml-gel-limpeza-facial/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cosrx-low-ph-good-morning-gel-clanser-150ml-gel-limpeza-facial/:f"
+    },
+    {
+      "source": "/fotos/condicionador-para-cacheados-ondulados-e-crespas-morango-do-amor-intense-griffus-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/condicionador-para-cachados-ondulados-e-crespas-morango-do-amor-intense-griffus-500ml/:f"
+    },
+    {
+      "source": "/fotos/creme-para-pentear-a-juba-do-leao-despenteado-phytoervas-pequenos-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-para-penter-a-juba-do-leao-despenteado-phytoervas-pequenos-120ml/:f"
+    },
+    {
+      "source": "/fotos/eucerin-dermo-pure-oil-control-kit-serum-efeito-triplo-gel-de-limpeza/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/eucerin-dermo-pure-oil-control-kit-serum-efeito-trilho-gel-de-limpeza/:f"
+    },
+    {
+      "source": "/fotos/kit-sebastian-gel-fixador-liquid-steel-mousse-sebastian-volupt-oleo-wella/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-sebatian-gel-fixador-liquid-steel-mousse-sebastian-volupt-oleo-wella/:f"
+    },
+    {
+      "source": "/fotos/creme-facial-antirrugas-serum-korres-black-pine-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-facial-antirugas-serum-korres-black-pine-30ml/:f"
+    },
+    {
+      "source": "/fotos/lowell-professional-pro-performance-condicionador-2-5l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lowell-professionel-pro-performance-condicionador-2-5l/:f"
+    },
+    {
+      "source": "/fotos/mascara-de-hidratacao-shrp-hidratei-para-cabelos-ressecados/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-de-hidratacao-shrp-hidratei-para-cabelos-ressescados/:f"
+    },
+    {
+      "source": "/fotos/protetor-solar-heliocare-max-defense-nude-light-fps50-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/protetor-solar-heliocar-max-defense-nude-ligth-fps50-50g/:f"
+    },
+    {
+      "source": "/fotos/kit-2-reparadores-glamour-65ml-cadiveu-professional/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-2-reparadores-glamour-65ml-cadiveu-profissional/:f"
+    },
+    {
+      "source": "/fotos/duo-oleo-de-rosa-mosqueta-e-sabonete-facial-lovely-colageno-150ml-face-beautiful/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-oleo-de-rosa-mosqueta-e-sabonete-facial-lovely-colageno-150ml-face-beautiful-firmeza-h/:f"
+    },
+    {
+      "source": "/fotos/refil-shampoo-vitamino-color-500ml-loreal-professionnel/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-shampoo-vitamino-color-500ml-l-oreal-profissionnel/:f"
+    },
+    {
+      "source": "/fotos/trio-cachos-creme-de-pentear-shampoo-e-condicionador-dhonna/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/trio-cachos-creme-de-pentear-shampoo-e-condicionador-dhonna-trio-ideal-para-cachos-definid/:f"
+    },
+    {
+      "source": "/fotos/kit-capilar-cacheados-shampoo-e-condicionador-bio-instinto/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-capilar-cacheamos-shampoo-e-condicionador-bio-instinto/:f"
+    },
+    {
+      "source": "/fotos/kit-puro-encanto-shampoo-250ml-condicionador-250ml-hair-splash-120ml-prohall-professional/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-puro-encanto-shampoo-250ml-condicionador-250ml-hair-splash-120ml-hidratacao-e-maciez-p/:f"
+    },
+    {
+      "source": "/fotos/kit-aura-radiante-shampoo-condicionador-250ml-prohall-professional/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-aura-radiante-shampoo-condicionador-250ml-encorpamento-e-maciez-prohall-professional/:f"
+    },
+    {
+      "source": "/fotos/duo-oleo-de-rosa-mosqueta-e-sabonete-facial-lovely-vitamina-c-150ml-face-beautiful/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-oleo-de-rosa-mosqueta-e-sabonete-facial-lovely-vitamina-c-150ml-face-beautiful-pele-ma/:f"
+    },
+    {
+      "source": "/fotos/protetor-solar-facial-hawaiian-tropic-silk-hydration-air-soft-fps-30-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/protetor-solar-facial-hawaiian-tropic-silk-hidration-air-soft-fps-30-50ml/:f"
+    },
+    {
+      "source": "/fotos/creme-para-olhos-antirrugas-serum-korres-black-pine-15ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-para-olhos-antirugas-serum-korres-black-pine-15ml/:f"
+    },
+    {
+      "source": "/fotos/tsubaki-premium-ex-repair-shampoo-450ml-condicionador-450ml-oleo-capilar-camellia-60ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tsubaki-premium-ex-repair-shampoo-450ml-condicioandor-450ml-oleo-capilar-camellia-60ml/:f"
+    },
+    {
+      "source": "/fotos/mousse-fixador-trivitt-professional/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mousse-fixador-trivitt-professional-volume-fixacao-e-toque-suave-nos-cabelos/:f"
+    },
+    {
+      "source": "/fotos/creme-de-silicone-cachos-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-de-silicone-cachos-100ml-definicao-brilho-e-controle-de-frizz-para-cabelos-cacheados/:f"
+    },
+    {
+      "source": "/fotos/enxaguante-bucal-listerine-anticaries-alcool-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/enxaguante-bucal-listerine-anticaries-alccol-500ml/:f"
+    },
+    {
+      "source": "/fotos/sur-professional-total-nutrition-leave-in-creme-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sur-profissional-total-nutrition-leave-in-creme-250ml/:f"
+    },
+    {
+      "source": "/fotos/locao-hidratante-hipoalergenica-pampers-girassol-400ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-hidratante-hipoalergenica-pampers-girrasol-400ml/:f"
+    },
+    {
+      "source": "/fotos/normaderm-vichy-gel-de-limpeza-profunda-150g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/normarderm-vichy-gel-de-limpeza-profunda-150g/:f"
+    },
+    {
+      "source": "/fotos/realinhamento-termico-b-t-x-oleo-de-argan-arginina-natutrat-skafe-950g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/realinhamento-termico-b-t-x-oleo-de-argan-arginina-ntutrat-skafe-950g/:f"
+    },
+    {
+      "source": "/fotos/kit-neutrox-nutre-oleos-shampoo-300ml-e-condicionador-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-neutrox-nutre-oleos-shampoo-300ml-e-condiconador-200ml/:f"
+    },
+    {
+      "source": "/fotos/shampoo-para-cacheados-ondulados-e-crespas-morango-do-amor-intense-griffus-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-para-cachados-ondulados-e-crespas-morango-do-amor-intense-griffus-500ml/:f"
+    },
+    {
+      "source": "/fotos/australian-gold-soothing-aloe-gel-pos-sol-corporal-125g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/australian-gold-shoothing-aloe-gel-pos-sol-corporal-125g/:f"
+    },
+    {
+      "source": "/fotos/agua-oxigenada-yellow-peroxide-90ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/agua-oxigenada-yellow-peroxide-90ml-geral/:f"
+    },
+    {
+      "source": "/fotos/geleia-seladora-widi-care-juba-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/widi-care-modelando-a-juba-geleia-seladora-300g/:f"
+    },
+    {
+      "source": "/fotos/agua-oxigenada-yellow-peroxide-1-litro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/agua-oxigenada-yellow-peroxide-1-litro-geral/:f"
+    },
+    {
+      "source": "/fotos/oleo-de-umectacao-de-ricino-fortalecimento-intenso-2a-a-4c-vegano-amo-cachos-griffus-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-de-umectacao-de-ricinio-fortalecimento-intenso-2a-a-4c-vegano-amo-cachos-griffus-100m/:f"
+    },
+    {
+      "source": "/fotos/mascara-capilar-defrizante-aneethun-no-frizz-system-1000ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-capilar-defrizante-aneethun-no-frizz-system-tratamento-intensivo-anti-frizz-1000ml/:f"
+    },
+    {
+      "source": "/fotos/loreal-absolut-repair-protein-quinoa-condicionador-750ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/l-oreal-absolut-repair-pretein-quinoa-condicionador-750ml/:f"
+    },
+    {
+      "source": "/fotos/kit-senscience-purify-shampoo-antirresiduo-litro-e-inner-restore-moisturizing-g-2-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-senscience-purify-shampoo-antirresiduo-litro-e-iinner-restore-moisturizing-g-2-produto/:f"
+    },
+    {
+      "source": "/fotos/serum-facial-acido-hialuronico-antirrugas-super-hidratante-hipoalergenico-hyaluronic-filler-preenchedor-1-3/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/serum-facial-acido-hiluronico-antirrugas-super-hidratante-hipoalergenico-hyaluronic-filler/:f"
+    },
+    {
+      "source": "/fotos/kit-joico-k-pak-reconstrutor-deep-clarifying-shampoo-mascara-2-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-joico-k-pak-reconstrutor-deep-clarifying-sampoo-mascara-2-produtos/:f"
+    },
+    {
+      "source": "/fotos/aneethun-blond-system-shampoo-matizante-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/aneethun-blond-system-shampoo-matizante-300ml-neutraliza-amarelado-e-realca-o-loiro/:f"
+    },
+    {
+      "source": "/fotos/lapis-jumbo-nyx-professional-makeup-cor-black-601/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lapis-jumbo-nyx-profissional-cor-black-601/:f"
+    },
+    {
+      "source": "/fotos/lattafa-ameerat-al-arab-desodorante-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lattaffa-ameerat-al-arab-desodorante-200ml/:f"
+    },
+    {
+      "source": "/fotos/cadiveu-professional-glamour-essentials-serum-capilar-65ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cadiveu-profissional-glamour-essentials-serum-capilar-65ml/:f"
+    },
+    {
+      "source": "/fotos/k-pro-ritual-de-caviar-kit-shampoo-reconstrutor-condicionador/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/k-pro-ritual-de-caviar-kit-shampoo-resconstrutor-condicionador/:f"
+    },
+    {
+      "source": "/fotos/violeta-cup-disco-menstrual-kit-caneca-disco-duo/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/violeta-cup-disco-mentrual-kit-caneca-disco-duo/:f"
+    },
+    {
+      "source": "/fotos/creme-de-silicone-com-queratina-hc-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-de-silicone-com-queratina-100ml-hc-finalizador-anti-frizz-e-fortalecedor/:f"
+    },
+    {
+      "source": "/fotos/perfume-capilar-sensacion-shed-professional-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/perfume-capilar-sensacion-30ml-brilho-intenso-e-maciez-deslumbrante-shed-professional/:f"
+    },
+    {
+      "source": "/fotos/sabonete-infantil-pom-pom-hidratante-70g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-infantil-pom-pom-locao-hidratante-70g-sabonete-pom-pom-infantil-hidratante-80g/:f"
+    },
+    {
+      "source": "/fotos/condicionador-aura-radiante-prohall-professional-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/condicionador-aura-radiante-250ml-encorpamento-e-maciez-prohall-professional/:f"
+    },
+    {
+      "source": "/fotos/corretivo-maybelline-instant-age-rewind-eraser-130-medium/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/corrector-maybelline-instant-age-rew-eraser-130-medium/:f"
+    },
+    {
+      "source": "/fotos/kit-victorias-secret-rush-hidratante-236ml-body-splash-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-victoria-s-secret-rush-hidratante-236ml-body-splesh-250ml/:f"
+    },
+    {
+      "source": "/fotos/corretivo-maybelline-instant-age-rewind-eraser-122-sand/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/correct-maybeline-instatn-age-rew-eraser-122-sand/:f"
+    },
+    {
+      "source": "/fotos/leave-in-uniq-one-mental-wellness-hair-treatment-revlon-professional-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/revlon-professional-uniq-one-mental-azul-wellness-hair-treatment-150ml/:f"
+    },
+    {
+      "source": "/fotos/desodorante-monange-aero-anti-esporte-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-monange-aero-antti-esporte-150ml/:f"
+    },
+    {
+      "source": "/fotos/mousse-cachos-infinity-dhonna-170ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mousse-cachos-infinity-170ml-definicao-volume-e-leveza-para-os-cachos-dhonna/:f"
+    },
+    {
+      "source": "/fotos/brae-revival-kit-tratamento-profissional-3-produtos-2-valvulas-pump/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/brae-revival-kit-tratamento-profissional-3-produtos-2-vavulas-pump/:f"
+    },
+    {
+      "source": "/fotos/corretivo-maybelline-instant-eraser-144-caramel/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/current-maybelline-instant-eraser-144-caram/:f"
+    },
+    {
+      "source": "/fotos/colonia-masculina-playboy-play-it-wild-150ml-desodorante/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/col-masculino-playboy-play-it-wild-150-ml-desodorante/:f"
+    },
+    {
+      "source": "/fotos/colonia-masculina-playboy-endless-night-150ml-desodorante/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/col-masculino-playboy-endless-night-150-ml-desodorante/:f"
+    },
+    {
+      "source": "/fotos/creme-avon-renew-radiance-hidratante-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-avon-renew-radience-hidratante-50g/:f"
+    },
+    {
+      "source": "/fotos/kit-powerdent-viagem-com-escova-dental-fio-dental-pasta-de-dente-solucao-bucal-60ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-porwedent-viagem-com-escova-dental-fio-dental-pasta-de-dente-solucao-bucal-60ml/:f"
+    },
+    {
+      "source": "/fotos/gelatina-vegana-guava-jelly-abela-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gelatina-vegana-guava-jelly-300g-abela-cachos-definidos-com-movimento-natural/:f"
+    },
+    {
+      "source": "/fotos/glatten-detox-therapy-shampoo-energizante-aminoacidos-reparadores-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/glatten-detox-therapy-shampoo-energizante-aminoacidos-raparadores-1l/:f"
+    },
+    {
+      "source": "/fotos/cetaphil-kit-2x-creme-hidratante-locao-hidratante/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cetaphil-kit-2x-creme-hidrantante-locao-hidratante/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-class-sensitive-ultramacia-bitufo/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-class-sensitiive-ultramacia-bitufo/:f"
+    },
+    {
+      "source": "/fotos/hidratante-sweet-pea-ultra-shea-226ml-bath-body-works/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-sweet-pea-ultra-chea-226ml-bath-body-works/:f"
+    },
+    {
+      "source": "/fotos/shampoo-aura-radiante-prohall-professional-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-aura-radiante-250ml-encorpamento-e-maciez-prohall-professional/:f"
+    },
+    {
+      "source": "/fotos/locao-hidratante-florence-aromas-e-flores-field-of-flowers-250ml-cuidado-com-a-pele/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-hidratante-florence-aromas-e-flores-fild-of-flowers-250ml-cuidado-com-a-pele/:f"
+    },
+    {
+      "source": "/fotos/bruna-tavares-skin-d30-base-liquida-40ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bruna-tavavres-skin-d30-base-liquida-40ml/:f"
+    },
+    {
+      "source": "/fotos/solucao-bucal-flock-baby-bubu-melancia-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/solucao-bocal-flock-baby-bubu-melancia-250ml/:f"
+    },
+    {
+      "source": "/fotos/garnier-antimarcas-vitamina-c-kit-2x-gel-de-limpeza-facial-2x-serum-facial-antimarcas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/garnier-antimarcas-vitamica-c-kit-2x-gel-de-limpeza-facial-2x-serum-facial-antimarcas/:f"
+    },
+    {
+      "source": "/fotos/vizzela-po-facial-satin-powder-9g-cor-01/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/vizzela-po-facial-santin-powder-9g-cor-01/:f"
+    },
+    {
+      "source": "/fotos/shampoo-dove-bond-intense-repair-peptideo-complex-350ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-dove-bond-intense-repair-petideo-complex-350ml/:f"
+    },
+    {
+      "source": "/fotos/fluido-reparador-nick-vick-7-beneficios-alta-performance-25ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fluido-reparador-nick-vick-7-beneficios-alta-perfomance-25ml/:f"
+    },
+    {
+      "source": "/fotos/finalizador-final-step-abela-cosmetics-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/finalizador-final-step-300g-abela-cosmetics-hidratacao-profunda-reducao-do-frizz-e-toque-s/:f"
+    },
+    {
+      "source": "/fotos/revlon-colorstay-mascara-de-sobrancelha-medium-brown-303/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/revlon-colorstay-mascara-de-sobrancelha-medium-bown-303/:f"
+    },
+    {
+      "source": "/fotos/top-beauty-kit-2-bases-bombatina-explosao-de-queratina/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/top-beauty-2-base-bombatina-explosao-de-queratina-crescimento-e-forca-em-um-so-kit/:f"
+    },
+    {
+      "source": "/fotos/brae-divine-shampoo-1-litro-valvula-pump/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/brae-divine-shampoo-1-litro-vavula-pump/:f"
+    },
+    {
+      "source": "/fotos/kit-arvensis-professional-cachos-naturais-mascara-crespos-500g-geleia-alta-fixacao-250ml-day-after-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-arvensis-professional-cachos-naturais-mascara-crespos-500g-geleia-atlta-fixacao-250ml/:f"
+    },
+    {
+      "source": "/fotos/serum-facial-niina-secrets-multiprotetor-fps-50-12-em-1-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/serum-facial-niina-serets-multiprotetor-fps-50-12-em-1-30ml/:f"
+    },
+    {
+      "source": "/fotos/hidratante-gilded-vanilla-victorias-secret/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-gilded-vanila-victorias-secret/:f"
+    },
+    {
+      "source": "/fotos/contorno-nina-make-up-stick-face-contour-light-cor-1/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/contorno-nina-make-up-stick-face-contour-ligth-cor-1/:f"
+    },
+    {
+      "source": "/fotos/mascara-capilar-dia-a-dia-verbena-e-capim-limao-phytoervas-220g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-capilar-dia-a-dia-verbana-e-capim-limao-phytoervas-220g/:f"
+    },
+    {
+      "source": "/fotos/fixador-infinity-hair-10-em-1-definicao-infinita-dhonna-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fixador-infinity-hair-10-em-1-definicao-infinita-200ml-dhonna-super-definicao-antiporosida/:f"
+    },
+    {
+      "source": "/fotos/body-splash-giovanna-baby-candy-260ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/body-splah-giovanna-baby-candy-260ml/:f"
+    },
+    {
+      "source": "/fotos/nectavita-haskell-jaborandi-35ml-antiqueda/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nectavita-hskell-jaborandi-35ml-antiqueda/:f"
+    },
+    {
+      "source": "/fotos/top-beauty-kit-6-bases-de-unha-nylon-fortificador-xo-quebra/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/top-beauty-6-bases-de-una-nylong-fortificador-de-unhas-kit-xo-quebra-diga-adeus-as-unhas-f/:f"
+    },
+    {
+      "source": "/fotos/kit-bauny-blushes-liquido-soft-cream-3-x-1-dreamy-magic-sunny/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-bauny-blushs-liquido-soft-cream-3-x-1-dreamy-magic-sunny/:f"
+    },
+    {
+      "source": "/fotos/kit-ruby-rose-esponja-de-maquiagem-fluffy-puff-esponja-midnight/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-ruby-rose-esponja-de-maquiagem-fluffy-puff-esponja-midnigt/:f"
+    },
+    {
+      "source": "/fotos/kit-vizzela-blindagem-gotas-fix-real-fix-fixador-maquiagem/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-vizzela-brindagem-gotas-fix-real-fix-fixador-maquiagem/:f"
+    },
+    {
+      "source": "/fotos/kit-truss-basic-shampoo-1l-condicionador-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-truss-basiic-shampoo-1l-condicionador-1l/:f"
+    },
+    {
+      "source": "/fotos/kit-2-blends-de-oleos-kids-soninho-profundo-e-alivio-nasal-em-roll-on-10ml-cada/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-2-blends-de-oleos-kids-soninho-profundo-e-alivio-nadal-em-roll-on-10-ml-cada-formula-e/:f"
+    },
+    {
+      "source": "/fotos/kit-k-pro-petit-shampoo-240ml-leave-in-cachinhos-200g-pomada-90g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-k-pro-petit-shampoo-240ml-leave-in-cachinhos-200g-pomoda-90g/:f"
+    },
+    {
+      "source": "/fotos/kit-brae-divine-trio-shampoo-250ml-condicionador-250ml-plume-sensation-60ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-brae-divine-trio-shampoo-250ml-condicionador-250ml-plume-senstation-60ml/:f"
+    },
+    {
+      "source": "/fotos/aneethun-color-system-finalizador-250g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/aneethun-color-system-finalizador-250g-protecao-da-cor-e-anti-frizz/:f"
+    },
+    {
+      "source": "/fotos/solucao-bucal-periotrat-sem-alcool-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/solucao-bucal-priotrat-sem-alcool-250ml/:f"
+    },
+    {
+      "source": "/fotos/tintura-imedia-excellence-5-3-castanho-claro-dourado/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tintura-imedia-exellence-5-3-castanho-claro-dourado/:f"
+    },
+    {
+      "source": "/fotos/tintura-imedia-excellence-10-0-louro-clarissimo/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tintura-imedia-exellence-10-0-louro-clarissimo/:f"
+    },
+    {
+      "source": "/fotos/kit-brae-revival-shampoo-250ml-condicionador-250ml-mascara-200g-oleo-gorgeous-shine-60ml-ampola-divine-13ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-brae-revival-shampoo-250ml-condicionador-250ml-mascara-200g-oleo-gorgeuos-shine-60ml-a/:f"
+    },
+    {
+      "source": "/fotos/bio-extratus-kids-finalizador-150g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bio-extratus-kids-finalizados-150g/:f"
+    },
+    {
+      "source": "/fotos/gloss-finalizador-glizz-shed-professional-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-finalizador-glizz-120ml-brilho-espelhado-maciez-e-protecao-anti-umidade-e-uv-shed-pr/:f"
+    },
+    {
+      "source": "/fotos/kit-aneethun-no-frizz-shampoo-mascara-finalizador/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-aneethun-no-frizz-shampoo-mascara-finalizador-controle-do-frizz-e-alinhamento-profissi/:f"
+    },
+    {
+      "source": "/fotos/kit-avlon-uberliss-step-one-pre-liss-shampoo-950ml-step-two-fiber-restructure-950ml-frizz-elixir-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-avlon-uberliis-step-one-pre-liss-shampoo-950ml-step-two-fiber-restructure-950ml-frizz/:f"
+    },
+    {
+      "source": "/fotos/kit-avlon-uberliss-frizz-elixir-120ml-haircovery-mask-450g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-avlon-uberliis-frizz-elixir-120ml-haircovery-mask-450g/:f"
+    },
+    {
+      "source": "/fotos/kit-avlon-uberliss-step-one-pre-liss-shampoo-950ml-step-two-fiber-restructure-950ml-haircovery-mask-450g-frizz-elixir-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-avlon-uberliis-step-one-pre-liss-shampoo-950ml-step-two-fiber-restructure-950ml-hairco/:f"
+    },
+    {
+      "source": "/fotos/bruna-tavares-bt-plush-2x1-ruby-batom-e-blush-liquido-6g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bruna-tavares-bt-plush-2x1-ryby-batom-e-blush-liquido-6g/:f"
+    },
+    {
+      "source": "/fotos/duo-creme-de-pentear-4abc-e-gel-de-definicao-afro-dhonna-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-creme-de-pentear-4abc-e-gel-de-definicao-afro-1l-dhonna-cachos-definidos-hidratados-e/:f"
+    },
+    {
+      "source": "/fotos/kit-capilar-cacheados-com-oleo-de-coco-e-pantenol/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-capilar-cacheamos-com-oleo-de-coco-e-pantenol/:f"
+    },
+    {
+      "source": "/fotos/bioderma-cicabio-baume-limpeza-ultra-reparadora-calmante-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bioderma-cicabio-baume-limpeza-ultra-reparadora-calmanete-200ml/:f"
+    },
+    {
+      "source": "/fotos/aneethun-care-system-shampoo-revitalizante/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/aneethun-care-system-shampoo-revitalizante-limpeza-equilibrada-vitalidade-e-para-o-cabelo/:f"
+    },
+    {
+      "source": "/fotos/kit-corporal-com-serum-clareador-hidratante-sabonete-feminino-copaiba-e-barbatimao/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-corporal-com-serum-clareador-hidratante-sabonete-feminio-copaiba-e-barbatimao/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-repair-solution-mascara-proteina-e-fluido-reparador-leave-in-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-repair-solution-mascara-ptroteina-e-fluido-reparador-leave-in-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/agua-oxigenada-alfaparf-oxido-1-litro/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/agua-oxigenada-alfaparf-oxido-1-litro-geral/:f"
+    },
+    {
+      "source": "/fotos/iluminador-compacto-mari-maria-makeup-divine-glow-glitter-mm-1600-1/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/iluminador-compacto-mari-maria-makeup-divine-glow-glister-mm-1600-1/:f"
+    },
+    {
+      "source": "/fotos/shampoo-johnsons-baby-original-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-jonsons-baby-original-200ml/:f"
+    },
+    {
+      "source": "/fotos/coloracao-alfaparf-evolution-of-the-color-60g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/coloracao-alfaparf-evolution-of-the-color-60g-geral/:f"
+    },
+    {
+      "source": "/fotos/kit-skin1004-madagascar-centella-espuma-de-limpeza-125ml-creme-facial-75ml-e-ampola-multifuncional-55ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-skin1004-madagascar-centella-espuma-de-limpeza-125ml-creme-facial-75ml-e-ampoula-multi/:f"
+    },
+    {
+      "source": "/fotos/coloracao-yellow-60g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/coloracao-yellow-60g-geral/:f"
+    },
+    {
+      "source": "/fotos/widi-care-juba-kit-shampoo-1l-e-mascara-reconstrutora-500g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/widi-care-juba-kit-shampoo-1l-e-mascara-reconstrutura-500g/:f"
+    },
+    {
+      "source": "/fotos/kit-wella-professionals-color-motion-salon-oil-reflections-light-trio-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-wella-professionals-color-motion-salon-oil-reflections-ligth-trio-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/oleo-de-corpo-hidramais-cereja-e-avela-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-de-corpo-hidramias-cereja-e-avela-120ml/:f"
+    },
+    {
+      "source": "/fotos/coloracao-evolution-alfaparf-9ni-louro-clarissimo-intenso/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/coloracao-eviolution-alfaparf-9ni-louro-clarissimo-intenso/:f"
+    },
+    {
+      "source": "/fotos/iluminador-em-po-compacto-catharine-hill-saturno/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/iluminador-em-po-compacto-catherine-hiil-saturno/:f"
+    },
+    {
+      "source": "/fotos/antitranspirante-aerossol-dove-men-care-invisible-dry-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/antintranspirante-aerossol-dove-men-care-invisible-dry-250ml/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-pes-com-meias-de-silicone-e-creme-hidratante/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-presente-pes-c-meias-silicone-e-creme-hidratante-maes/:f"
+    },
+    {
+      "source": "/fotos/coloracao-profissional-majirel-loreal-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/coloracao-profissional-majirel-loreal-50g-geral/:f"
+    },
+    {
+      "source": "/fotos/hidratante-para-os-pes-isdin-ureadin-podos-db/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-p-os-pes-pele-diabetica-isdin-ureadin-podos-db/:f"
+    },
+    {
+      "source": "/fotos/condicionador-brae-stages-nutricao-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/condicionador-de-nutricao-stages-nutrition-brae-250ml/:f"
+    },
+    {
+      "source": "/fotos/kit-tonalizante-vermelho-intenso-6-66-sem-amonia-90g-3-itens/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-tonalizante-vermelho-inteso-6-66-sem-amonia-90g-3-itens/:f"
+    },
+    {
+      "source": "/fotos/widi-care-juba-reconstrutora-kit-2-mascaras-500g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/widi-care-juba-reconstrutura-kit-2-mascaras-500g/:f"
+    },
+    {
+      "source": "/fotos/revlon-professional-proyou-the-toner-shampoo-350ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/revlon-professional-proyou-the-tonner-shampoo-350ml/:f"
+    },
+    {
+      "source": "/fotos/kit-skin1004-madagascar-centella-tonico-facial-210ml-e-ampola-55ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-skin1004-madagascar-centella-tonico-facial-210ml-e-ampoula-55ml/:f"
+    },
+    {
+      "source": "/fotos/refil-locao-hidratante-hipoalergenica-pampers-girassol-350ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-locao-hidratante-hipoalergenica-pampers-girrasol-350ml/:f"
+    },
+    {
+      "source": "/fotos/protetor-solar-facial-fluido-fps62-fpuva36-tint-15-pink-cheeks/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/protetor-solar-facial-fluido-fps62-fpuva36-tint-15-pink-ckeeks/:f"
+    },
+    {
+      "source": "/fotos/kit-wella-professionals-oil-reflections-oleo-100ml-e-oleo-light-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-wella-professionals-oil-reflections-oieo-100ml-e-oleo-light-100ml/:f"
+    },
+    {
+      "source": "/fotos/kit-labotrat-sabonete-liquido-190ml-hidratante-190ml-esfoliante-150g-sais-espumantes-300g-esfoliante-300g-melancia/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-labotrat-sabonete-lliquido-190ml-hidratante-190ml-esfoliante-150g-sais-espumantes-300g/:f"
+    },
+    {
+      "source": "/fotos/felps-professional-s-o-s-reconstrucao-condicionador-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/felps-professional-s-o-s-recosntrucao-condicionador-250ml/:f"
+    },
+    {
+      "source": "/fotos/refil-hidratante-corporal-instance-cereja-e-amendoas-350ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-hidratante-corporal-instance-cereja-e-amendoas-350ml-floriental-adocicada-e-envolven/:f"
+    },
+    {
+      "source": "/fotos/pink-stick-all-in-one-blush-batom-e-sombra-4-5g-terracota-pink-cheeks/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pink-stick-all-in-one-blush-baton-e-sombra-4-5g-terracota-pink-cheeks/:f"
+    },
+    {
+      "source": "/fotos/kit-labotrat-sabonete-liquido-190ml-hidratante-190ml-esfoliante-150g-sais-espumantes-300g-esfoliante-300g-morango/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-labotrat-sabonete-lliquido-190ml-hidratante-190ml-esfoliante-150g-sais-espumantes-300g-2/:f"
+    },
+    {
+      "source": "/fotos/gel-cola-kids-betobita-250g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gel-cola-kids-250g-betobita-fixacao-segura-e-leve-para-penteados-divertidos/:f"
+    },
+    {
+      "source": "/fotos/keune-velvet-cloud-mousse-volumizante-75ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/keune-velvet-cloud-moosse-volumizante-75ml/:f"
+    },
+    {
+      "source": "/fotos/mantecorp-skincare-episol-intense-fps30-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mantercorp-skincare-episol-intense-fps30-200ml/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-curaprox-be-you-e-creme-dental-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dentel-curaprox-be-you-e-creme-dental-8ml/:f"
+    },
+    {
+      "source": "/fotos/felps-professional-s-o-s-reconstrucao-shampoo-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/felps-professional-s-o-s-recosntrucao-shampoo-250ml/:f"
+    },
+    {
+      "source": "/fotos/delineador-liquido-bronze-vibez/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/delineador-liquido-bronze-vibez-vibez-delineador-liqudo-bronze/:f"
+    },
+    {
+      "source": "/fotos/cadiveu-professional-po-descolorante-master-blonde-400g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cadiveu-professsional-po-descolorante-master-blonde-400g/:f"
+    },
+    {
+      "source": "/fotos/gel-de-definicao-afro-pro-dhonna-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gel-de-definicao-afro-pro-1l-dhonna-para-controle-do-frizz-crespos-e-cacheados/:f"
+    },
+    {
+      "source": "/fotos/pasta-modeladora-mate-semi-di-lino-style-e-care-funk-clay-90ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pasta-modeladora-mate-semi-di-lindo-style-e-care-funk-clay-90ml/:f"
+    },
+    {
+      "source": "/fotos/finalizador-ondulada-abela-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/finalizador-ondulada-300g-abela-acido-glicolico-brilho-e-protecao-termica/:f"
+    },
+    {
+      "source": "/fotos/geleia-modeladora-betobita-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/geleia-modeladora-500ml-betobita-definicao-volume-e-anti-frizz-para-cachos/:f"
+    },
+    {
+      "source": "/fotos/finalizador-anti-frizz-club-abela-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/finalizador-anti-frizz-club-300g-abela-controle-do-frizz-e-protecao-termica/:f"
+    },
+    {
+      "source": "/fotos/mousse-hidratante-restauracao-nutritiva-betobita-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mousse-hidratante-restauracao-nutritiva-150ml-betobita-perfeito-para-finalizacao-e-revital/:f"
+    },
+    {
+      "source": "/fotos/top-beauty-kit-2-bases-de-unha-fermento-ativa-concreto-endurecedor/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/top-bauty-kit-2-bases-de-unha-fermento-ativa-concreto-endurecedor/:f"
+    },
+    {
+      "source": "/fotos/iluminador-compacto-fenzza-disney-princesa-tiana-dis169/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lluminador-compacto-fenzza-disney-princesa-tiana-dis169/:f"
+    },
+    {
+      "source": "/fotos/top-beauty-kit-2-bases-secantes-piscou-secou-9ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/top-beauty-2-base-secante-piscou-secou-9ml-cada-secante-ultra-mega-rapido/:f"
+    },
+    {
+      "source": "/fotos/tonico-antiacne-acido-salicilico-2-creamy-90ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tonico-antiane-acido-salicilico-2-creamy-90ml/:f"
+    },
+    {
+      "source": "/fotos/evallos-professional-progressiva-organic-sem-limite-1000ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/evallos-profissional-progressiva-organic-sem-limite-1000ml/:f"
+    },
+    {
+      "source": "/fotos/hi-dri-powder-fresh-deo-roll-on-antiperspirant-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hi-dri-powder-fresh-deo-roll-on-antiperpirant-50ml/:f"
+    },
+    {
+      "source": "/fotos/batom-brilho-intenso-vermelho-majestoso-shine-colors-abelha-rainha-4g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-brilho-intenso-vermelho-magestoso-shine-colors-abelha-rainha-4g/:f"
+    },
+    {
+      "source": "/fotos/locao-pre-depilatoria-extrato-de-hortela-e-mentol-repos-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-pre-depilatoria-extrato-de-hortela-e-mental-repos-100ml/:f"
+    },
+    {
+      "source": "/fotos/fixed-pasta-finalizadora-werewolf-com-queratin-55g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fixed-pasta-finalizadora-werenwolf-c-queratin-55g/:f"
+    },
+    {
+      "source": "/fotos/finalizador-antiencolhimento-abela-350g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/finalizador-antiencolhimento-350g-abela-hidratacao-definicao-e-protecao-para-cabelos-cache/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-lenco-demaquilante-feels-mood/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-lenco-demaquilante-fells-mood/:f"
+    },
+    {
+      "source": "/fotos/hidratante-vasenol-hidratacao-total-nutricao-cacau-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-vasenol-hidratao-total-nutricao-cacau-200ml/:f"
+    },
+    {
+      "source": "/fotos/trio-ativador-de-cachos-3abc-geleia-e-mousse-betobita/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/trio-ativador-de-cachos-3abc-geleia-e-mousse-betobita-definicao-movimento-e-hidratacao-par/:f"
+    },
+    {
+      "source": "/fotos/ativador-de-cachos-betobita-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ativador-de-cachos-500ml-betobita-textura-leve-hidratacao-e-nutricao-profunda/:f"
+    },
+    {
+      "source": "/fotos/mascara-restauracao-nutritiva-3-em-1-betobita-950g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-restauracao-nutritiva-3-em-1-betobita-950g-de-nutricao-profunda-e-hidratacao-inten/:f"
+    },
+    {
+      "source": "/fotos/mascara-cachos-dhonna-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-cachos-300g-dhonna-cabelos-cacheados-mais-macios-e-disciplinados/:f"
+    },
+    {
+      "source": "/fotos/mascara-crespos-dhonna-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-crespos-300g-dhonna-recuperacao-imediata-para-cabelos-secos-e-quebradicos/:f"
+    },
+    {
+      "source": "/fotos/sur-professional-total-nutrition-mascara-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sur-profissional-total-nutrition-mascara-500ml/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-extra-e-condicionador-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-extra-e-condicionador-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/sur-professional-power-resist-mascara-500ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sur-profissional-power-resist-mascara-500ml/:f"
+    },
+    {
+      "source": "/fotos/catharine-hill-paint-stick-n5-base-bastao-resistente-a-agua-10g-cor/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cartharine-hill-paint-stick-n5-base-bastao-resistente-a-agua-10g-cor/:f"
+    },
+    {
+      "source": "/fotos/kit-puro-encanto-shampoo-250ml-condicionador-250ml-prohall-professional/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-puro-encanto-shampoo-250ml-condicionador-250ml-hidratacao-e-maciez-prohall-professiona/:f"
+    },
+    {
+      "source": "/fotos/top-beauty-kit-3-bases-cresce-e-aparece/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/top-beauty-3-bases-kit-cresce-e-aparece-o-segredo-para-unhas-longas-e-poderosas/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-e-fluido-2-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-e-fluido-2-produtos/:f"
+    },
+    {
+      "source": "/fotos/papelsam-folhas-plasticas-para-depilacao-depilsam-50-fls/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/papelsam-folhas-plasticas-para-depilcao-depilsam-50-fls/:f"
+    },
+    {
+      "source": "/fotos/peptide-lip-balm-treatment-latte-10g-creamy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/peptide-lip-balm-treatament-latte-10g-creamy/:f"
+    },
+    {
+      "source": "/fotos/evallos-professional-mascara-progressiva-sem-limite-400ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/evallos-profissional-mascara-progressiva-sem-limite-400ml/:f"
+    },
+    {
+      "source": "/fotos/duo-abela-finalizador-guava-cream-guava-jelly/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-abela-finalizador-guava-cream-guava-jelly-abela-hidratacao-e-definicao-vegana-para-cac/:f"
+    },
+    {
+      "source": "/fotos/sur-professional-total-nutrition-mascara-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sur-profissional-total-nutrition-mascara-300ml/:f"
+    },
+    {
+      "source": "/fotos/duo-shampoo-e-condicionador-cachos-dhonna-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-shampoo-e-condicionador-cachos-300ml-dhonna-hidratacao-e-nutricao-para-cachos-macios-e/:f"
+    },
+    {
+      "source": "/fotos/locao-hidratante-giovanna-baby-200ml-blue/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-hidratante-giovana-baby-200ml-blue/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-e-serum-2-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-e-serum-2-produtos/:f"
+    },
+    {
+      "source": "/fotos/sur-professional-total-nutrition-condicionador-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sur-profissional-total-nutrition-condicionador-250ml/:f"
+    },
+    {
+      "source": "/fotos/lapis-de-olhos-ruby-rose-sparkling-eyes-golden-years-hb-e2401-1/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lapis-de-olhos-ruby-rose-sparkling-eyes-goden-years-hb-e2401-1/:f"
+    },
+    {
+      "source": "/fotos/spray-defrizante-acquaflora-termo-ativado-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/spray-defrisante-acquaflora-termo-ativado-120ml/:f"
+    },
+    {
+      "source": "/fotos/sur-professional-color-vibration-shampoo-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sur-profissional-color-vibration-shampoo-1l/:f"
+    },
+    {
+      "source": "/fotos/paleta-de-sombras-eudora-glam-essential-by-camila-queiroz-5-85g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/paleta-de-sombras-eudora-galm-essential-by-camila-queiroz-5-85g/:f"
+    },
+    {
+      "source": "/fotos/antitranspirante-stick-dove-men-care-protecao-total-72h-45g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/antitranspirante-stick-dove-men-care-proteccion-total-72h-45g/:f"
+    },
+    {
+      "source": "/fotos/oleo-corporal-terrapeutics-granado-lavanda-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-corporal-terrapeutico-granado-lavanda-120ml/:f"
+    },
+    {
+      "source": "/fotos/serum-facial-neutrogena-retinol-boost-0-3-antissinais-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/serum-facial-neutrogena-retinol-boost-0-3-antisinais-30ml/:f"
+    },
+    {
+      "source": "/fotos/kit-basic4u-3-lencos-umedecidos-intimos-higiene-e-frescor/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-basic4u-3-lencos-umidecidos-intimos-higiene-e-frescor/:f"
+    },
+    {
+      "source": "/fotos/oleo-natural-melaleuca-shoxx-100-puro-essencial/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-natural-malaleuca-shoxx-100-puro-essencial/:f"
+    },
+    {
+      "source": "/fotos/creme-pentear-soul-power-babosa-aloe-cream-800g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-pentear-soul-power-barbosa-aloe-cream-800g/:f"
+    },
+    {
+      "source": "/fotos/kit-bruma-ametista-shampoo-condicionador-hair-splash-prohall-professional/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-bruma-ametista-shampoo-condicionador-hair-splash-reparacao-maciez-e-perfumacao-prohall/:f"
+    },
+    {
+      "source": "/fotos/kit-com-8-pinceis-para-maquiagem-macrilan-trend-mt06/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-com-8-pinceis-para-maguiagem-macrilan-trend-mt06/:f"
+    },
+    {
+      "source": "/fotos/lip-oil-chaveiro-pompom-pelucia-gloss-labial-all-day-hydration-amor-anjo-cor06-vermelho/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lip-oil-chaveiro-pompom-pelucia-gloss-labial-all-day-hydeation-amor-anjo-cor06-vermelho-re/:f"
+    },
+    {
+      "source": "/fotos/kit-bruma-ametista-shampoo-condicionador-250ml-prohall-professional/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-bruma-ametista-shampoo-condicionador-250ml-reparacao-e-maciez-prohall-professional/:f"
+    },
+    {
+      "source": "/fotos/esmalte-cremoso-jujuba-risque-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esmalte-cremoso-jujuva-risque-8ml/:f"
+    },
+    {
+      "source": "/fotos/kit-eudora-instance-3-cremes-hidratantes-corporais-180ml-rosa-com-ursinho/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-eudora-instance-3-cremes-hiratantes-corporais-180ml-rosa-com-ursinho/:f"
+    },
+    {
+      "source": "/fotos/oleo-de-tratamento-salon-line-trata-nutricao-espelhada-elixir-nutri-oil-60ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-de-tratamento-salon-line-trata-nutricao-expelhada-elixir-nutri-oil-60ml/:f"
+    },
+    {
+      "source": "/fotos/leave-in-antiquebra-novex-salon-blindagem-reparacao-lamelar-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/leave-in-antiquebra-novex-salon-blindagem-reparacao-lamenar-200ml/:f"
+    },
+    {
+      "source": "/fotos/kit-mundial-classic-1-alicate-para-cuticulas-522-e-1-alicate-para-corte-de-unhas-520/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-mundial-classic-1-alicate-para-cuticulas-522-e-1-aliacte-para-corte-de-unhas-520/:f"
+    },
+    {
+      "source": "/fotos/tinta-color-keune-5-35-light-choco-brown-60ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tinta-color-keune-5-35-ligth-choco-brown-60ml/:f"
+    },
+    {
+      "source": "/fotos/kit-darrow-actine-one-protetor-solar-facial-fps50-40g-gel-de-limpeza-40g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-darrow-actine-one-protetor-solar-facil-fps50-40g-gel-de-limpeza-40g/:f"
+    },
+    {
+      "source": "/fotos/gloss-oceane-glossy-me-glazed/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-oceane-glossy-me-grazed/:f"
+    },
+    {
+      "source": "/fotos/oleo-pos-depilacao-neez-aloe-vera-e-mentol-140ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-pos-depilcao-neez-aloe-vera-e-mentol-140ml/:f"
+    },
+    {
+      "source": "/fotos/ruby-rose-shine-stone-iluminador-em-stick-6-5g-pearly-glow/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ruby-rose-shine-stone-iluminador-em-stick-6-5g-pearly-glaw/:f"
+    },
+    {
+      "source": "/fotos/cadiveu-professional-oxidante-30-volumes-900ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cadiveu-professsional-oxidante-30-volumes-900ml/:f"
+    },
+    {
+      "source": "/fotos/kit-basic4u-6-lencos-umedecidos-intimos-higiene-e-frescor/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-basic4u-6-lencos-umidecidos-intimos-higiene-e-frescor/:f"
+    },
+    {
+      "source": "/fotos/control-system-shampoo-hidratante-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/control-system-ishampoo-shampoo-hidratante-250ml/:f"
+    },
+    {
+      "source": "/fotos/desodorante-spray-aerossol-masculino-essencial-for-men-abelha-rainha-150ml-100g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-spray-aerossol-masculino-essecial-for-men-abelha-rainha-150ml-100g/:f"
+    },
+    {
+      "source": "/fotos/vasenol-clinical-locao-hidratante-sem-fragrancia-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/vasenol-clinical-locao-hidratante-sem-fragancia-200ml/:f"
+    },
+    {
+      "source": "/fotos/booster-facial-preenchedor-routine-dermo/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/booster-facial-peenchedor-routine-dermo/:f"
+    },
+    {
+      "source": "/fotos/po-solto-nina-make-up-instant-hialuronico-matte-02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-solto-nina-make-up-instant-hyaluronico-matte-02/:f"
+    },
+    {
+      "source": "/fotos/trio-cachos-shampoo-condicionador-e-gel-de-definicao-afro-dhonna-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/trio-cachos-shampoo-e-condicionador-e-gel-de-definicao-afro-300ml-dhonna-nutricao-e-defini/:f"
+    },
+    {
+      "source": "/fotos/kit-2-fraldas-descartaveis-huggies-maxima-protecao-tamanho-xg-82-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-2-fralda-descartavel-huggies-max-prot-tamanho-xg-82-un/:f"
+    },
+    {
+      "source": "/fotos/fralda-descartavel-cremer-jumbo-tamanho-xxg-pacote-com-12-fraldas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fralda-descartavel-cremer-jumbo-tamanho-xxg-pact-com-12-fraldas/:f"
+    },
+    {
+      "source": "/fotos/nick-vick-pro-hair-reestruturador-monoi-e-argan-condicionador-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/nick-vick-pro-hair-reestruturador-monoi-e-argain-condicionador-250ml/:f"
+    },
+    {
+      "source": "/fotos/po-solto-nina-make-up-instant-hialuronico-matte-01/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-solto-nina-make-up-instant-hyaluronico-matte-01/:f"
+    },
+    {
+      "source": "/fotos/mascara-capilar-loreal-professionnel-resveratrol-vitamino-color-500g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-capilar-l-oreal-profissionnel-resveratrol-vitamino-color-500g/:f"
+    },
+    {
+      "source": "/fotos/mascara-capilar-loreal-professionnel-resveratrol-vitamino-color-250g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-capilar-l-oreal-profissionnel-resveratrol-vitamino-color-250g/:f"
+    },
+    {
+      "source": "/fotos/kit-preparo-cumbuca-de-coco-e-colher-de-madeira/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-preparo-cumbuca-de-coco-e-colher-de-mdeira/:f"
+    },
+    {
+      "source": "/fotos/mousse-de-limpeza-facial-controle-de-oleosidade-equilibrium-100-vegano-skinqer-griffus-180ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mousse-de-limpeza-facial-controle-de-oleosidade-equilibrium-100-vegeno-skinqer-griffus-180/:f"
+    },
+    {
+      "source": "/fotos/sabonete-lux-gardenia-e-oleo-de-amendoas-85g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-lux-gerdenia-e-oleo-de-amendoas-85g/:f"
+    },
+    {
+      "source": "/fotos/exo-peptide-serum-de-peptideos-5ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/exo-peptide-serum-de-peptidios-5ml/:f"
+    },
+    {
+      "source": "/fotos/kit-kokeshi-creme-facial-pele-de-porcelana-30g-creme-hidratante-olhos-de-gueixa-15g-e-oleo-natural-rosa-mosqueta-20ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-kokeshi-creme-facial-pele-de-porcelana-30g-creme-hidratante-olhoes-de-gueixa-15g-e-ole/:f"
+    },
+    {
+      "source": "/fotos/aparelho-de-depilacao-gillette-venus-simply-2-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/aparelho-de-depilacao-gillette-venus-simpley-2-unidades/:f"
+    },
+    {
+      "source": "/fotos/creme-hidratante-facial-uniformizador-neo-dermo-50g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-hidrante-facial-uniformizador-neo-dermo-50g/:f"
+    },
+    {
+      "source": "/fotos/mousse-de-limpeza-facial-hidramicelar-hidratacao-100-vegano-skinqer-griffus-180ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mousse-de-limpeza-facial-hidramicelar-hidratacao-100-vegeno-skinqer-griffus-180ml/:f"
+    },
+    {
+      "source": "/fotos/oleo-disciplinante-brilho-ouro-escudo-liso-ativado-vegano-xapadinha-lola-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-disciplinate-brilho-ouro-escudo-liso-ativado-vegano-xapadinha-lola-50ml/:f"
+    },
+    {
+      "source": "/fotos/kit-2-unidades-lenco-umedecido-joao-e-maria-45-unidades-sem-fragrancia/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-2-unidades-joao-e-maria-lenco-umedecido-x45-s-fragancia/:f"
+    },
+    {
+      "source": "/fotos/tonalizante-keraton-hard-colors-hot-pink-100g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tonalizante-keratron-hard-colors-hot-pink-100g/:f"
+    },
+    {
+      "source": "/fotos/kit-dailus-choco-cherry-cereja-silvestre-gloss-labial-4ml-e-esmalte-cremoso-8ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-dailus-choco-cherry-cereja-silvestre-gloss-labial-4ml-e-emalte-cremoso-8ml/:f"
+    },
+    {
+      "source": "/fotos/macrilan-linha-beauty-tools-pincel-para-po-contorno-e-iluminador-bt02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/macrilan-linha-beauty-tools-pincel-para-po-cotorno-e-iluminador-bt02/:f"
+    },
+    {
+      "source": "/fotos/bronzeador-parafina-fps-8-bronzeado-com-brilho-natural-120g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bronzeador-parafina-fps-8-120g-bronzeado-com-brilho-natural-hidratante-corporal-intensivo/:f"
+    },
+    {
+      "source": "/fotos/kit-jasmyne-safra-09-com-2-hidra-gloss-framboesa-e-coral/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-jasmyne-safra-09-com-2-hidra-gloss-frambroesa-e-coral/:f"
+    },
+    {
+      "source": "/fotos/absorvente-intimus-tripla-protecao-extra-suave-42-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/absorvente-intimus-tripla-protecao-extra-sauve-42-unidades/:f"
+    },
+    {
+      "source": "/fotos/geleia-hidratante-corporal-celestial-glow-barbours-beauty-200g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/geleia-hidratante-coporal-celestial-glow-barbours-beauty-200g/:f"
+    },
+    {
+      "source": "/fotos/gel-de-definicao-total-repair-pro-dhonna-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gel-de-definicao-total-repair-pro-1l-dhonna-hidratacao-intensa-e-definicao-natural-para-ca/:f"
+    },
+    {
+      "source": "/fotos/kit-salon-line-definicao-natural-shampoo-creme-multifuncional-creme-para-pentear-300g-e-mousse-definidor-240ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-salon-line-definicao-natural-shampoo-creme-multifunional-creme-para-pentear-300g-e-mou/:f"
+    },
+    {
+      "source": "/fotos/kit-oceane-duo-ultra-repair-serum-45g-creme-hidratante-45g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oceane-duo-ultra-repair-serum-45g-and-cream-hidratante-45g-blend-hidratante/:f"
+    },
+    {
+      "source": "/fotos/leave-in-multibeneficios-h-expert-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/leave-in-multibeneficios-h-expet-120ml/:f"
+    },
+    {
+      "source": "/fotos/granado-terrapeutics-creme-para-maos-lavanda-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/granado-terapeutics-creme-para-maos-lavanda-50ml/:f"
+    },
+    {
+      "source": "/fotos/creme-para-pes-hidrata-e-restaura-dermopes-abelha-rainha-130g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-para-pes-do-diabetico-hidrata-e-restaura-dermopes-abelha-rainha-130g/:f"
+    },
+    {
+      "source": "/fotos/pink-stick-all-in-one-blush-batom-e-sombra-4-5g-soft-peach-pink-cheeks/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pink-stick-all-in-one-blush-baton-e-sombra-4-5g-soft-peach-pink-cheeks/:f"
+    },
+    {
+      "source": "/fotos/numbuzin-no-9-nad-retinol-volumetox-creme-para-os-olhos-10ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/numbuzim-no-9-nad-retinol-volumetox-creme-para-os-olhos-10ml/:f"
+    },
+    {
+      "source": "/fotos/kerasys-duo-propolis-shine-180ml-duo-oriental-premium-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kerasis-duo-propolis-shine-180ml-duo-oriental-premium-200ml/:f"
+    },
+    {
+      "source": "/fotos/numbuzin-no-9-nad-bio-lifting-sil-serum-facial-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/numbuzim-no-9-nad-bio-lifting-sil-serum-facial-50ml/:f"
+    },
+    {
+      "source": "/fotos/tocobo-collagen-brightening-eye-gel-cream-30ml-area-dos-olhos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tocobo-collagen-brighttening-eye-gel-cream-30ml-area-dos-olhos/:f"
+    },
+    {
+      "source": "/fotos/colonia-jequiti-candy-land-pipoca-doce-25ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/colonia-jequiti-candy-land-pipoca-doce-25ml-fragrancia-doce-divertida-e-irresistivel/:f"
+    },
+    {
+      "source": "/fotos/escova-tangle-teezer-the-ultimate-detangler-fine-fragile-pink/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-tangle-teezer-the-ultimate-detanger-fine-fragile-pink/:f"
+    },
+    {
+      "source": "/fotos/pincel-para-sobrancelhas-klasme-make-up-brush-eyelash-comb-and-brush/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pincel-para-sobracelhas-klasme-make-up-brush-eyelash-comb-and-brush/:f"
+    },
+    {
+      "source": "/fotos/cilios-para-alongamento-de-sobrancelha-belliz-010-castanho-medio/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-para-alongamento-de-sombrancelha-belliz-010-castanho-medio/:f"
+    },
+    {
+      "source": "/fotos/lixa-hills-beauty-modern-shape-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lixa-modern-shape-cor-rosa-marca-hills-beauty/:f"
+    },
+    {
+      "source": "/fotos/kit-cilios-posticos-canto-externo-haste-transparente-5-11-mm-5-pares/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cilios-porticos-canto-externo-haste-transparente-5-11-mm-5-pares/:f"
+    },
+    {
+      "source": "/fotos/lixa-bloco-hills-beauty-curva-max-perfection-10-beneficios/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lixa-bloco-curva-max-perfection-10-beneficios-marca-hills-beauty/:f"
+    },
+    {
+      "source": "/fotos/pincel-max-love-para-maquiagem-escova-oval-n-01/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pincel-max-love-para-maquigem-escova-oval-n-01/:f"
+    },
+    {
+      "source": "/fotos/pente-marco-boni-cabo-anatomico-glitter/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-marco-boni-cabo-anatomico-gliter/:f"
+    },
+    {
+      "source": "/fotos/pinca-ponta-diagonal-macrilan-com-escova-pi-14/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pinca-ponta-diagonal-macirlan-com-escova-pi-14/:f"
+    },
+    {
+      "source": "/fotos/cilios-posticos-miss-frandy-collection-the-queen-3d-c19-0318/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cilios-posticos-miss-frandy-colletion-the-queen-3d-c19-0318/:f"
+    },
+    {
+      "source": "/fotos/pincel-brown-line-klass-vough-sombra-acabamento-12/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pincel-brown-line-klass-vough-sombra-acbamento-12/:f"
+    },
+    {
+      "source": "/fotos/esponja-para-banho-azul-extra-grande-60g-hills-beauty/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esponja-para-banho-azul-tamanho-extra-grande-60-grs-hills-beauty/:f"
+    },
+    {
+      "source": "/fotos/lixa-enox-black-dupla-face-com-6-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lixa-enox-black-depla-face-com-6-unidades/:f"
+    },
+    {
+      "source": "/fotos/bt-mallow-bruna-tavares-disney-100-anos-happily-ever-after/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bt-mallow-bruna-tavres-disney-100-anos-happily-ever-after/:f"
+    },
+    {
+      "source": "/fotos/curvador-de-cilios-linha-beauty-premium-cabo-rosa-base-metalica-inox/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/curvador-de-cilios-linha-beauty-premium-cabo-rosa-base-metalica-inox-marca-hills-beauty/:f"
+    },
+    {
+      "source": "/fotos/mascara-de-acido-salicilico-2/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-de-acido-salicililico-2/:f"
+    },
+    {
+      "source": "/fotos/gelatina-extra-forte-vegana-manga-jelly-abela-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gelatina-extra-forte-vegana-manga-jelly-abela-300g-prolonga-a-definicao-dos-fios/:f"
+    },
+    {
+      "source": "/fotos/kit-acquaflora-gestante-e-lactante-antiqueda-shampoo-e-condicionador-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-aquaflora-gestante-e-lactante-antiqueda-shampoo-e-condicionador-250ml/:f"
+    },
+    {
+      "source": "/fotos/mascara-amend-expertise-specialist-blonde-300g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-matizadora-specialist-blonde-amend-expertise-300g/:f"
+    },
+    {
+      "source": "/fotos/aneethun-linha-a-kit-shampoo-300ml-mascara-500g-creme-silicone-cachos-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/aneeethun-linha-a-kit-shampoo-300-ml-mascara-500-g-creme-silicone-cachos-250-ml/:f"
+    },
+    {
+      "source": "/fotos/aneethun-repair-system-kit-mascara-250g-oleo-55ml-finalizador-250g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/aneeethun-repair-system-kit-mascara-250-g-oleo-55-ml-finalizador-250-g/:f"
+    },
+    {
+      "source": "/fotos/duo-mousse-hidratante-mascara-restauracao-nutritiva-betobita-950g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-mousse-hidratante-mascara-restauracao-nutritiva-950g-betobita-anti-ressecamento-porosi/:f"
+    },
+    {
+      "source": "/fotos/kit-bio-extratus-nutricao-shampoo-350ml-condicionador-350ml-mascara-90g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-bio-extratus-nutrcao-shampoo-350ml-condicionador-350ml-mascara-90g/:f"
+    },
+    {
+      "source": "/fotos/kit-brae-com-8-ampolas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-brae-transforme-seus-cabelos-com-8-ampolas-poderosas/:f"
+    },
+    {
+      "source": "/fotos/kit-brae-revival/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-brae-revival-hidratacao-nutricao-e-reparacao-em-um-so-lugar/:f"
+    },
+    {
+      "source": "/fotos/ampola-autoaquecida-semi-di-lino-c-kamura-restauracao-instantanea-15ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/ampola-autoaquecida-semi-di-lino-c-kmaura-restauracao-instatanea-15ml/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-completo-e-oleo-acai-60ml-7-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-completo-e-oleo-acai-60ml-7-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-duo-2-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-duo-2-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-fluido-serum-e-mascara-condicionante-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-fluido-serum-e-mascara-condicionante-3-produto/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-condicionador-e-acai-oil-10ml-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-condicionador-e-acai-oil-10-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-condicionador-e-acai-oil-60ml-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-condicionador-e-acai-oil-60-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-condicionador-e-mascara-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-condicionador-e-mascara-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-condicionador-e-serum-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-condicionador-e-serum-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-condicionador-mascara-e-acai-oil-60ml-4-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-condicionador-mascara-e-acai-oil-60-4/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-condicionador-mascara-e-fluido-4-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-condicionador-mascara-e-fluido-4-produ/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-condicionador-mascara-fluido-e-acai-oil-60ml-5-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-condicionador-mascara-fluido-e-acai-oi/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-condicionador-mascara-fluido-e-acai-oil-p-5-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-condicionador-mascara-fluido-e-acai-oi-2/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-condicionador-serum-e-mascara-4-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-condicionador-serum-e-mascara-4-produt/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-condicionador-serum-mascara-e-fluido-5-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-condicionador-serum-mascara-e-fluido-5/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-e-mascara-2-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-e-mascara-2-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-fluido-e-acai-oil-10ml-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-fluido-e-acai-oil-10-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-fluido-e-acai-oil-60ml-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-fluido-e-acai-oil-60-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-fluido-mascara-e-acai-oil-60ml-4-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-fluido-mascara-e-acai-oil-60-4-produto/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-mascara-e-acai-oil-60ml-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-mascara-e-acai-oil-60-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/kit-cadiveu-professional-essentials-glamour-shampoo-mascara-e-acai-oil-p-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-cadiveu-profissional-essentials-glamour-shampoo-mascara-e-acai-oil-p-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/duo-2x-gel-e-creme-cachos-2-em-1-dhonna-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-2x-gel-e-creme-cachos-2-em-1-300ml-dhonna-definicao-e-hidratacao-para-cachos-perfeitos/:f"
+    },
+    {
+      "source": "/fotos/duo-creme-de-pentear-e-gel-creme-cachos-dhonna-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-creme-de-pentear-e-gel-creme-cachos-300ml-dhonna-duo-essencial-para-cachos-incriveis/:f"
+    },
+    {
+      "source": "/fotos/duo-mix-creme-de-pentear-cachos-e-gel-creme-crespos-dhonna-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-mix-creme-de-pentear-cachos-e-gel-creme-crespos-300ml-dhonna-cachos-hidratados-definid/:f"
+    },
+    {
+      "source": "/fotos/duo-mix-creme-de-pentear-crespos-e-gel-creme-cachos-dhonna-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-mix-creme-de-pentear-crespos-e-gel-creme-cachos-300ml-dhonna-o-combo-perfeito-para-fio/:f"
+    },
+    {
+      "source": "/fotos/trio-crespos-shampoo-condicionador-e-gel-de-definicao-afro-dhonna-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/trio-crespos-shampoo-e-condicionador-e-gel-de-definicao-afro-300ml-dhonna-nutricao-profund/:f"
+    },
+    {
+      "source": "/fotos/tratamento-capilar-2-em-1-nutricao-tri-oleos-dove-500g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tratameto-capilar-2-em-1-nutricao-tri-oleos-dove-500g/:f"
+    },
+    {
+      "source": "/fotos/kit-mousse-de-limpeza-facial-rosa-mosqueta-vitamina-c-150ml-face-beautiful/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-mousse-de-limpeza-facial-rosa-mosqueta-vitamina-c-150ml-face-beautiful-skincare-antiox/:f"
+    },
+    {
+      "source": "/fotos/kit-trivitt-mascara-liquida-de-nutricao-110ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-trivitt-mascara-liquida-de-nutricao-110ml-antifrizz-anti-oxidante-nutricao-lipidica-e/:f"
+    },
+    {
+      "source": "/fotos/kit-trivitt-nutricao-intensiva-creme-200g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-trivitt-nutricao-intensiva-trivitt-200g-creme-acao-nutritiva-revitalizacao-e-suavizaca/:f"
+    },
+    {
+      "source": "/fotos/kit-trivitt-shampoo-nutritivo-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-trivitt-shampoo-nutritivo-1l-limpeza-profunda-maciez-e-nutricao-shampoo-de-acao-micela/:f"
+    },
+    {
+      "source": "/fotos/kit-trivitt-shampoo-nutritivo-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-trivitt-shampoo-nutritivo-250ml-limpeza-profunda-maciez-e-nutricao-shampoo-de-acao-mic/:f"
+    },
+    {
+      "source": "/fotos/base-revitalizante-com-fibras-coral-light-revitanail-impala-7-5ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/base-revitalizante-com-fibras-coral-ligth-revitanail-impala-7-5ml/:f"
+    },
+    {
+      "source": "/fotos/loreal-professionnel-serie-expert-absolut-repair-omega-9-protein-mascara-capilar-250g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/l-oreal-profissionnel-serie-expert-absolut-repair-omega-9-protein-mascara-capilar-250g/:f"
+    },
+    {
+      "source": "/fotos/hidratante-asad-lattafa-ard-al-zaafaran/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidrante-asad-lattafa-ard-al-zaafaran/:f"
+    },
+    {
+      "source": "/fotos/mascara-disciplinante-escudo-liso-ativado-vegano-xapadinha-lola-450g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-disciplinate-escudo-liso-ativado-vegano-xapadinha-lola-450g/:f"
+    },
+    {
+      "source": "/fotos/lowell-keeping-liss-liso-magico-duo-home-care/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lowell-kepping-liss-liso-magico-duo-home-care/:f"
+    },
+    {
+      "source": "/fotos/fluido-plattelli-finish-moisturizing-time-liss-120ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fluido-plattelli-finish-moisturuzing-time-liss-120ml/:f"
+    },
+    {
+      "source": "/fotos/kit-miracle-therapy-liss-pro-reestruturacao-capilar-organic-prohall-professional/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-miracle-theraphy-liss-pro-reestruturacao-capilar-organic-prohall-professional/:f"
+    },
+    {
+      "source": "/fotos/kit-salon-line-mascara-trata-forca-e-resistencia-reconstrucao-e-nutricao-450g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-salon-line-mascara-trata-forca-e-resistencia-resconstrucao-e-nutricao-450g/:f"
+    },
+    {
+      "source": "/fotos/kit-salon-line-mascaras-e-oleos-trata-forca-reconstrucao-e-nutricao/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-salon-line-mascaras-e-oleos-trata-forca-resconstrucao-e-nutricao/:f"
+    },
+    {
+      "source": "/fotos/kit-hidratante-para-as-maos-essential-collection-stella-dustin/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-hidrante-para-as-maos-essential-collection-stella-dustin/:f"
+    },
+    {
+      "source": "/fotos/kit-2-mascaras-wella-professionals-invigo-nutri-enrich-150ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-2-mascaras-wella-profissionals-invigo-nutri-enrich-150ml/:f"
+    },
+    {
+      "source": "/fotos/kit-2-oil-reflections-light-e-oil-reflections-100ml-wella/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-2-oil-reflections-ligth-e-oil-reflections-100ml-wella/:f"
+    },
+    {
+      "source": "/fotos/kit-shampoo-250ml-e-condicionador-200ml-wella-professionals-nutricurls/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-shampoo-250ml-e-condicionador-200ml-wella-professinals-nutricurls/:f"
+    },
+    {
+      "source": "/fotos/kit-wella-professionals-invigo-color-brilliance-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-wella-profissionals-invigo-color-brilliance-3-produtos/:f"
+    },
+    {
+      "source": "/fotos/wella-professionals-fusion-mascara-500ml-e-condicionador-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/wella-profissionals-fusion-mascara-500ml-e-condicionador-1l/:f"
+    },
+    {
+      "source": "/fotos/loreal-professionnel-serie-expert-absolut-repair-omega-9-protein-shampoo-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/l-oreal-profissionnel-serie-expert-absolut-repair-omega-9-protein-shampoo-300ml/:f"
+    },
+    {
+      "source": "/fotos/shampoo-eco-sem-sulfato-e-condicionador-eco/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-eco-sem-sulfato-e-condicinador-eco/:f"
+    },
+    {
       "source": "/fotos/oleo-de-massagem-facial-koasis-30ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-de-massagem-facial-koais-30ml/:f"
     },
