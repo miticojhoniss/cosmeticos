@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/revlon-colorstay-grip-matte-primer-facial-30ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/revlon-colorstay-grip-matte-primer-primer-facial-30ml-maq-primer-e-finalizador/:f"
+    },
+    {
       "source": "/fotos/blush-cremoso-ruby-rose-mood-cb02/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/blush-cremoso-ruby-rose-mood-cb02-hbf5872/:f"
     },
