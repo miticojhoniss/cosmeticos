@@ -1,6 +1,802 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/sabonete-vegetal-em-barra-ameixa-e-praline-instance-eudora-caixa-com-4-unidades-de-80g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-vegetal-em-barra-ameixa-e-praline-instance-eudora-caixa-com-4-unid-de-80g-ref-588/:f"
+    },
+    {
+      "source": "/fotos/elastico-para-cabelos-summer-ricca-6-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/elastico-para-cabelos-summer-ref-2726-ricca-6-unidades/:f"
+    },
+    {
+      "source": "/fotos/base-payot-retinol-cor-30-35ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/base-payot-retinol-cor-30-cod-49103-35ml/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-floratta-red-o-boticario-2-itens-sacola-para-presente/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-presente-floratta-red-o-boticario-2-itens-sacola-para-presente-ref-94162/:f"
+    },
+    {
+      "source": "/fotos/adesivos-secativos-para-acnes-ricca-fase-critica-com-20-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/adesivos-secativos-para-acnes-ricca-fase-critica-com-20-unidades-cod-3867/:f"
+    },
+    {
+      "source": "/fotos/escova-de-cabelo-massageadora-shampoo-rosa-katy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-cabelo-massageadora-shampoo-rosa-katy-ref-134467/:f"
+    },
+    {
+      "source": "/fotos/sabonete-liquido-perfumado-karite-instance-eudora-400ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-liquido-perfumado-karite-instance-eudora-400ml-ref-87259/:f"
+    },
+    {
+      "source": "/fotos/sabonete-vegetal-em-barra-rosa-absoluta-instance-eudora-caixa-com-4-unidades-de-80g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-vegetal-em-barra-rosa-absoluta-instance-eudora-caixa-com-4-unid-de-80g-ref-59068/:f"
+    },
+    {
+      "source": "/fotos/creme-hidratante-desodorante-corporal-instance-cereja-e-amendoas-eudora-180ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-hidratante-desodorante-corporal-instance-cereja-e-amendoas-eudora-180ml-ref-52385/:f"
+    },
+    {
+      "source": "/fotos/desodorante-roll-on-antitranspirante-lendario-acqua-masculino-abelha-rainha-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-roll-on-antitranspirante-lendario-acqua-masculino-abelha-rainha-50ml-ref-5473/:f"
+    },
+    {
+      "source": "/fotos/modelador-de-cachos-vertix-x330-38mm-x-130mm-bivolt/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/modelador-de-cachos-vertix-x330-38mm-x-130mm-bivolt-ref-5407/:f"
+    },
+    {
+      "source": "/fotos/cortador-de-unha-infantil-ricca-baby-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cortador-de-unha-infantil-ricca-baby-rosa-cod-740/:f"
+    },
+    {
+      "source": "/fotos/duo-cortadores-de-unha-enox-grande-e-pequeno/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/duo-cortadores-de-unha-enox-grande-e-pequeno-cod-937/:f"
+    },
+    {
+      "source": "/fotos/esmalte-para-unhas-equilibrio-ar-cores-abelha-rainha-10ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esmalte-para-unhas-equilibrio-ar-cores-abelha-rainha-10ml-ref-4921/:f"
+    },
+    {
+      "source": "/fotos/esmalte-para-unhas-eclipse-ar-cores-abelha-rainha-9ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esmalte-para-unhas-eclipse-ar-cores-abelha-rainha-9ml-ref-4979-eclipse/:f"
+    },
+    {
+      "source": "/fotos/esmalte-para-unhas-otimismo-ar-cores-abelha-rainha-10ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esmalte-para-unhas-otimismo-ar-cores-abelha-rainha-10ml-ref-4920/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kess-basic-action-macia-com-5-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kess-basic-action-macia-c-5-cod-2548/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kess-pro-kids-com-ventosa-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kess-pro-kids-com-ventosa-azul-cod-2067/:f"
+    },
+    {
+      "source": "/fotos/esponja-facial-konjac-ricca-molhou-mudou/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esponja-facial-konjac-ricca-molhou-mudou-cod-3427/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-clear-extreme-kess-belliz-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-clear-extreme-kess-belliz-rosa-cod-2018/:f"
+    },
+    {
+      "source": "/fotos/lencos-de-algodao-multiuso-ricca-50un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lencos-de-algodao-multiuso-ricca-50un-cod-334/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-com-capa-protetora-kess-belliz-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-com-capa-protetora-kess-belliz-azul-cod-2037/:f"
+    },
+    {
+      "source": "/fotos/refil-interdental-conico-kess-3-a-7mm-com-6un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-interdental-conico-kess-3-a-7mm-c-6un-cod-1993/:f"
+    },
+    {
+      "source": "/fotos/kit-kess-pro-escova-dental-familia-extra-macia-com-3/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-kess-pro-escova-dental-familia-extra-macia-com-3-cod-2517/:f"
+    },
+    {
+      "source": "/fotos/mascara-capilar-reparadora-flor-de-cereja-e-abacate-tododia-natura-250ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-capilar-reparadora-flor-de-cereja-e-abacate-tododia-natura-250ml-ref-154875/:f"
+    },
+    {
+      "source": "/fotos/kit-de-viagem-me-leva-na-mala-ricca-belliz-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-de-viagem-me-leva-na-mala-ricca-belliz-azul-cod-3314/:f"
+    },
+    {
+      "source": "/fotos/shampoo-reparador-tododia-flor-de-cereja-e-abacate-menos-pontas-duplas-natura-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-reparador-tododia-flor-de-cereja-e-abacate-menos-pontas-duplas-natura-300ml-ref-15/:f"
+    },
+    {
+      "source": "/fotos/shampoo-com-oleo-de-rosa-mosqueta-hidratacao-e-brilho-rosativ-abelha-rainha-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-com-oleo-de-rosa-mosqueta-hidratacao-e-brilho-rosativ-abelha-rainha-300ml-ref-3098/:f"
+    },
+    {
+      "source": "/fotos/batom-matte-aveludado-cor-canela-shine-colors-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-matte-aveludado-cor-canela-shine-colors-abelha-rainha-ref-9299/:f"
+    },
+    {
+      "source": "/fotos/fio-dental-kess-encerado-menta-50m/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fio-dental-kess-encerado-menta-50m-cod-1996/:f"
+    },
+    {
+      "source": "/fotos/batom-cremoso-cor-vinho-intenso-shine-colors-abelha-rainha-3-7g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-cremoso-cor-vinho-intenso-shine-colors-abelha-rainha-3-7g-ref-2781/:f"
+    },
+    {
+      "source": "/fotos/batom-brilho-e-sabor-chiclete-gostinho-de-frutas-shine-colors-abelha-rainha-3-7g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-brilho-e-sabor-chiclete-gostinho-de-frutas-shine-colors-abelha-rainha-3-7g-ref-6663/:f"
+    },
+    {
+      "source": "/fotos/batom-com-brilho-e-sabor-chocolate-shine-colors-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-com-brilho-e-sabor-chocolate-shine-colors-abelha-rainha-ref-6665/:f"
+    },
+    {
+      "source": "/fotos/mini-escova-interdental-kess-cabeca-cilindrica-extrafina-3mm-6un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mini-escova-interdental-kess-cabeca-cilindrica-extrafina-3mm-6un-cod-2005/:f"
+    },
+    {
+      "source": "/fotos/tesoura-reta-soling-para-sobrancelha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tesoura-reta-soling-para-sobrancelha-ref-238/:f"
+    },
+    {
+      "source": "/fotos/escova-raquete-marco-boni-disney-minnie-vermelho/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-raquete-marco-boni-disney-minnie-vermelho-ref-7614/:f"
+    },
+    {
+      "source": "/fotos/tesoura-de-unhas-ricca-baby-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tesoura-de-unhas-ricca-baby-azul-cod-1656/:f"
+    },
+    {
+      "source": "/fotos/protetor-adesivo-para-mamilo-ricca-3-pares-descartaveis/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/protetor-adesivo-para-mamilo-ricca-3-pares-descartaveis-cod-3274/:f"
+    },
+    {
+      "source": "/fotos/cortador-de-unha-infantil-ricca-baby-pinguim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cortador-de-unha-infantil-ricca-baby-pinguim-cod-593/:f"
+    },
+    {
+      "source": "/fotos/alicate-de-cuticula-belliz-enox/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/alicate-de-cuticula-belliz-enox-cod-1727/:f"
+    },
+    {
+      "source": "/fotos/deo-corporal-spray-kriska-shock-feminino-desodorante-natura-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/deo-corporal-spray-kriska-shock-feminino-desodorante-natura-100ml-ref-134616/:f"
+    },
+    {
+      "source": "/fotos/creme-hidratante-desodorante-corporal-instance-rosa-absoluta-eudora-400ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-hidratante-desodorante-corporal-instance-rosa-absoluta-eudora-400ml-ref-59064/:f"
+    },
+    {
+      "source": "/fotos/locao-perfumada-desodorante-corporal-kissme-rosa-marcante-eudora-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-perfumada-desodorante-corporal-kissme-rosa-marcante-eudora-100ml-ref-50272/:f"
+    },
+    {
+      "source": "/fotos/creme-locao-perfumada-para-o-corpo-avon-petit-attitude-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-locao-perfumada-para-o-corpo-avon-petit-attitude-50ml-ref-135155/:f"
+    },
+    {
+      "source": "/fotos/pigmento-para-sobrancelhas-castanho-medio-shine-colors-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pigmento-para-sobrancelhas-castanho-medio-shine-colors-abelha-rainha-ref-4963/:f"
+    },
+    {
+      "source": "/fotos/paleta-de-6-sombras-para-os-olhos-color-trend-disney-avon/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/paleta-de-6-sombras-para-os-olhos-color-trend-disney-avon-ref-177795/:f"
+    },
+    {
+      "source": "/fotos/batom-diamond-lovely-com-acabamento-metalico-ar-maquiagem-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-diamond-lovely-com-acabamento-metalico-ar-maquiagem-abelha-rainha-ref-4946/:f"
+    },
+    {
+      "source": "/fotos/batom-brilho-e-sabor-cereja-gostinho-de-fruta-shine-colors-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-brilho-e-sabor-cereja-gostinho-de-fruta-shine-colors-abelha-rainha-ref-6661/:f"
+    },
+    {
+      "source": "/fotos/sabonete-liquido-corporal-candeia-natura-homem-essence-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-liquido-corporal-candeia-natura-homem-essence-100ml-ref-110463/:f"
+    },
+    {
+      "source": "/fotos/desodorante-deo-corporal-em-spray-meu-primeiro-humor-feminino-natura-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-deo-corporal-em-spray-meu-primeiro-humor-feminino-natura-100ml-ref-56744/:f"
+    },
+    {
+      "source": "/fotos/creme-hidratante-desodorante-corporal-frutas-vermelhas-instance-eudora-180ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-hidratante-desodorante-corporal-frutas-vermelhas-instance-eudora-180ml-ref-51094/:f"
+    },
+    {
+      "source": "/fotos/shampoo-masculino-2-em-1-limpa-e-condiciona-natura-homem-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-masculino-2-em-1-limpa-e-condiciona-natura-homem-300ml-ref-151018/:f"
+    },
+    {
+      "source": "/fotos/locao-desodorante-hidratante-corporal-cuide-se-bem-deleite-o-boticario-400ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-desodorante-hidratante-corporal-cuide-se-bem-deleite-o-boticario-400ml-ref-85124/:f"
+    },
+    {
+      "source": "/fotos/condicionador-hidratacao-alto-impacto-sem-sal-0-parabenos-intensive-abelha-rainha-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/condicionador-hidratacao-alto-impacto-sem-sal-0-parabenos-intensive-abelha-rainha-1l-ref-4/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-diamond-fun-com-particulas-de-brilho-abelha-rainha-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-diamond-fun-com-particulas-de-brilho-abelha-rainha-5g-ref-4208/:f"
+    },
+    {
+      "source": "/fotos/lipchick-3-em-1-batom-sombra-blush-matte-nude-suede-ar-maquiagem-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lipchick-3-em-1-batom-sombra-blush-matte-nude-suede-ar-maquiagem-abelha-rainha-ref-4888/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-eudora-soul-mascara-de-cilios-volumaco-blush-liquido-pessego/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-presente-eudora-soul-mascara-de-cilios-volumaco-blush-liquido-pessego-ref-86285/:f"
+    },
+    {
+      "source": "/fotos/base-para-parar-de-roer-unhas-ar-tratamento-esmalte-amargo-abelha-rainha-10ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/base-para-parar-de-roer-unhas-ar-tratamento-esmalte-amargo-abelha-rainha-10ml-ref-8821/:f"
+    },
+    {
+      "source": "/fotos/desodorante-colonia-niina-secrets-fragrancia-oriental-floral-eudora-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-colonia-niina-secrets-fragrancia-oriental-floral-eudora-100ml-ref-1062/:f"
+    },
+    {
+      "source": "/fotos/colonia-desodorante-rosa-marcante-kiss-me-eudora-fragrancia-floriental-gourmand-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/colonia-desodorante-rosa-marcante-kiss-me-eudora-fragrancia-floriental-gourmand-50ml-ref-5/:f"
+    },
+    {
+      "source": "/fotos/acqua-gel-desodorante-hidratante-pos-sol-perfumado-masculino-kaiak-natura-100g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/acqua-gel-desodorante-hidratante-pos-sol-perfumado-masculino-kaiak-natura-100g-ref-194824/:f"
+    },
+    {
+      "source": "/fotos/demaquilante-em-creme-removedor-de-maquiagem-soul-eudora-60ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/demaquilante-em-creme-removedor-de-maquiagem-soul-eudora-60ml-ref-73687/:f"
+    },
+    {
+      "source": "/fotos/batom-hidratante-rosa-atitude-soul-kiss-me-eudora-3-7g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-hidratante-rosa-atitude-soul-kiss-me-eudora-3-7g-ref-54444/:f"
+    },
+    {
+      "source": "/fotos/lixa-de-unha-enox-pop-dupla-face-com-6-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lixa-de-unha-enox-pop-dupla-face-com-6-unidades-cod-362/:f"
+    },
+    {
+      "source": "/fotos/pincas-pontas-inclinada-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pincas-pontas-inclinada-ref-76344-isacare/:f"
+    },
+    {
+      "source": "/fotos/escova-massageadora-de-silicone-kess-belliz/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-massageadora-de-silicone-kess-belliz-cod-2038/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-infantil-kess-steps-01-cerdas-extras-macias-com-capa-protetora-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-infantil-kess-steps-01-cerdas-extras-macias-com-capa-protetora-rosa-cod-2042/:f"
+    },
+    {
+      "source": "/fotos/fio-dental-individual-kids-kess-com-36-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/fio-dental-individual-kids-kess-com-36-undidades-cod-2509/:f"
+    },
+    {
+      "source": "/fotos/alicate-de-cuticula-profissional-com-capa-protetora-trim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/alicate-de-cutilula-profissional-c-capa-protetora-ref-21513-trim/:f"
+    },
+    {
+      "source": "/fotos/escova-de-madeira-ricca-salon-color-metal-36-cores-diversas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-madeira-ricca-salon-color-metal-36-cod-291-cores-diversas/:f"
+    },
+    {
+      "source": "/fotos/pente-corte-grande-branco-barber-katy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-corte-grande-branco-ref-107469-barber-katy/:f"
+    },
+    {
+      "source": "/fotos/escova-de-cabelo-polvo-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-cabelo-polvo-ref-7685ac-isacare/:f"
+    },
+    {
+      "source": "/fotos/escova-de-cabelo-oval-vazada-pop-color-bonitta/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-cabelo-oval-vazada-pop-color-ref-521bt-bonitta/:f"
+    },
+    {
+      "source": "/fotos/escova-de-cabelo-raquete-top-color-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-cabelo-raquete-top-color-ref-639ac-isacare/:f"
+    },
+    {
+      "source": "/fotos/pente-cabo-fino-carbono-katy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-cabo-fino-ref-107470-carbono-katy/:f"
+    },
+    {
+      "source": "/fotos/cortador-de-unhas-das-maos-com-corrente-trim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cortador-de-unhas-das-maos-com-corrente-ref-12500-trim/:f"
+    },
+    {
+      "source": "/fotos/escova-de-cabelo-oval-com-glitter-shining-collection-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-cabelo-oval-com-glitter-shining-collction-ref-7738ac-isacare/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-com-capa-protetora-kess-belliz-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-com-capa-protetora-kess-belliz-rosa-cod-2037/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kess-pro-cerdas-extra-macias-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kess-pro-cerdas-extra-macias-azul-cod-2534/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-nativa-spa-ameixa-negra-o-boticario-3-itens-sacola-presenteavel/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-presente-nativa-spa-ameixa-negra-o-boticario-3-itens-sacola-presenteavel-ref-94154/:f"
+    },
+    {
+      "source": "/fotos/shampoo-essencial-classico-masculino-amadeirado-natura-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-essencial-classico-masculino-amadeirado-natura-300ml-ref-194807/:f"
+    },
+    {
+      "source": "/fotos/creme-acetinado-hidratante-desodorante-corporal-lily-lumiere-o-boticario-250g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-acetinado-hidratante-desodorante-corporal-lily-lumiere-o-boticario-250g-ref-77990/:f"
+    },
+    {
+      "source": "/fotos/bastao-de-disfarce-para-os-fios-brancos-castanho-intensive-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bastao-de-disfarce-para-os-fios-brancos-castanho-intensive-abelha-rainha-ref-1724/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-lily-cuidados-o-boticario-2-itens-sacola-presenteavel/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-presente-lily-cuidados-o-boticario-2-itens-sacola-presenteavel-ref-94158/:f"
+    },
+    {
+      "source": "/fotos/presente-natura-lumina-reconstrucao-shampoo-condicionador-mascara-3-produtos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/presente-natura-lumina-reconstrucao-shampoo-condicionador-mascara-3-produtos-ref-197771/:f"
+    },
+    {
+      "source": "/fotos/delineador-liquido-para-olhos-preto-traco-fino-e-preciso-glam-eudora-3ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/delineador-liquido-para-olhos-preto-traco-fino-e-preciso-glam-eudora-3ml-ref-50486/:f"
+    },
+    {
+      "source": "/fotos/desodorante-spray-intimo-perfumado-aroeira-intimament-abelha-rainha-60ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-spray-intimo-perfumado-aroeira-intimament-abelha-rainha-60ml-ref-2164/:f"
+    },
+    {
+      "source": "/fotos/pincel-de-barba-cerdas-mistas-marco-boni/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pincel-de-barba-cerdas-mistas-ref-587-marco-boni/:f"
+    },
+    {
+      "source": "/fotos/sabonete-em-barra-massageador-corporal-morango-e-chantilly-abelha-rainha-90g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-em-barra-massageador-corporal-morango-e-chantily-abelha-rainha-90g-ref-3820/:f"
+    },
+    {
+      "source": "/fotos/sabonete-liquido-perfumado-instance-frutas-vermelhas-eudora-75ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-liquido-perfumado-instance-frutas-vermelhas-eudora-75ml-ref-54189/:f"
+    },
+    {
+      "source": "/fotos/tesoura-de-unhas-ricca-baby-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tesoura-de-unhas-ricca-baby-rosa-cod-916/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kess-pro-extra-macias-com-2-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kess-pro-extra-macias-c-2-cod-2533/:f"
+    },
+    {
+      "source": "/fotos/mini-escova-interdental-kess-cabeca-cilindrica-grossa-8mm-com-6un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mini-escova-interdental-kess-cabeca-cilindrica-grosa-8mm-com-6un-cod-2007/:f"
+    },
+    {
+      "source": "/fotos/refil-locao-hidratante-desodorante-corporal-frutas-vermelhas-instance-eudora-350ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-locao-hidratante-desodorante-corporal-frutas-vermelhas-instance-eudora-350ml-ref-510/:f"
+    },
+    {
+      "source": "/fotos/deo-corporal-desodorante-em-spray-masculino-homem-nos-natura-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/deo-corporal-desodorante-em-spray-masculino-homem-nos-natura-100ml-ref-152274/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kess-pro-extra-macias-com-3-cores-sortidas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kess-pro-extra-macias-c-3-cores-sortidas-cod-2109/:f"
+    },
+    {
+      "source": "/fotos/kit-para-unhas-ricca-baby-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-para-unhas-ricca-baby-rosa-cod-925/:f"
+    },
+    {
+      "source": "/fotos/esmalte-para-unhas-harmonia-ar-cores-abelha-rainha-10ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esmalte-para-unhas-harmonia-ar-cores-abelha-rainha-10ml-ref-4918/:f"
+    },
+    {
+      "source": "/fotos/esmalte-cheiro-de-chuva-seca-rapido-ar-cores-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esmalte-cheiro-de-chuva-seca-rapido-ar-cores-abelha-rainha-ref-4982/:f"
+    },
+    {
+      "source": "/fotos/pinca-com-pontas-quadradas-trim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pinca-com-pontas-quadradas-ref-53100-trim/:f"
+    },
+    {
+      "source": "/fotos/esmalte-para-unhas-noronhe-se-ar-cores-abelha-rainha-10ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esmalte-para-unhas-noronhe-se-ar-cores-abelha-rainha-10ml-ref-4881/:f"
+    },
+    {
+      "source": "/fotos/base-fortalecedora-para-crescimento-unha-de-gata-fortes-abelha-rainha-9ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/base-fortalecedora-para-crescimento-unha-de-gata-fortes-abelha-rainha-9ml-ref-4940/:f"
+    },
+    {
+      "source": "/fotos/refil-interdental-cilindrico-kess-3mm-com-6un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-interdental-cilindrico-kess-3mm-c-6un-cod-1994/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kess-pro-cerdas-extra-macias-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kess-pro-cerdas-extra-macias-rosa-cod-2534/:f"
+    },
+    {
+      "source": "/fotos/kit-escova-dental-kess-basic-plus-cerdas-medias-com-3-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-escova-dental-kess-basic-plus-cerdas-medias-cod-2564-c-3/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-clear-extreme-kess-belliz-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-clear-extreme-kess-belliz-azul-cod-2018/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kess-basic-anual-cores-sortidas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kess-basic-anual-cores-sortidas-cod-2102/:f"
+    },
+    {
+      "source": "/fotos/esponja-de-limpeza-facial-belliz-ricca-espolvinha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esponja-de-limpeza-facial-belliz-ricca-espolvinha-cod-3426/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-extra-macia-kess-pro-10k-belliz-laranja/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-extra-macia-kess-pro-10k-belliz-laranja-cod-2107/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kess-belliz-pro-10k-metallic-gold-extra-macia/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kess-belliz-pro-10k-metallic-gold-extra-macia-cod-2536/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kess-pro-kids-com-ventosa-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kess-pro-kids-com-ventosa-rosa-cod-2067/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kess-basic-tipper-cerdas-macias-cores-variadas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kess-basic-tipper-cerdas-macias-cores-variadas-cod-2522/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-kids-kess-dentinho-belliz-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-kids-kess-dentinho-belliz-azul-cod-2100/:f"
+    },
+    {
+      "source": "/fotos/mini-mascara-reparadora-para-cabelos-secos-lumina-natura-50ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mini-mascara-reparadora-para-cabelos-secos-lumina-natura-50ml-ref-140034/:f"
+    },
+    {
+      "source": "/fotos/shampoo-2-em-1-masculino-biografia-assinatura-natura-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-2-em-1-masculino-biografia-assinatura-natura-100ml-ref-106829/:f"
+    },
+    {
+      "source": "/fotos/creme-hidratante-corporal-lavanda-e-alecrim-todo-cuidado-mais-abelha-rainha-400g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-hidratante-corporal-lavanda-e-alecrim-todo-cuidado-mais-abelha-rainha-400g-ref-5454/:f"
+    },
+    {
+      "source": "/fotos/geleia-esfoliante-corporal-morango-e-chantilly-todo-cuidado-abelha-rainha-200g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/geleia-esfoliante-corporal-morango-e-chantilly-todo-cuidado-abelha-rainha-200g-ref-3828/:f"
+    },
+    {
+      "source": "/fotos/shampoo-matizador-para-cabelo-preto-super-black-intensive-abelha-rainha-300ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-matizador-para-cabelo-preto-super-black-intensive-abelha-rainha-300ml-ref-1069/:f"
+    },
+    {
+      "source": "/fotos/shampoo-hidratacao-alto-impacto-sem-sal-0-parabenos-intensive-abelha-rainha-1l/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shampoo-hidratacao-alto-impacto-sem-sal-0-parabenos-intensive-abelha-rainha-1l-ref-4117/:f"
+    },
+    {
+      "source": "/fotos/branqueador-para-unhas-amareladas-ar-tratamento-abelha-rainha-9ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/branqueador-para-unhas-amareladas-ar-tratamento-abelha-rainha-9ml-ref-8822/:f"
+    },
+    {
+      "source": "/fotos/batom-diamond-glamour-com-acabamento-metalico-ar-maquiagem-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-diamond-glamour-com-acabamento-metalico-ar-maquiagem-abelha-rainha-ref-4942/:f"
+    },
+    {
+      "source": "/fotos/batom-cremoso-cor-rosa-cha-shine-colors-abelha-rainha-3-7g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-cremoso-cor-rosa-cha-shine-colors-abelha-rainha-3-7g-ref-2780/:f"
+    },
+    {
+      "source": "/fotos/batom-mate-vermelho-moderno-soul-kiss-me-eudora-3-7g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-mate-vermelho-moderno-soul-kiss-me-eudora-3-7g-ref-52334/:f"
+    },
+    {
+      "source": "/fotos/bucha-vegetal-oval-ricca-cores-diversas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bucha-vegetal-oval-ricca-cod-3425-cores-diversas/:f"
+    },
+    {
+      "source": "/fotos/lipchick-3-em-1-batom-sombra-blush-matte-nude-ar-maquiagem-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lipchick-3-em-1-batom-sombra-blush-matte-nude-ar-maquiagem-abelha-rainha-ref-5088/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-diamond-cute-com-particulas-de-brilho-abelha-rainha-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-diamond-cute-com-particulas-de-brilho-abelha-rainha-5g-ref-4206/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-diamond-romance-com-particulas-de-brilho-abelha-rainha-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-diamond-romance-com-particulas-de-brilho-abelha-rainha-5g-ref-4209/:f"
+    },
+    {
+      "source": "/fotos/mascara-facial-preta-ricca-removedora-de-cravos/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mascara-facial-preta-ricca-removedora-de-cravos-cod-3747/:f"
+    },
+    {
+      "source": "/fotos/batom-preenchedor-vermelho-red-classic-make-b-hyaluronic-o-boticario-3-4g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-preenchedor-vermelho-red-classic-make-b-hyaluronic-o-boticario-3-4g-ref-55981/:f"
+    },
+    {
+      "source": "/fotos/cortador-de-unha-infantil-ricca-baby-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cortador-de-unha-infantil-ricca-baby-azul-cod-1655/:f"
+    },
+    {
+      "source": "/fotos/lipchick-3-em-1-batom-sombra-blush-rosa-bebe-ar-maquiagem-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lipchick-3-em-1-batom-sombra-blush-rosa-bebe-ar-maquiagem-abelha-rainha-ref-4222/:f"
+    },
+    {
+      "source": "/fotos/batom-brilho-e-sabor-cravo-e-canela-gostinho-de-frutas-shine-colors-abelha-rainha/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-brilho-e-sabor-cravo-e-canela-gostinho-de-frutas-shine-colors-abelha-rainha-ref-6662/:f"
+    },
+    {
+      "source": "/fotos/gloss-labial-diamond-happy-com-particulas-de-brilho-abelha-rainha-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/gloss-labial-diamond-happy-com-particulas-de-brilho-abelha-rainha-5g-ref-4205/:f"
+    },
+    {
+      "source": "/fotos/escova-dental-infantil-kess-steps-01-cerdas-extras-macias-com-capa-protetora-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-dental-infantil-kess-steps-01-cerdas-extras-macias-com-capa-protetora-azul-cod-2042/:f"
+    },
+    {
+      "source": "/fotos/kit-para-unhas-ricca-baby-azul/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-para-unhas-ricca-baby-azul-cod-1657/:f"
+    },
+    {
+      "source": "/fotos/adesivos-secativos-para-acnes-ricca-flor-e-estrela-com-20-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/adesivos-secativos-para-acnes-ricca-flor-e-estrela-com-20-unidades-cod-3868/:f"
+    },
+    {
+      "source": "/fotos/bastao-facial-hidratante-ricca-magic-stick/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bastao-facial-hidratante-ricca-magic-stick-cod-3817/:f"
+    },
+    {
+      "source": "/fotos/bucha-vegetal-facial-belliz-ricca-redonda-roxa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bucha-vegetal-facial-belliz-ricca-redonda-roxa-cod-3425/:f"
+    },
+    {
+      "source": "/fotos/esponja-de-banho-ricca-dupla-face-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esponja-de-banho-ricca-dupla-face-rosa-cod-309/:f"
+    },
+    {
+      "source": "/fotos/escova-lingual-kess-belliz-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-lingual-kess-belliz-rosa-cod-2009/:f"
+    },
+    {
+      "source": "/fotos/bucha-vegetal-facial-ricca-redonda-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/bucha-vegetal-facial-ricca-redonda-rosa-cod-3425/:f"
+    },
+    {
+      "source": "/fotos/hastes-flexiveis-com-ponta-de-algodao-com-50-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hastes-flexiveis-com-ponta-de-algodao-com-50-unidades-cod-3243/:f"
+    },
+    {
+      "source": "/fotos/pincel-iluminador-ricca-make-me-glam-rose-gold/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pincel-iluminador-ricca-make-me-glam-rose-gold-cod-1948/:f"
+    },
+    {
+      "source": "/fotos/kit-presente-siage-pro-cronology-shampoo-condicionador-mascara-eudora-3-itens/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-presente-siage-pro-cronology-shampoo-condicionador-mascara-eudora-3-itens-ref-89383/:f"
+    },
+    {
+      "source": "/fotos/mini-escova-interdental-kess-cabeca-conica-3-a-7mm-com-6un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/mini-escova-interdental-kess-cabeca-conica-3-a-7mm-com-6un-cod-2004/:f"
+    },
+    {
+      "source": "/fotos/kit-especial-pincas-pontas-inclinada-e-fina-trim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-especial-pincas-pontas-inclinada-e-fina-ref-06847-trim/:f"
+    },
+    {
+      "source": "/fotos/desodorante-colonia-kaiak-vital-masculino-fragrancia-aromatica-natura-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-colonia-kaiak-vital-masculino-fragrancia-aromatica-natura-100ml-ref-108406/:f"
+    },
+    {
+      "source": "/fotos/desodorante-colonia-natura-homem-tradicional-masculino-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-colonia-natura-homem-tradicional-masculino-100ml-ref-53255/:f"
+    },
+    {
+      "source": "/fotos/batom-mate-marrom-tendencia-soul-kiss-me-eudora-3-7g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-mate-marrom-tendencia-soul-kiss-me-eudora-3-7g-ref-53398/:f"
+    },
+    {
+      "source": "/fotos/delineador-liquido-para-olhos-preto-essencial-soul-eudora-2-5ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/delineador-liquido-para-olhos-preto-essencial-soul-eudora-2-5ml-ref-70882/:f"
+    },
+    {
+      "source": "/fotos/locao-hidratante-desodorante-corporal-diva-esplendida-eudora-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/locao-hidratante-desodorante-corporal-diva-esplendida-eudora-200ml-ref-93542/:f"
+    },
+    {
+      "source": "/fotos/geleia-de-banho-com-particulas-iluminadoras-meu-primeiro-humor-natura-75ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/geleia-de-banho-com-particulas-iluminadoras-meu-primeiro-humor-natura-75ml-ref-139961/:f"
+    },
+    {
+      "source": "/fotos/creme-hidratante-desodorante-corporal-de-melancia-todo-cuidado-abelha-rainha-400g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/creme-hidratante-desodorante-corporal-de-melancia-todo-cuidado-abelha-rainha-400g-ref-3836/:f"
+    },
+    {
+      "source": "/fotos/escova-e-pente-para-sobrancelhas-ricca-make-me-glam-rose-gold/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-e-pente-para-sobrancelhas-ricca-make-me-glam-rose-gold-cod-1955/:f"
+    },
+    {
+      "source": "/fotos/hidratante-iluminador-desodorante-corporal-corpori-abelha-rainha-100g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/hidratante-iluminador-desodorante-corporal-corpori-abelha-rainha-100g-ref-2813/:f"
+    },
+    {
+      "source": "/fotos/desodorante-colonia-pulse-intense-fragrancia-amadeirado-ambarado-eudora-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-colonia-pulse-intense-fragrancia-amadeirado-ambarado-eudora-100ml-ref-85899/:f"
+    },
+    {
+      "source": "/fotos/escova-marco-boni-raquete-disney-kids-sereia-bege/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-marco-boni-raquete-disney-kids-sereia-bege-ref-7609/:f"
+    },
+    {
+      "source": "/fotos/desodorante-colonia-velvet-divine-fragrancia-floriental-especiado-eudora-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-colonia-velvet-divine-fragrancia-floriental-especiado-eudora-100ml-ref-94060/:f"
+    },
+    {
+      "source": "/fotos/sabonetes-em-barra-cuide-se-bem-docura-na-pessegura-4x80g-o-boticario/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonetes-em-barra-cuide-se-bem-docura-na-pessegura-4x80g-o-boticario-ref-58357/:f"
+    },
+    {
+      "source": "/fotos/desodorante-colonia-pulse-boost-masculina-fragrancia-amadeirado-fresco-eudora-100ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-colonia-pulse-boost-masculina-fragrancia-amadeirado-fresco-eudora-100ml-ref-54/:f"
+    },
+    {
+      "source": "/fotos/kit-esponja-de-banho-ricca-pequena/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-esponja-de-banho-ricca-pequena-cod-319/:f"
+    },
+    {
+      "source": "/fotos/aparelho-de-depilar-descartavel-enox-woman-com-7-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/aparelho-de-depilar-descartavel-enox-woman-com-7-unidades-cod-1763/:f"
+    },
+    {
+      "source": "/fotos/shower-gel-3-em-1-cabelo-barba-corpo-pulse-intense-eudora-100g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/shower-gel-3-em-1-cabelo-barba-corpo-pulse-intense-eudora-100g-ref-86713/:f"
+    },
+    {
+      "source": "/fotos/batom-hidratante-castanho-passarela-soul-kiss-me-eudora-3-7g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/batom-hidratante-castanho-passarela-soul-kiss-me-eudora-3-7g-ref-52350/:f"
+    },
+    {
+      "source": "/fotos/po-dental-branqueador-com-carvao-ativado-halito-fresco-abelha-rainha-12g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/po-dental-branqueador-com-carvao-ativado-halito-fresco-abelha-rainha-12gr-ref-2142/:f"
+    },
+    {
+      "source": "/fotos/refil-locao-desodorante-hidratante-corporal-cuide-se-bem-deleite-o-boticario-350ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-locao-desodorante-hidratante-corporal-cuide-se-bem-deleite-o-boticario-350ml-ref-855/:f"
+    },
+    {
+      "source": "/fotos/refil-locao-hidratante-desodorante-corporal-baunilha-instance-eudora-350ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-locao-hidratante-desodorante-corporal-baunilha-instance-eudora-350ml-ref-87215/:f"
+    },
+    {
+      "source": "/fotos/refil-creme-para-pentear-reparador-flor-de-cereja-e-abacate-tododia-natura-180ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-creme-para-pentear-reparador-flor-de-cereja-e-abacate-tododia-natura-180ml-ref-15623/:f"
+    },
+    {
+      "source": "/fotos/pente-garfo-katy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-garfo-ref-107505-katy/:f"
+    },
+    {
+      "source": "/fotos/refil-condicionador-suave-hipoalergenico-mamae-e-bebe-natura-200ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/refil-condicionador-suave-hipoalergenico-mamae-e-bebe-natura-200ml-ref-92794/:f"
+    },
+    {
+      "source": "/fotos/alicate-de-cuticula-com-cabo-plastico-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/alicate-de-cuticula-com-cabo-plastico-ref-7403-isacare/:f"
+    },
+    {
+      "source": "/fotos/escova-de-cabelo-profissional-com-cerdas-de-nylon-20mm-yellow-hit-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-cabelo-profissional-c-cerdas-de-nylon-20mm-ref-8904-yellow-hit-isacare/:f"
+    },
+    {
+      "source": "/fotos/espatula-para-cuticula-nail-care-trim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/espatula-para-cuticula-ref-01004-nail-care-trim/:f"
+    },
+    {
+      "source": "/fotos/escova-de-cabelo-retangular-vazada-pop-color-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-cabelo-retangular-vazada-pop-color-ref-600ac-isacare/:f"
+    },
+    {
+      "source": "/fotos/escova-de-cabelo-profissional-com-cerdas-de-nylon-55cm-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-cabelo-profissional-c-cerdas-de-nylon-55cm-ref-571ac-isacare/:f"
+    },
+    {
+      "source": "/fotos/kit-manicure-alicate-cortador-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-manicure-alicate-cortador-ref-00381-isacare/:f"
+    },
+    {
+      "source": "/fotos/cortador-de-unhas-das-pes-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cortador-de-unhas-das-pes-ref-76190-isacare/:f"
+    },
+    {
+      "source": "/fotos/escova-marco-boni-raquete-free-flex-cores-sortidas/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-marco-boni-raquete-free-flex-ref-7095-cores-sortidas/:f"
+    },
+    {
+      "source": "/fotos/kit-pinceis-para-decorar-unhas-belliz-com-6-un/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-pinceis-para-decorar-unhas-belliz-cod-1281-c-6-un/:f"
+    },
+    {
+      "source": "/fotos/pente-corte-carbono-katy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-corte-ref-107471-carbono-katy/:f"
+    },
+    {
+      "source": "/fotos/cortador-de-unhas-dos-pes-trim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cortador-de-unhas-dos-pes-ref-12500-trim/:f"
+    },
+    {
+      "source": "/fotos/pente-corte-grande-carbono-katy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-corte-grande-ref-107472-carbono-katy/:f"
+    },
+    {
+      "source": "/fotos/escova-de-cabelo-oval-vazada-pop-color-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-cabelo-oval-vazada-pop-color-ref-521ac-isacare/:f"
+    },
+    {
+      "source": "/fotos/cortador-de-unhas-das-maos-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/cortador-de-unhas-das-maos-ref-76114-isacare/:f"
+    },
+    {
+      "source": "/fotos/kit-belliz-enox-pinca-silver-gold-ponta-fina-com-5-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-belliz-enox-pinca-silver-gold-ponta-fina-ref-1702-c-5/:f"
+    },
+    {
+      "source": "/fotos/kit-belliz-tips-naturais-belliz-quadrado-medio-e-cola-de-unhas-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-belliz-tips-naturais-belliz-quadrado-medio-ref-1267-e-cola-de-unhas-5g/:f"
+    },
+    {
+      "source": "/fotos/escova-de-cabelo-profissional-com-cerdas-de-nylon-20mm-miss-hit-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/escova-de-cabelo-profissional-c-cerdas-de-nylon-20mm-ref-8909-miss-hit-isacare/:f"
+    },
+    {
+      "source": "/fotos/pinca-com-pontas-inclinadas-trim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pinca-com-pontas-inclinadas-ref-00345-trim/:f"
+    },
+    {
+      "source": "/fotos/navalha-de-retoque-dobravel-trim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/navalha-de-retoque-dobravel-ref-21536-trim/:f"
+    },
+    {
+      "source": "/fotos/pente-cabo-fino-branco-barber-katy/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pente-cabo-fino-branco-ref-107467-barber-katy/:f"
+    },
+    {
+      "source": "/fotos/sabonete-vegetal-em-barra-cereja-e-amendoas-instance-eudora-caixa-com-4-unidades-de-80g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/sabonete-vegetal-em-barra-cereja-e-amendoas-instance-eudora-caixa-com-4-unid-de-80g-ref-52/:f"
+    },
+    {
+      "source": "/fotos/tesoura-para-cuticulas-trim/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/tesoura-para-cuticulas-ref-04754-trim/:f"
+    },
+    {
+      "source": "/fotos/kit-nail-care-5-pecas-isacare/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-nail-care-5-pecas-ref-00392-isacare/:f"
+    },
+    {
+      "source": "/fotos/kit-belliz-tips-para-alongamento-belliz-fancy-transparentes-100-unidades-e-cola-de-unhas-5g/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/kit-belliz-tips-para-alongamento-belliz-fancy-transparentes-100-unidades-cod-1296-e-cola-d/:f"
+    },
+    {
+      "source": "/fotos/desodorante-antitranspirante-roll-on-com-acao-clareadora-aclarar-tododia-natura-70ml/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/desodorante-antitranspirante-roll-on-com-acao-clareadora-aclarar-tododia-natura-70ml-ref-1/:f"
+    },
+    {
+      "source": "/fotos/lenco-de-limpeza-facial-ricca-skinclean-com-20-unidades/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/lenco-de-limpeza-facial-ricca-skinclean-com-20-unidades-cod-3712/:f"
+    },
+    {
+      "source": "/fotos/esponja-corporal-de-celulose-ricca-rosa/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/esponja-corporal-de-celulose-ricca-rosa-cod-323/:f"
+    },
+    {
+      "source": "/fotos/alicate-de-unha-postica-belliz-enox/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/alicate-de-unha-postica-belliz-enox-cod-665/:f"
+    },
+    {
+      "source": "/fotos/touca-de-banho-infantil-ricca/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/touca-de-banho-infantil-ref-390-ricca-1-un/:f"
+    },
+    {
       "source": "/fotos/oleo-hidratante-de-amendoas-johnsons-200ml/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/oleo-hidratante-de-amendoas-johnson-johnson-200ml/:f"
     },
