@@ -1,6 +1,18 @@
 {
   "rewrites": [
     {
+      "source": "/fotos/blush-cremoso-ruby-rose-mood-cb02/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/blush-cremoso-ruby-rose-mood-cb02-hbf5872/:f"
+    },
+    {
+      "source": "/fotos/madamelis-mascara-pro-matizadora-neuter-yellow-3-x-1kg/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/madamelis-mascara-pro-matizadora-neuter-yellow-3-x-1-kilo/:f"
+    },
+    {
+      "source": "/fotos/madamelis-pro-mask-control-mascara-capilar-3-x-1kg/:f",
+      "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/madamelis-pro-mask-control-mascara-capilar-3-x-1-kilo/:f"
+    },
+    {
       "source": "/fotos/pam-by-pamella-gloss-labial-las-vegas/:f",
       "destination": "https://wilralriqtfvklgyjlef.supabase.co/storage/v1/object/public/produtos/pam-by-pamela-gloss-labial-las-vegas/:f"
     },
